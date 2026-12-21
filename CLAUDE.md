@@ -31,6 +31,12 @@ PowerPoint-Dateien sind Binaerdateien. Git kann zwei gleichzeitige Aenderungen n
 - Alternative bei paralleler Arbeit: pro Person oder Abschnitt eine eigene Datei, z. B. Praesentation/abschnitte/01-einleitung-luisa-s.pptx. Am Ende fuegt eine Person alles in Brand-Management.pptx zusammen (PowerPoint: Folien wiederverwenden).
 - Bei einem Konflikt nie blind eine Seite ueberschreiben, sondern beide Versionen als Dateien sichern und gemeinsam entscheiden.
 
+## Hintergrundwissen
+Vor jeder inhaltlichen Aufgabe diese Dateien lesen bzw. laden:
+- @Material/gemeinsam/Projekt-Hintergrund.md - Projektstand, Umfrage, offene Phasen und Fragen
+- @Material/gemeinsam/Vorlesung-Zusammenfassung.md - Zusammenfassung der Vorlesung
+- Material/gemeinsam/vorlesung/ - Volltexte der Vorlesungsfolien und -notizen, seitenweise mit `--- Seite N ---` markiert. Bei Detailfragen hier nachschlagen, nicht aus der Zusammenfassung raten.
+
 ## Regeln fuer Claude Code
 - Vor Aenderungen git status und git pull pruefen.
 - Nicht auf main committen oder pushen, ausser die Nutzerin sagt es ausdruecklich.
