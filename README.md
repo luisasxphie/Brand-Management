@@ -9,6 +9,12 @@ Gemeinsames Teamprojekt (Luisa S., Luisa G., Marcia): Markenanalyse TH Köln vs.
 4. Jede Aufgabe auf eigenem Branch, Abgabe per Pull Request (Regeln in `CLAUDE.md`).
 
 ## Inhalt
-- `Praesentation/` - gemeinsame PowerPoint `Brand-Management.pptx` (immer nur eine Person gleichzeitig) und `abschnitte/` für parallele Arbeit
+- `Praesentation/` - gemeinsames HTML-Deck, eine Datei pro Folie in `folien/`. Ansehen: `python3 Praesentation/bauen.py`. Am Ende Umwandlung in PowerPoint.
 - `Material/gemeinsam/` - Hintergrundwissen, Vorlesungs-Volltexte, SharePoint-Originale und extrahierter Text (Übersicht in `Material/gemeinsam/README.md`)
 - `Material/luisa-s/`, `Material/luisa-g/`, `Material/marcia/` - persönliche Arbeitsordner
+
+## So arbeiten alle gleichzeitig an der Präsentation
+1. `git pull origin main`, Claude starten, normal prompten ("Mach Folie 3 zur Methodik mit N = 57 ...").
+2. Claude ändert nur die betroffene Folien-Datei. Ansehen mit `python3 Praesentation/bauen.py`.
+3. Zum Teilen sagen: "Für alle sichtbar machen". Claude holt den neuesten Stand, committet und pusht die Folien. Die anderen holen sich das mit `git pull origin main`.
+Weil jede Folie eine eigene Textdatei ist, können mehrere Personen parallel an verschiedenen Folien arbeiten. Dasselbe Blatt nicht gleichzeitig bearbeiten.
