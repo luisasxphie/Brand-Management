@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Brand Management – Präsentation</title>
+<link rel="stylesheet" href="folien/_design.css">
+<style>
+html,body{margin:0;height:100%;background:#222;overflow:hidden}
+.wrap{display:none;position:absolute;left:0;top:0;transform-origin:0 0}
+.wrap.aktiv{display:block}
+body.uebersicht{overflow:auto} body.uebersicht .wrap{display:block;position:relative;transform:scale(.3);transform-origin:0 0;margin:0 0 -490px 0;cursor:pointer}
+body.uebersicht #stage{display:grid;grid-template-columns:repeat(3,390px);gap:20px 20px;padding:20px}
+#stage{width:100%;height:100%}
+#hilfe{position:fixed;right:10px;bottom:6px;color:#999;font:12px sans-serif}
+@media print{html,body{overflow:visible;background:#fff} .wrap{display:block!important;position:relative;transform:none!important;page-break-after:always} #hilfe{display:none} @page{size:1280px 720px;margin:0}}
+</style></head><body><div id="stage"></div><div id="hilfe">← → Klick · O Übersicht · F Vollbild</div>
+<script>
+
+let w=[],i=0;
+function fit(){const k=Math.min(innerWidth/1280,innerHeight/720);w.forEach(x=>{if(!document.body.classList.contains('uebersicht'))x.style.transform='scale('+k+')',x.style.left=(innerWidth-1280*k)/2+'px',x.style.top=(innerHeight-720*k)/2+'px';else{x.style.transform='';x.style.left=x.style.top=''}})}
+function show(n){i=Math.max(0,Math.min(w.length-1,n));w.forEach((x,j)=>x.classList.toggle('aktiv',j===i));location.hash=i+1;fit()}
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))show(i+1);else if(['ArrowLeft','PageUp'].includes(e.key))show(i-1);else if(e.key==='o'||e.key==='O'){document.body.classList.toggle('uebersicht');fit()}else if(e.key==='f'||e.key==='F')document.documentElement.requestFullscreen()});
+document.addEventListener('click',e=>{const t=e.target.closest('.wrap');if(document.body.classList.contains('uebersicht')&&t){document.body.classList.remove('uebersicht');show(w.indexOf(t))}else if(!document.body.classList.contains('uebersicht'))show(e.clientX>innerWidth/3?i+1:i-1)});
+addEventListener('resize',fit);
+(async()=>{const L=await fetch('https://api.github.com/repos/luisasxphie/Brand-Management/contents/Praesentation/folien?ref=main').then(r=>r.json());
+const names=L.filter(f=>/^\d.*\.html$/.test(f.name)).map(f=>f.name).sort();
+const st=document.getElementById('stage');
+for(let n=0;n<names.length;n++){const t=await fetch('folien/'+names[n]+'?t='+Date.now()).then(r=>r.text());const d=document.createElement('div');d.className='wrap';d.innerHTML=t.trim().replace('</section>','<span class="nr">'+(n+1)+'</span></section>');st.appendChild(d)}
+w=[...document.querySelectorAll('.wrap')];i=Math.min(+(location.hash.slice(1)||1)-1,w.length-1);show(i)})();
+
+</script></body></html>
