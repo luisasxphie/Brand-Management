@@ -18,3 +18,7 @@ Gemeinsames Teamprojekt (Luisa S., Luisa G., Marcia): Markenanalyse TH Köln vs.
 2. Claude ändert nur die betroffene Folien-Datei. Ansehen mit `python3 Praesentation/bauen.py`.
 3. Zum Teilen sagen: "Für alle sichtbar machen". Claude holt den neuesten Stand, committet und pusht die Folien. Die anderen holen sich das mit `git pull origin main`.
 Weil jede Folie eine eigene Textdatei ist, können mehrere Personen parallel an verschiedenen Folien arbeiten. Dasselbe Blatt nicht gleichzeitig bearbeiten.
+
+## Link zum Deck (live, immer aktueller Stand von main)
+https://luisasxphie.github.io/Brand-Management/Praesentation/
+(nach einem Push dauert es ca. 1-2 Minuten, bis GitHub Pages aktualisiert.)
