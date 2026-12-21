@@ -1,0 +1,619 @@
+# Extrahierter Text aus: Auswertung Umfrage/Auswertungsplan_Hochschulmarken.docx
+(Bilder im Dokument: 0; Original unverändert in sharepoint/)
+
+## Haupttext
+Auswertungsplan
+Umfrage „Hochschulmarken im Vergleich“: TH Köln vs. Universität zu Köln · Brand Management
+Datum
+
+Wer bedient SPSS? / Wer trägt ein?
+
+SPSS-Version
+
+
+Forschungsfrage: Wie bewerten Studierende den Markennutzen (funktional und psychosozial) der TH Köln im Vergleich zur Universität zu Köln?
+Datensatz: data_project_5194_2026_11_29.sav
+So funktioniert das Dokument: Blöcke der Reihe nach abarbeiten, Erledigtes abhaken ☐, Ergebnisse in die gelben Felder eintragen. Begriffe, die unklar sind, stehen in Teil C erklärt. Die Limitationen stehen ganz hinten in Teil D.
+Tipp: In SPSS-Dialogen „Einfügen“ statt „OK“ klicken und dann im Syntax-Fenster ausführen. So ist jeder Schritt gespeichert und lässt sich wiederholen.
+Agenda
+Block
+Inhalt
+Ergebnis
+✓
+0
+Vorbereitung & Entscheidungen
+Arbeitskopie, Rollen
+☐
+1
+Datenbereinigung
+sauberer Datensatz
+☐
+2
+Datenqualität prüfen
+finale Stichprobe N
+☐
+3
+Deskriptive Statistik
+Stichprobenbeschreibung
+☐
+4
+Skalen bilden & Reliabilität
+eine Variable je Hypothese
+☐
+5
+Hypothesentests
+Ergebnisse H1–H6
+☐
+6
+Sichern & Aufgaben verteilen
+To-do-Liste
+☐
+
+Codeplan: Hypothese → Variablen → Test
+Hypothese
+Variablen
+Neue Variable
+Test
+H1 Markennutzen TH attraktiver als UzK
+GESAMT1 (Gesamturteil)
+LEANG1 bis DIGITAL5 (21 Items)
+AUSLAND1–6 (gefiltert, separat)
+H1_Gesamt
+H1_Skala
+H1_Ausland
+unabhängiger t-Test, einseitig
+H2 Arbeitsmarktchancen TH besser
+BERUF1, BERUF2
+H2_Arbeitsmarkt
+unabhängiger t-Test, einseitig
+H3 Exzellenzstatus steigert Attraktivität der UzK
+EX1, EX2 (EX3 = Status vorher bekannt)
+H3_Exzellenz
+t-Test bei einer Stichprobe gegen 3
+H4 UzK hat höheres Prestige
+kein Item → offene Frage OFRG2
+OFRG2_KAT
+qualitativ (+ Fisher-Test explorativ)
+H5 TH hat besseres regionales Netzwerk
+BERUF2, BERUF3
+H5_Netzwerk
+unabhängiger t-Test, einseitig
+H6 TH bereitet besser auf den Beruf vor
+BERUF3 bis BERUF6
+H6_Praxis
+unabhängiger t-Test, einseitig
+
+
+
+Teil B: Schritt für Schritt
+Block 0  Vorbereitung & Entscheidungen
+☐  Arbeitskopie speichern, das Original nie verändern.
+SPSS:  Datei → Speichern unter → data_project_5194_BEREINIGT.sav
+☐  Rollen verteilen: eine Person klickt, eine liest vor und trägt ein. Nach jedem Block tauschen.
+☐  Signifikanzniveau: α = .05
+Bereits entschieden:
+– H1–H6 sind gerichtet (wie im Fragebogen formuliert) → einseitiger p-Wert. Bestätigt nur, wenn p ≤ .05 und die Richtung stimmt.
+– H4: kein statistischer Test möglich → qualitativ über OFRG2 auswerten und offen in den Limitationen nennen.
+– AUSLAND1–6 nicht in H1_Skala, weil nur ein Teil der Befragten diese Fragen gesehen hat → separat berichten.
+Block 1  Datenbereinigung
+Das große Bild: Die Daten aus Unipark sind Rohdaten. Darin steckt viel, was SPSS falsch verstehen würde: technischer Ballast, Codes wie -99, die keine echten Antworten sind, und Personen, die nur durchgeklickt haben. Rechnet ihr damit, kommen falsche Mittelwerte und damit falsche Testergebnisse heraus.
+Bereinigen heißt: den Datensatz so herrichten, dass jede Zahl, mit der SPSS rechnet, auch wirklich eine echte Antwort ist. Reihenfolge: erst aufräumen, dann rechnen.
+1A  ID
+Warum? Jede Person braucht eine feste Nummer. Wenn ihr später sortiert oder Fälle ausschließt, wisst ihr immer, wer gemeint ist (z. B. „Fall 72 hat nur 62 Sekunden gebraucht“).
+☐  Die Variable lfdn ist bereits eine eindeutige Nummer → als ID nutzen (Messniveau Nominal).
+1B  Unnötige Variablen löschen
+Warum? Von den 114 Variablen sind rund 50 Technik (Browser, IP-Adresse, Zeitstempel). Die braucht ihr nicht, sie machen den Datensatz nur unübersichtlich. Die IP-Adresse löscht ihr außerdem aus Datenschutzgründen. Ihr behaltet nur, was ihr auswertet, plus duration und dispcode für die Qualitätsprüfung.
+☐  Vorher den Erhebungszeitraum notieren: nach datetime sortieren (Daten → Fälle sortieren), dann ersten und letzten Fall ablesen.
+Erhebungszeitraum (von – bis)
+
+
+☐  Löschen (Spalte markieren → Entf): technische Variablen wie external_lfdn, tester, quality, lastpage, ext_host, ip_addr, browser, referer, device_type, alle participant_…, quota…, page_history, hflip, vflip, output_mode, javascript, flash, session_id, language, cleaned, ats, datetime, date_…, alle rts….
+☐  Behalten: lfdn, dispcode, duration und alle inhaltlichen Variablen von HOCHSCHULE bis WOHNORT.
+1C  Mehrfachantworten (FG1–FG11)
+Warum? Bei der Fächergruppe konnte man mehreres ankreuzen. SPSS speichert dafür eine Spalte pro Option (1 = angekreuzt, 0 = nicht). Ihr prüft, dass das stimmt, und korrigiert falsche Beschriftungen.
+☐  Kodierung prüfen (1 = gewählt, 0 = nicht gewählt), Messniveau Nominal.
+☐  Beschriftungen mit dem Fragebogen abgleichen. Hinweis: FG2 ist in SPSS als „Wirtschaftswissenschaften“ beschriftet, laut Fragebogen ist es „Rechtswissenschaften“ → korrigieren.
+1D  Negativ formulierte Items
+Warum? Wäre eine Frage negativ formuliert („Die Organisation ist chaotisch“), würde 5 dort „schlecht“ bedeuten statt „gut“. Bildet man daraus einen Mittelwert, heben sich die Antworten gegenseitig auf. Alle Fragen müssen in dieselbe Richtung zeigen.
+☐  Prüfen, ob alle Items positiv formuliert sind (hoher Wert = gut). Wenn ja: kein Umkodieren nötig.
+1E  Offene Antworten
+Warum? Mit Freitext kann SPSS nicht rechnen. Deshalb ordnet ihr die Antworten Kategorien mit Zahlen zu. So könnt ihr z. B. zählen, wie oft UzK- bzw. TH-Studierende „Prestige“ nennen. Das ist eure einzige Möglichkeit, H4 auszuwerten.
+☐  Häufigkeiten von OFRG2, OFRG3 und FG10 ansehen, Schreibweisen vereinheitlichen, leere Felder = -99 (als fehlend definieren).
+☐  Für H4: neue Variable OFRG2_KAT anlegen (numerisch, nominal) und jede Antwort einer Kategorie zuordnen:
+Code
+Kategorie
+Beispiele
+1
+Ruf / Prestige / Ansehen
+„guter Ruf“, „bekannt“, „Exzellenz“
+2
+Praxisbezug
+„praxisnah“, „Projekte mit Firmen“
+3
+Lehre / Betreuung
+„kleine Gruppen“, „nahe Dozierende“
+4
+Studienangebot
+„große Auswahl“
+5
+Lage / Campus
+„Köln“, „Campus“
+6
+Sonstiges
+
+-99
+keine Antwort
+
+
+Regel für Mehrfachnennungen: Der zuerst genannte Aspekt zählt. Die Regel im Methodenteil erwähnen.
+1F  Gruppenvariable
+Warum? Euer ganzer Vergleich steht auf der Variable HOCHSCHULE (1 = UzK, 2 = TH). Wäre hier etwas falsch, würden alle t-Tests die falschen Gruppen vergleichen.
+☐  HOCHSCHULE prüfen: Kommen nur 1 = UzK und 2 = TH vor? Messniveau Nominal.
+n UzK / n TH
+
+
+1G  Fehlende Werte (wichtigster Schritt!)
+Warum? Beispiel: Hat jemand beim Alter keine Angabe gemacht, trägt Unipark -99 ein. SPSS weiß nicht, dass -99 „keine Angabe“ bedeutet, und rechnet es als Alter mit. Der Altersdurchschnitt läge dann im Minus. Genauso würden 0-Werte (= nicht beantwortet) bei den Bewertungen den Mittelwert nach unten ziehen. Erst der Eintrag unter „Fehlend“ (engl. „Missing“) sorgt dafür, dass SPSS diese Codes beim Rechnen weglässt.
+Codes, die keine echte Antwort sind, müssen in der Variablenansicht in der Spalte „Fehlend“ eingetragen werden. Sonst rechnet SPSS sie in die Mittelwerte mit ein.
+Code
+Bedeutung
+Prüfen bei
+-77
+Frage nicht gezeigt (Filter)
+alle Items (meist schon definiert)
+-66 / -99
+nicht gesehen / keine Angabe
+ALTER: -99 kommt vor, ist aber nicht als fehlend definiert!
+0
+ohne Label, vermutlich „nicht beantwortet“
+AUSLAND1–6, BERUF3–6, GESCHL
+99
+„keine Angabe“
+GESCHL, ABSCHL, WOHNORT
+
+☐  Fehlende Werte überall eintragen. Tipp: die „Fehlend“-Zelle kopieren und in andere Variablen einfügen.
+☐  Kontrolle: Häufigkeiten von ALTER, BERUF3 und GESCHL → stehen -99 bzw. 0 jetzt unter „Fehlend“?
+1H  Variablenansicht final
+Warum? Endkontrolle: Stimmen Namen, Beschriftungen und Messniveau überall? Das Messniveau bestimmt, welche Auswertungen SPSS anbietet: Bewertungen sind „Metrisch“ (Scale), Hochschule und Geschlecht „Nominal“.
+☐  Messniveau: Bewertungsitems, ALTER, SEM, duration = Metrisch; HOCHSCHULE, GESCHL, ABSCHL, WOHNORT, FG…, OFRG1, EX3, AUSLAND0 = Nominal. Speichern!
+Block 2  Datenqualität prüfen
+Warum? Jetzt ist der Datensatz technisch sauber. Es können aber noch Personen drin sein, deren Antworten nichts taugen:
+– Zu schnell: Wer in einer Minute rund 40 Fragen beantwortet, hat kaum gelesen.
+– Durchgeklickt: Jemand kreuzt überall dieselbe Zahl an.
+– Viele Lücken: Wichtige Fragen sind leer geblieben.
+Diese Fälle schließt ihr aus. Das Wichtigste dabei: erst die Regel festlegen, dann anwenden, alles notieren. Im Bericht muss stehen, wie viele Personen ihr warum entfernt habt.
+Erst die Regel festlegen, dann anwenden und alles dokumentieren.
+☐  Bearbeitungsdauer: Histogramm von duration ansehen (Analysieren → Deskriptive Statistiken → Häufigkeiten → Diagramme). Extrem schnelle Fälle sind verdächtig. Werte von -1 bedeuten „Dauer nicht erfasst“ und sind kein automatischer Ausschluss.
+☐  Fehlende Werte pro Person: Transformieren → Variable berechnen → MV_Anzahl = NMISS(GESAMT1, LEANG1 TO DIGITAL5, BERUF1 TO BERUF6, EX1, EX2)
+☐  Durchklicken: SD_Items = SD(LEANG1 TO DIGITAL5). Ein Wert von 0 heißt: überall dieselbe Antwort.
+☐  Letzte Frage beantwortet? Nur UzK- und TH-Studierende im Datensatz?
+Kriterium
+Unsere Regel
+Anzahl ausgeschl.
+Bearbeitungsdauer
+
+
+Fehlende Werte
+
+
+Durchklicken
+
+
+Sonstiges
+
+
+
+☐  Fälle ausschließen: Zeilen löschen oder Daten → Fälle auswählen → „Falls Bedingung zutrifft“.
+
+Gesamt
+UzK
+TH
+N vorher
+
+
+
+N final
+
+
+
+
+Block 3  Deskriptive Statistik
+Ab hier wird gerechnet. Jeder Block beantwortet eine Frage:
+– Block 3 Deskriptiv: Wer hat überhaupt teilgenommen? Wie sehen die Antworten aus?
+– Block 4 Skalen: Pro Hypothese mehrere Fragen zu einem Wert zusammenfassen.
+– Block 5 t-Tests: Ist der Unterschied zwischen TH und UzK echt oder Zufall?
+Warum? Bevor ihr Hypothesen testet, müsst ihr (und später die Leser des Berichts) wissen, wer die Befragten sind. Unterscheiden sich die Gruppen z. B. stark in Fach oder Alter, kann das die Ergebnisse erklären.
+SPSS:  Daten → Datei aufteilen → Gruppen vergleichen → HOCHSCHULE
+SPSS:  Analysieren → Deskriptive Statistiken → Häufigkeiten → Demografie-Variablen → Statistiken: Mittelwert, SD, Min, Max
+Achtung: Danach „Datei aufteilen“ wieder ausschalten (→ Alle Fälle analysieren), sonst funktionieren die t-Tests nicht.
+Merkmal
+Gesamt
+UzK
+TH
+weiblich / männlich / divers (%)
+
+
+
+Alter M (SD)
+
+
+
+Bachelor / Master (%)
+
+
+
+Fachsemester M (SD)
+
+
+
+Wohnort vor Studium NRW (%)
+
+
+
+Hochschule war Erstwahl (%)
+
+
+
+Exzellenzstatus vorher bekannt (%)
+
+
+
+
+☐  Fächergruppe (Mehrfachauswahl): Analysieren → Mehrfachantworten → Variablensets definieren (FG1–FG9, gezählter Wert 1) → Kreuztabelle mit HOCHSCHULE.
+Fächerverteilung UzK vs. TH (Auffälligkeiten)
+
+
+☐  Offene Fragen: Kreuztabelle OFRG2_KAT × HOCHSCHULE (Spaltenprozente). OFRG3 nach Themen sichten.
+Größter Vorteil, häufigste Kategorie UzK / TH
+
+Verbesserungspotenzial, Hauptthemen UzK / TH
+
+Gute Zitate
+
+
+Block 4  Skalen bilden & Reliabilität
+Warum? Eine Hypothese wird meist über mehrere Fragen gemessen, der t-Test braucht aber einen Wert pro Person. Beispiel H6: Antwortet jemand bei BERUF3–6 mit 4, 5, 3 und 4, ergibt das H6_Praxis = (4+5+3+4) ÷ 4 = 4,0. Vorteile: ein Test pro Hypothese, verlässlicher als eine Einzelfrage (Ausreißer gleichen sich aus), und weniger Zufallsfunde als bei vielen Einzeltests. OFRG2_KAT ist ein Sonderfall: Hier werden keine Fragen zusammengefasst, sondern Freitext in Kategorien übersetzt (siehe 1E).
+Je Hypothese die Items zu einem Mittelwert pro Person zusammenfassen. Das geht erst, wenn Block 1G erledigt ist!
+SPSS:  Transformieren → Variable berechnen → Zielvariable + Ausdruck eintragen
+Zielvariable
+Ausdruck
+Reliabilität
+H1_Gesamt
+GESAMT1
+–
+H1_Skala
+MEAN(LEANG1 TO DIGITAL5)
+α = __
+H1_Ausland
+MEAN(AUSLAND1 TO AUSLAND6)
+α = __
+H2_Arbeitsmarkt
+MEAN(BERUF1, BERUF2)
+r = __
+H3_Exzellenz
+MEAN(EX1, EX2)
+r = __
+H5_Netzwerk
+MEAN(BERUF2, BERUF3)
+r = __
+H6_Praxis
+MEAN(BERUF3 TO BERUF6)
+α = __
+
+SPSS:  α: Analysieren → Skala → Reliabilitätsanalyse → Items → Modell Alpha
+SPSS:  r (bei 2 Items): Analysieren → Korrelation → Bivariat
+Faustregel: α ≥ .70 ist akzeptabel. Liegt α darunter, die Items einzeln berichten und das in den Limitationen erwähnen.
+Block 5  Hypothesentests
+Warum? Dass sich die Mittelwerte von TH und UzK in unserer Stichprobe unterscheiden, ist fast sicher. Ein kleiner Unterschied kann aber auch reiner Zufall sein (andere Befragte, anderes Ergebnis). Der t-Test prüft, ob der Unterschied groß genug ist, um ihn als „echt“ anzusehen (p ≤ .05). Erklärung siehe Teil C.
+Unabhängiger t-Test (H1, H2, H5, H6)
+SPSS:  Analysieren → Mittelwerte vergleichen → T-Test bei unabhängigen Stichproben
+Testvariablen: H1_Gesamt, H1_Skala, H1_Ausland, H2_Arbeitsmarkt, H5_Netzwerk, H6_Praxis
+Gruppenvariable: HOCHSCHULE → Gruppen definieren: 1 und 2
+Haken bei „Effektgrößen schätzen“ setzen (ab SPSS 27)
+Output lesen
+#
+Wo?
+Was tun?
+1
+Gruppenstatistiken
+n, M und SD je Hochschule eintragen
+2
+Levene-Test „Sig.“
+p > .05 → obere Zeile nehmen · p ≤ .05 → untere Zeile nehmen
+3
+Mittlere Differenz
+Wird gerechnet als UzK − TH. Bei „TH besser“ muss sie negativ sein.
+4
+t, df, einseitiges p
+Ältere SPSS-Versionen zeigen nur das zweiseitige p → durch 2 teilen (nur wenn die Richtung stimmt)
+5
+Cohen-d
+0,2 klein · 0,5 mittel · 0,8 groß
+
+Testkarte H1a: Gesamturteil
+Hypothese
+Der Markennutzen der TH Köln wird attraktiver wahrgenommen als der der UzK.
+Variable · Test
+H1_Gesamt · unabhängiger t-Test · gerichtet (TH > UzK) → einseitiges p
+
+UzK
+TH
+n / M / SD
+
+
+Levene p → Zeile oben/unten
+
+t(df) · p einseitig · d
+
+Entscheidung
+☐ bestätigt      ☐ nicht bestätigt
+Ergebnissatz
+
+
+Testkarte H1b: Skala Studienqualität
+Hypothese
+Wie H1, gemessen über 21 Items.
+Variable · Test
+H1_Skala · unabhängiger t-Test · gerichtet (TH > UzK) → einseitiges p
+
+UzK
+TH
+n / M / SD
+
+
+Levene p → Zeile oben/unten
+
+t(df) · p einseitig · d
+
+Entscheidung
+☐ bestätigt      ☐ nicht bestätigt
+Ergebnissatz
+
+
+Testkarte H2
+Hypothese
+Arbeitsmarktchancen werden mit TH-Abschluss besser eingeschätzt.
+Variable · Test
+H2_Arbeitsmarkt · unabhängiger t-Test · gerichtet (TH > UzK) → einseitiges p
+
+UzK
+TH
+n / M / SD
+
+
+Levene p → Zeile oben/unten
+
+t(df) · p einseitig · d
+
+Entscheidung
+☐ bestätigt      ☐ nicht bestätigt
+Ergebnissatz
+
+
+Testkarte H5
+Hypothese
+Die TH hat ein besseres regionales Unternehmensnetzwerk.
+Variable · Test
+H5_Netzwerk · unabhängiger t-Test · gerichtet (TH > UzK) → einseitiges p
+
+UzK
+TH
+n / M / SD
+
+
+Levene p → Zeile oben/unten
+
+t(df) · p einseitig · d
+
+Entscheidung
+☐ bestätigt      ☐ nicht bestätigt
+Ergebnissatz
+
+
+Testkarte H6
+Hypothese
+Die TH bereitet besser auf den Berufsalltag vor.
+Variable · Test
+H6_Praxis · unabhängiger t-Test · gerichtet (TH > UzK) → einseitiges p
+
+UzK
+TH
+n / M / SD
+
+
+Levene p → Zeile oben/unten
+
+t(df) · p einseitig · d
+
+Entscheidung
+☐ bestätigt      ☐ nicht bestätigt
+Ergebnissatz
+
+
+Zusatz H1_Ausland (nur berichten): M UzK / M TH, t, p
+
+
+Testkarte H3: Exzellenzstatus
+SPSS:  Analysieren → Mittelwerte vergleichen → T-Test bei einer Stichprobe → H3_Exzellenz → Testwert: 3
+Frage: Liegt die Zustimmung im Schnitt über „weder noch“ (3)? Optional zusätzlich zwei unabhängige t-Tests: nach HOCHSCHULE und nach EX3 (vorher bekannt: ja/nein).
+
+gegen 3
+UzK vs. TH
+bekannt ja vs. nein
+M (SD)
+
+
+
+t(df) · p · d
+
+
+
+
+Entscheidung H3 + Ergebnissatz
+
+
+Testkarte H4: Prestige
+Kein t-Test möglich. Vergleich: Wie viel Prozent nennen „Ruf/Prestige“ (OFRG2_KAT = 1) als größten Vorteil? Optional explorativ: Kreuztabelle → Statistiken → Chi-Quadrat → exakter Test nach Fisher ablesen.
+
+UzK
+TH
+„Ruf/Prestige“ genannt: n (%)
+
+
+Fisher-Test p (explorativ)
+
+
+Formulierung (z. B. „H4 konnte nicht inferenzstatistisch geprüft werden; die offenen Antworten liefern jedoch einen Hinweis …“)
+
+
+Ergebnis-Übersicht (Tabelle für den Bericht)
+H
+UzK M (SD)
+TH M (SD)
+t(df)
+p
+d
++ / –
+H1a
+
+
+
+
+
+
+H1b
+
+
+
+
+
+
+H2
+
+
+
+
+
+
+H3
+M = __ (gegen Testwert 3)
+
+
+
+
+H4
+qualitativ: Ruf/Prestige UzK __ % vs. TH __ %
+
+H5
+
+
+
+
+
+
+H6
+
+
+
+
+
+
+
+Block 6  Sichern & Aufgaben verteilen
+☐  Datensatz (.sav), Output (.spv) und Syntax (.sps) speichern.
+Aufgabe
+Wer
+Bis
+Methodenteil (Erhebung, Stichprobe, Bereinigung)
+
+
+Ergebnisteil (deskriptiv + Hypothesen)
+
+
+Diskussion: Markensteuerrad (Markennutzen), Empfehlungen für die TH
+
+
+Limitationen (siehe Teil D)
+
+
+Präsentation
+
+
+KI-Nutzung dokumentieren
+
+
+Daten löschen
+
+31.03.2027
+
+Notizen / offene Fragen an die Professorin:
+
+
+
+Teil C: Kurz erklärt
+Deskriptiv vs. Inferenzstatistik
+Deskriptiv beschreibt nur unsere Stichprobe (Prozente, Mittelwerte). Inferenzstatistik prüft, ob ein Ergebnis wahrscheinlich auch für alle Studierenden gilt (Grundgesamtheit) oder nur Zufall ist.
+Mittelwert (M) und Standardabweichung (SD)
+M = Durchschnitt. SD = wie stark die Antworten um den Durchschnitt streuen. Kleine SD: alle sehen es ähnlich. Große SD: die Meinungen gehen auseinander.
+Hypothese H1 und Nullhypothese H0
+H1 ist unsere Vermutung („Die TH wird besser bewertet“). H0 ist das Gegenteil („Es gibt keinen Unterschied“). Getestet wird eigentlich die H0: Sind die Daten so deutlich, dass wir sie verwerfen können?
+Gerichtet vs. ungerichtet
+Ungerichtet → zweiseitiger Test
+Gerichtet → einseitiger Test
+„TH und UzK werden unterschiedlich bewertet.“
+„Die TH wird besser bewertet als die UzK.“
+Egal, wer besser ist
+Richtung muss stimmen, sonst nicht bestätigt
+zweiseitiges p
+einseitiges p (= zweiseitig ÷ 2)
+
+Die Richtung muss vor der Auswertung feststehen und begründet sein. Bei uns sind alle Hypothesen gerichtet.
+p-Wert
+Wie wahrscheinlich wäre unser Ergebnis, wenn es in Wirklichkeit keinen Unterschied gäbe? Ist p sehr klein, glauben wir nicht mehr an Zufall.
+p ≤ .05 → signifikant → H0 verwerfen, H1 gestützt
+p > .05 → nicht signifikant → H1 nicht bestätigt
+SPSS zeigt „,000“ → schreibt p < .001
+Achtung: Nicht signifikant heißt nicht „kein Unterschied“, sondern „nicht nachweisbar“. Das passiert bei kleinen Stichproben oft. Und signifikant heißt nicht automatisch „großer Unterschied“: Dafür gibt es die Effektstärke.
+t-Test
+Prüft, ob sich zwei Mittelwerte signifikant unterscheiden. Je größer der Unterschied und je kleiner die Streuung, desto größer t und desto kleiner p.
+Variante
+Wann?
+Bei uns
+unabhängig
+zwei verschiedene Gruppen
+UzK vs. TH (H1, H2, H5, H6)
+abhängig
+dieselben Personen bewerten zwei Dinge
+nicht genutzt
+eine Stichprobe
+Mittelwert vs. fester Wert
+H3: gegen 3
+
+df (Freiheitsgrade): hängen von der Stichprobengröße ab; beim unabhängigen t-Test gilt n₁ + n₂ − 2.
+Levene-Test
+Prüft, ob beide Gruppen ähnlich stark streuen. Er entscheidet nur, welche Zeile des t-Tests ihr ablest (siehe Block 5).
+Effektstärke (Cohens d)
+Sagt, wie groß ein Unterschied ist: 0,2 = klein, 0,5 = mittel, 0,8 = groß.
+Cronbachs Alpha
+Prüft, ob mehrere Items dasselbe messen, sodass man sie zu einem Mittelwert zusammenfassen darf. Ab .70 ist das in Ordnung.
+Ergebnisse berichten
+„TH-Studierende (M = __, SD = __) bewerteten X besser als UzK-Studierende (M = __, SD = __), t(__) = __, p = __ (einseitig), d = __. H_ wird bestätigt.“
+
+
+Teil D: Limitationen
+Gemeinsam abhaken, was in den Bericht kommt, und eigene Punkte ergänzen.
+☐  Kleine Stichprobe, besonders bei der UzK: Echte Unterschiede werden eventuell nicht signifikant.
+☐  Nicht repräsentativ: Gelegenheitsstichprobe über eigene Kanäle, wahrscheinlich viele aus dem eigenen Umfeld (TH, Wirtschaft).
+☐  Eigenbild statt Fremdbild: Jede Person bewertet nur die eigene Hochschule. Wir messen Zufriedenheit, nicht die Wahrnehmung der Marke von außen.
+☐  Unterschiedliche Fächer an TH und UzK können Unterschiede erklären (Störfaktor).
+☐  Messung passt nur teilweise zu den Hypothesen: Die Items messen eher Angebote als „Arbeitsmarktchancen“ (H2) oder ein „regionales Netzwerk“ (H5). H2, H5 und H6 teilen sich Items.
+☐  H3: keine Kontrollgruppe, Info direkt davor gezeigt, suggestive Formulierung → kein kausaler Nachweis.
+☐  H4: kein Item zu Prestige → nur qualitativer Hinweis über die offene Frage.
+☐  Skalenniveau: Die 1–5-Bewertungen sind streng genommen ordinal, wurden aber als metrisch behandelt (üblich, aber erwähnenswert).
+☐  Datenqualität: keine Aufmerksamkeitsfrage, viele fehlende Altersangaben, Kategorisierung der offenen Antworten durch uns selbst (subjektiv).
+☐  Selbstauskunft: soziale Erwünschtheit und Loyalität zur eigenen Hochschule möglich.
+Weitere Limitationen / Ausblick (z. B. künftige Studien: Prestige-Skala, Fremdbild, größere Stichprobe):
+
+
+## word/footer1.xml
+Auswertungsplan Brand Management · TH Köln vs. Universität zu Köln · Seite 1 von 1

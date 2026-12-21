@@ -1,0 +1,97 @@
+# Extrahierter Text aus: ToDo_Markenanalyse_TH_Koeln.docx
+(Bilder im Dokument: 0; Original unverändert in sharepoint/)
+
+## Haupttext
+To-Do-Liste: Markenanalyse TH Köln
+Brand Management (Prof. Dr. Linn Zaglauer) · Gruppenprojekt · Vergleichsmarke: Universität zu Köln
+Die Aufgabe in Kürze
+Laut Aufgabenstellung arbeiten wir als Team in der Marketingabteilung eines großen Unternehmens. Der neu berufene Vorstand beauftragt uns mit einer Markenanalyse. Wir sollen:
+die IST-Markenidentität der Unternehmensmarke erfassen,
+eine kleine empirische Erhebung mit statistischer Auswertung in die IST-Analyse integrieren, in der wir unsere Marke mit einer Konkurrenzmarke vergleichen,
+daraus die SOLL-Markenidentität ableiten.
+Übertragen auf unser Projekt:
+Aufgabenstellung
+Unser Projekt
+Großes, bekanntes Unternehmen
+TH Köln
+Unternehmensmarke
+Dachmarke „TH Köln“
+Konkurrenzmarke
+Universität zu Köln
+Neu berufener Vorstand
+Hochschulleitung / Präsidium
+Ziel: Markenmanagement optimieren
+SOLL-Identität mit klaren Empfehlungen
+
+Prozess laut Vorlesung (Esch 2018, S. 113): 1 Situationsanalyse → 2A IST Innensicht → 2B IST Außensicht → Synthese & Bewertung IST → 3 SOLL-Markenidentität → (4 Positionierungsstrategie → 5 Umsetzung → 6 Controlling). Laut handschriftlicher Notiz auf den Folien umfasst die Präsentation die Schritte 1–3, und die Erhebung konzentriert sich auf einen Quadranten des Markensteuerrads.
+Markensteuerrad nach Esch: Markenkompetenz (Wer bin ich?) · Markenattribute (Welche Eigenschaften habe ich?) · Markennutzen (Was biete ich an?) · Markentonalität (Wie bin ich?) · Markenbild (Wie trete ich auf?)
+Phase A: Auswertung der Umfrage (IST-Außensicht, 2B)
+Datensatz in SPSS aufbereiten: unvollständige Fälle und auffällige Antwortmuster prüfen, fehlende Werte definieren
+Variablenansicht pflegen: Skalenniveau, Wertelabels (z. B. 1 = TH, 2 = Uni), Variablennamen
+Negativ formulierte Items umpolen (Transformieren → Umcodieren in andere Variablen)
+Stichprobe beschreiben: n, Geschlecht, Alter, Bachelor/Master, Zugehörigkeit TH bzw. Uni Köln
+Deskriptive Statistik: Mittelwerte und Standardabweichungen pro Item, getrennt für TH Köln und Uni Köln
+Falls mehrere Items ein Konstrukt messen: Reliabilität prüfen (Cronbachs Alpha ≥ 0,7) und Indizes bilden (MEAN)
+Hypothesen final festlegen (mindestens 3) und für jede den passenden T-Test bestimmen (unabhängig, gepaart oder eine Stichprobe)
+T-Tests rechnen: Levene-Test beachten, t, df, p und Cohen's d notieren
+Pro Hypothese festhalten: angenommen oder verworfen, mit kurzer Interpretation
+Falls Korrelationen gerechnet werden: begründen, warum (Hinweis auf den Folien)
+Ergebnisse visualisieren (z. B. Balkendiagramm oder Polaritätenprofil TH vs. Uni Köln)
+Ergebnisse dem untersuchten Quadranten des Markensteuerrads zuordnen
+Verantwortlich: ______________________     Deadline: ______________
+Phase B: IST-Innensicht recherchieren (2A, Sekundärforschung)
+Frage: Wie sieht und präsentiert sich die TH Köln selbst?
+Leitbild, Mission und Vision der TH Köln
+Hochschulentwicklungsplan bzw. Strategiepapiere
+Website, Social Media, Imagekampagnen, Slogans
+Auftritt nach außen durch die Präsidentin (Interviews, Reden, Pressemitteilungen)
+Corporate Design: Logo, Farben, Bildsprache, Typografie
+Prüfen, ob es bereits Daten zur Wahrnehmung der TH Köln gibt (Rankings, Studien, Befragungen)
+Markensteuerrad IST-Innensicht befüllen (alle Quadranten, Schwerpunkt auf unserem Quadranten)
+Verantwortlich: ______________________     Deadline: ______________
+Phase C: Situationsanalyse (Schritt 1)
+TH Köln: Kennzahlen (Studierende, Fakultäten, Standorte, Mitarbeitende), Geschichte, Profil
+Zielgruppe(n) beschreiben: demografisch, sozioökonomisch, psychografisch, verhaltensbezogen (Folie 18)
+Optional: Persona für die Kernzielgruppe erstellen (wie im Bolia-Beispiel)
+Wettbewerbsanalyse: Uni Köln als direkte Konkurrenz, ggf. weitere Kölner Hochschulen
+Optional: Porters Five Forces auf den Hochschulmarkt anwenden
+Begründen, warum die Uni Köln die Vergleichsmarke ist (gleicher Standort, gleiche Zielgruppe; Folie 32: „Ohne Vergleichsmarke keine Einordnung“)
+Literatur zu Hochschulmarken bzw. Branchen-Exzellenzunis recherchieren (Feedback von Prof. Zaglauer)
+Verantwortlich: ______________________     Deadline: ______________
+Phase D: Synthese & Bewertung der IST-Markenidentität
+Innensicht und Außensicht gegenüberstellen: Wo stimmen sie überein, wo gibt es Lücken? (Folie 26: Innensicht ≠ Außensicht)
+TH Köln und Uni Köln vergleichen: Wo ist die TH stärker, wo schwächer?
+Stärken und Schwächen im Markensteuerrad verorten
+Empirische Befunde als Belege direkt im IST-Steuerrad einbauen
+Optional: Points-of-Parity und Points-of-Difference erkennen (Folie 47)
+Verantwortlich: ______________________     Deadline: ______________
+Phase E: SOLL-Markenidentität ableiten (Schritt 3)
+Für jedes Merkmal entscheiden: beibehalten oder neu/stärken (wie im Amazon-Beispiel, Folie 43)
+Jedes Soll-Merkmal mit einem Befund aus Umfrage oder Synthese begründen
+Prüfen (Zusatzwissen nach Esch): Ist das Merkmal relevant für die Zielgruppe, differenzierend gegenüber der Uni Köln, glaubwürdig und langfristig tragfähig?
+SOLL-Markensteuerrad als Folie erstellen
+Gegenüberstellung IST vs. SOLL als Übersicht aufbereiten
+Verantwortlich: ______________________     Deadline: ______________
+Phase F: Management-Empfehlungen
+3–5 konkrete Handlungsempfehlungen an das Präsidium formulieren
+Optional: kurzer Ausblick auf eine mögliche Positionierungsstrategie (beibehalten, umpositionieren, neu positionieren; Folie 51)
+Kritische Reflexion: Limitationen der Studie (Stichprobe, Skalenniveau, nur ein Quadrant, Selbstselektion)
+Verantwortlich: ______________________     Deadline: ______________
+Phase G: Präsentation erstellen
+Orientierung: „Top 10 Hacks für gute (wissenschaftliche) Präsentationen“, Folie 42
+Einstieg im Rollenspiel-Rahmen: „Das Präsidium hat uns beauftragt …“, Forschungsfrage klar benennen
+Theorie: Markenidentität vs. Markenimage, Markensteuerrad nach Esch, Prozess nach Esch
+Methodik transparent darstellen: Fragebogen, Stichprobe, Hypothesen, Auswertungsverfahren
+Ergebnisse objektiv berichten (APA-Format: t(df) = …, p = …, d = …)
+IST-Steuerrad (innen/außen), Synthese, SOLL-Steuerrad
+Fazit: Forschungsfrage beantworten, Kernerkenntnisse, Empfehlungen, Ausblick
+Storyline prüfen: Jede Folie knüpft an die vorherige an
+Layout vereinheitlichen, wenig Text, Abbildungen selbst erstellen, Quellen angeben
+Rollen und Redeanteile in der Gruppe verteilen
+Probedurchlauf mit Zeitmessung
+Verantwortlich: ______________________     Deadline: ______________
+Bei Prof. Zaglauer klären
+Gehören Positionierungsstrategie (Schritt 4) und Umsetzung (Schritt 5) zur Präsentation, oder reichen die Schritte 1–3?
+Muss das SOLL-Steuerrad komplett sein oder nur für den untersuchten Quadranten?
+Wie lang soll die Präsentation sein, und gibt es eine Vorlage?
+Wie wird bewertet, und muss zusätzlich etwas schriftlich abgegeben werden (z. B. SPSS-Output)?

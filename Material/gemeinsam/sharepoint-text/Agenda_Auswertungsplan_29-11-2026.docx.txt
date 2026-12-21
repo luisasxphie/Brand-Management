@@ -1,0 +1,143 @@
+# Extrahierter Text aus: Agenda_Auswertungsplan_29-11-2026.docx
+(Bilder im Dokument: 0; Original unverändert in sharepoint/)
+
+## Haupttext
+Brand Management: Meeting-Agenda & Auswertungsplan
+
+Zu berechnen:
+P-Wert
+Independent T-Test (Vergleich zweier Stichproben  UzK vs. TH
+Hypothesen ablehnen bzw. annehmen
+
+
+
+Umfrage „Hochschulmarken im Vergleich“ (TH Köln vs. Universität zu Köln) · Meeting am 29.11.2026
+Forschungsfrage: Wie bewerten aktuell Studierende den Markennutzen (funktional und psychosozial) der TH Köln im Vergleich zur Uni Köln?
+Stand: Grundlage sind euer Konzept und die Vorlesungsunterlagen. Die Fragen der Online-Umfrage lagen nicht vor; die Zuordnung der Item-Nummern ist daher noch offen.
+2. Was wird ausgewertet?
+2.1 Datenbereinigung (zuerst)
+ID je Person vergeben, irrelevante Variablen löschen, Gruppen A/B korrekt zuordnen
+Negativ formulierte Items umkodieren, fehlende Werte und „keine Angabe“ einheitlich kodieren, offene Antworten vereinheitlichen
+Qualität prüfen: Aufmerksamkeitsfrage, Bearbeitungsdauer, letzte Frage beantwortet, Anzahl fehlender Werte, Passung zur Zielgruppe
+Ausschlusskriterien vorab festlegen und jeden Ausschluss dokumentieren
+2.2 Stichprobenbeschreibung (deskriptiv)
+n gesamt und je Hochschule, Geschlecht (%), Alter (M, SD)
+Bachelor/Master, Fakultät, Studiendauer, Herkunft/Bundesland
+Woher bekannt, TH/Uni erste Wahl, Wunschhochschule (Häufigkeiten, Kreuztabellen)
+Je Item: Häufigkeiten, M, SD
+2.3 Hypothesentests
+Je Hypothese die zugehörigen Items zu einem Mittelwert zusammenfassen. Empfehlung zusätzlich zur Vorlesung: vorher Cronbachs Alpha prüfen.
+Hypothese
+Nutzen
+Vergleich / Test
+Items
+H1: Attraktivität der Marken unterscheidet sich
+offen (Gesamturteil)
+TH-Wert vs. Uni-Wert, ungerichtet (zweiseitig)
+
+H2: Arbeitsmarktchancen mit TH-Abschluss höher
+funktional
+TH vs. Uni, gerichtet
+
+H3: Exzellenzstatus steigert Attraktivität der Uni
+offen
+Nur mit passendem Design prüfbar (siehe 3)
+
+H4: Uni hat höheres Prestige
+psychosozial
+Uni vs. TH, gerichtet
+
+H5: TH hat besseres regionales Unternehmensnetzwerk
+funktional
+TH vs. Uni, gerichtet
+
+H6: TH bereitet besser auf den Berufsalltag vor
+funktional
+TH vs. Uni, gerichtet
+
+
+Welcher t-Test?
+Dieselbe Person bewertet beide Hochschulen: t-Test für abhängige Stichproben
+Zwei getrennte Gruppen bewerten dieselbe Sache: t-Test für unabhängige Stichproben
+Ergebnisdarstellung: M, SD, t(df), p (Signifikanz bei p ≤ .05), Hypothese bestätigt/abgelehnt als Tabelle. Zusätzlich Effektstärke (z. B. Cohens d) angeben.
+2.4 Moderatoren und Zusatzanalysen
+Je Hypothese: TH- vs. Uni-Studierende (Eigen- und Fremdbild)
+Geschlecht, Alter (jünger/älter), Bachelor/Master, Studienrichtung (z. B. WiSo vs. Schmalenbach)
+Vorher Gruppengrößen prüfen; sehr kleine Gruppen nur deskriptiv berichten
+2.5 Interpretation für die Marke TH Köln
+Ergebnisse im Markensteuerrad (Quadrant Markennutzen) einordnen: Stärken und Schwächen gegenüber der Uni
+Außensicht (IST) beschreiben und daraus Empfehlungen zur Positionierung ableiten (Points-of-Difference / Points-of-Parity)
+Limitationen nennen: Stichprobe, Repräsentativität, Skalenniveau
+. 4. To-do-Liste
+☐
+Aufgabe
+Wer
+Bis
+☐
+Fragebogen exportieren (alle Fragen, beide Versionen) und im Projektordner ablegen
+
+
+☐
+Codeplan erstellen: Item → Hypothese, Skala, Umkodierung
+
+
+☐
+Prüfen: mind. 40 Items, Demografie, Bilder, Aufmerksamkeitsfrage
+
+
+☐
+A/B-Design und H3 entscheiden
+
+
+☐
+Quellen für H5 und H6 suchen, Quellen für H1–H4 gegenlesen
+
+
+☐
+Zuordnung von H1 und H3 zum Markennutzen festlegen
+
+
+☐
+Falls noch nicht live: Pre-Test und Test der Datenspeicherung
+
+
+☐
+Umfragelink über eigene Kanäle teilen, Reminder senden, Offline-Termin festlegen
+
+
+☐
+Rücklauf je Hochschule und Untergruppe kontrollieren
+
+
+☐
+Daten exportieren und bereinigen (SPSS)
+
+
+☐
+Deskriptive Auswertung
+
+
+☐
+t-Tests H1–H6
+
+
+☐
+Moderatoranalysen
+
+
+☐
+Interpretation, Empfehlungen, Limitationen
+
+
+☐
+KI-Nutzung dokumentieren (Tool und Zweck)
+
+
+☐
+Daten bis 31.03.2027 löschen (laut Einleitung der Umfrage)
+
+31.03.2027
+
+
+## word/footer1.xml
+1

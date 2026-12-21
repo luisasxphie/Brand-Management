@@ -1,0 +1,1333 @@
+# Extrahierter Text aus: Studie/Archiv/Fragebogen_V1.docx
+(Bilder im Dokument: 0; Original unverändert in sharepoint/)
+
+## Haupttext
+Fragebögen zum Markennutzen: TH Köln und Universität zu Köln im Vergleich
+
+Claude Verbesserungen:
+Nur 20 Items pro Fragebogen 
+Nicht das Wort “Hochschulmarke” oder “Marke” verwenden. Wir wollen zwar die TH und Uni köln als Marke vergleichen aber nicht direjt im Fragebogen sie als Marken beschrueben, erst dann in der auswertung darauf eingehen 
+k.A. nur bei demografischen Fragen einbeziehen. Sonst soll es nur die Möglichkeiten 1-6 oder anderre Bewertungsmöglichkeiten geben sodass man sich entscheiden muss
+Gib uns nur die reinen Fragebögen ohne Schnickschnack und Auswertung/codierung usw. Wirklich nur übersichtlich und einfach die Fragen 
+Kein konjunktiv bei den Fragen erwähnen (klare Aussagen) 
+Die Fragebögen bitte separat halten also in dem TH Köln Fragebogen nichts zur Uni Köln fragen und anders herum. 
+Demografische Antworten am Anfang nicht am Ende 
+Die Änderungen berücksichtigen die wir bereits gemacht haben (einige Fragen geklöscht)
+Wir haben den ersten Fragebogen (Fragebogen A rund um die TH Köln) aschon überarbeitet inklusive demografiefragen. Passe entsprechend auch den zweiten Fragebogen gemäß unserer Änderungen an, sodass beide Fragebögen gleich aufgebaut sind. 
+
+Überblick
+Forschungsfrage: Wie bewerten aktuell Studierende in NRW den Markennutzen der TH Köln im Vergleich zur Uni Köln? (Markennutzen = funktionaler + psychosozialer Nutzen, Quadrant „Was biete ich an?“ im Markensteuerrad nach Esch, 2018)
+Auslöser: Die Universität zu Köln hat den Exzellenzstatus erhalten → möglicher stärkerer Wettbewerb um Studierende in Köln
+Design: zwei getrennte Fragebögen (Fremdbild)
+Fragebogen A: Studierende der Uni Köln bewerten die TH Köln
+Fragebogen B: Studierende der TH Köln bewerten die Uni Köln
+Umfang je Fragebogen: 20 hypothesenbezogene Items (6 Hypothesen, Vorgabe: mind. 40), 3 Qualitätskontrollen, 4 Screening-/Kontrollfragen, 9 Demografie-/Moderatorfragen, insgesamt 59 nummerierte Fragen, ca. 10–12 Minuten
+Bilder: je Fragebogen 3 Abbildungen (Logo, Campusfoto, Exzellenz-Information) als Platzhalter eingefügt
+Zuordnung: Jede Frage trägt eine Hypothesen-Kennung (H1–H6). Ausnahmen laut Vorlesung: Demografie, Screening, Kontrollvariablen und Qualitätschecks (eigene Kennung)
+Hypothesen und Zuordnung der Fragen
+H
+Hypothese (Wortlaut Gruppenarbeit)
+Dimension
+Items A
+Items B
+Prüfverfahren
+H1
+Die wahrgenommene Attraktivität der Hochschulmarke unterscheidet sich zwischen der TH Köln und der Universität zu Köln.
+Gesamtbewertung der Marke
+Q5–10
+Q5–10
+Independent t-Test (zweiseitig), A vs. B
+H2
+Studierende bewerten die Chancen auf dem Arbeitsmarkt mit einem Abschluss an der TH Köln besser ein als mit einem Abschluss an der Uni zu Köln.
+Funktionaler Nutzen
+Q11–17
+Q11–17
+Independent t-Test (einseitig: TH > Uni)
+H3
+Der neugewonnene Exzellenzstatus der Uni Köln steigert die Attraktivität der Hochschulmarke Uni zu Köln.
+Markenattraktivität im Kontext Exzellenzstatus
+Q40–42 (M1)
+Q44–46 (M2)
+Q47–49 (direkt)
+Q40–42 (M1)
+Q44–46 (M2)
+Q47–49 (direkt)
+Dependent t-Test M1 vs. M2 (einseitig); t-Test gegen festen Wert (Skalenmitte 3,5) für die direkten Items
+H4
+Studierende schreiben der Uni Köln ein höheres Prestige zu als der TH Köln.
+Psychosozialer Nutzen
+Q18–21, Q23–25
+Q18–21, Q23–25
+Independent t-Test (einseitig: Uni > TH)
+H5
+Studierende schreiben der TH Köln ein besseres regionales Unternehmensnetzwerk zu als der Uni Köln.
+Funktionaler Nutzen
+Q26–32
+Q26–32
+Independent t-Test (einseitig: TH > Uni)
+H6
+Studierende denken, dass die TH Köln sie besser auf den Berufsalltag vorbereitet.
+Funktionaler Nutzen
+Q33–39
+Q33–39
+Independent t-Test (einseitig: TH > Uni)
+
+Nicht hypothesenbezogen (A / B): Screening Q1 / Q1; Kontrollvariablen Q2–3, Q50 / Q2–3, Q50; Qualitätskontrollen Q4, Q22, Q43 / Q4, Q22, Q43; Demografie/Moderatoren Q51–59 / Q51–59.
+2  Design, Auswertung und Codierung
+Designentscheidungen
+Skala: 6-stufig, gerade Anzahl (keine Mittelposition), damit sich niemand in die Mitte flüchtet; Anker symmetrisch (3 negativ / 3 positiv); überall dieselbe Skala (Einheitlichkeit)
+„Keine Angabe“ als eigene Option statt Pflichtantwort; Codierung −99
+Parallelität und Neutralität: Items in A und B wortgleich bis auf den Hochschulnamen; neutrale Abschnittsüberschriften, nur ein Aspekt pro Item
+Je Konstrukt 6–7 Items (H3: 3 + 3 + 3), davon ein negativ formuliertes (r) → Index je Hypothese, Reliabilität per Cronbach’s α (Ziel ≥ .70)
+H3 als Vorher-Nachher-Messung (wie IKEA-Beispiel in M1): Messung 1 → Information zum Exzellenzstatus → Messung 2 mit identischen Items
+Reihenfolge: Abschnitte 3–7 und die Items darin randomisieren; Abschnitt 8 (H3) bleibt fix am Ende, damit der Stimulus die übrigen Antworten nicht beeinflusst
+Fragebogen A – Bewertung der TH Köln durch Studierende d
+Befragte: Studierende (aktuell eingeschrieben)
+Bewertungsobjekt: TH Köln (Fremdbild); Ausnahme: Abschnitt 8 zum Exzellenzstatus bezieht sich in beiden Fragebögen auf die Universität zu Köln
+Skala: durchgehend 6-stufig (1 = stimme überhaupt nicht zu bis 6 = stimme vollkommen zu) plus „keine Angabe“
+Hyp.-Spalte und Zuordnungszeilen dienen nur der Abgabe und werden in der Online-Version ausgeblendet.
+
+Abschnitt 0 – Begrüßung, Information, Datenschutz
+Herzlich willkommen und danke für deine Teilnahme!
+Diese Befragung ist Teil eines Studienprojekts im Modul Brand Management (Master Marktorientierte Unternehmensführung, TH Köln; Betreuung: Prof. Dr. Linn Zaglauer). Es geht darum, wie Studierende Hochschulen in Köln wahrnehmen.
+Dauer: ca. 10–12 Minuten. Es gibt keine richtigen oder falschen Antworten, entscheidend ist dein persönlicher Eindruck. Bitte antworte spontan und ehrlich.
+Datenschutz: Die Teilnahme ist freiwillig und anonym. Es werden keine Namen oder Kontaktdaten erhoben. Die Daten werden nur für dieses Studienprojekt und ausschließlich in zusammengefasster Form ausgewertet (Verarbeitung gemäß DSGVO). Du kannst die Befragung jederzeit abbrechen.
+Kontakt bei Fragen: [E-Mail der Gruppe einfügen]
+☐  Ich habe die Hinweise gelesen und nehme freiwillig teil.
+
+Abschnitt 1 – Einstieg und Screening
+Q1   An welcher Hochschule bist du aktuell eingeschrieben (Hauptstudiengang)?
+☐  Universität zu Köln
+☐  TH Köln
+☐  Andere Hochschule in NRW
+☐  Ich bin derzeit nicht eingeschrieben oder an einer Hochschule außerhalb von NRW
+
+Q2   Woher kennst du die TH Köln? (Mehrfachantworten möglich)
+☐  Freunde, Familie oder Bekannte
+☐  Social Media
+☐  Werbung, Plakate oder Veranstaltungen
+☐  Medien und Presse (bspw. Fernsehen oder Zeitung)
+☐  Praktikum, Beruf oder Kooperationen
+☐  Recherche zur Studienwahl
+☐  Sonstiges, nämlich: ________
+☐  Ich kenne die TH Köln nicht (Ausschlussfrage)
+
+Q3   Wie gut kennst du die TH Köln?
+1 = sehr schlecht  ·  6 = sehr gut  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+Q3
+Ich kenne die TH Köln…
+○
+○
+○
+○
+○
+○
+Zuordnung: Kontrollvariable (Kenntnisgrad der Zielhochschule)
+Abschnitt 2 – Stimulus: Eindruck der Hochschule
+Bitte sieh dir die folgenden Abbildungen zur TH Köln in Ruhe an. Dazu folgen anschließend einige Fragen.
+LOGO UNIVERSITÄT ZU KÖLN 
+Abb. 1: Logo der Uni Köln. Quelle: [einfügen]
+
+Q4   Welche Hochschule wurde in den Abbildungen gezeigt? --> Aufmerksamkeitsfrage 
+☐  TH Köln
+☐  Universität zu Köln
+☐  Universität Bonn
+☐  RWTH Aachen
+☐  Das weiß ich nicht mehr
+Abschnitt 3 – Allgemeiner Eindruck
+Bitte gib an, inwieweit du den folgenden Aussagen zur TH Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q5
+Die TH Köln ist als Hochschulmarke attraktiv.
+○
+○
+○
+○
+○
+○
+○
+H1
+Q6
+Ich habe insgesamt ein positives Bild von der TH Köln.
+○
+○
+○
+○
+○
+○
+○
+H1
+Q7
+Als Studienort wäre die TH Köln für mich interessant.
+○
+○
+○
+○
+○
+○
+○
+H1
+Q8
+Die TH Köln hebt sich positiv von anderen Hochschulen ab.
+○
+○
+○
+○
+○
+○
+○
+H1
+Q10
+Die TH Köln spricht mich als Marke nicht an.
+○
+○
+○
+○
+○
+○
+○
+H1 (r)
+
+Abschnitt 4 – Berufsperspektiven
+Bitte gib an, inwieweit du den folgenden Aussagen zur TH Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q11
+Mit einem Abschluss der TH Köln habe ich gute Chancen auf dem Arbeitsmarkt 
+○
+○
+○
+○
+○
+○
+○
+H2
+Q13
+Arbeitgeber schätzen einen Abschluss der TH Köln.
+○
+○
+○
+○
+○
+○
+○
+H2
+Q15
+Ein Abschluss der TH Köln erhöht die Chance auf eine gut bezahlte Stelle.
+○
+○
+○
+○
+○
+○
+○
+H2
+Q16
+Ein Abschluss der TH Köln verschafft Vorteile im Bewerbungsprozess.
+○
+○
+○
+○
+○
+○
+○
+H2
+Q17
+Ein Abschluss der TH Köln verbessert die Jobchancen NICHT merklich.
+○
+○
+○
+○
+○
+○
+○
+H2 (r)
+
+Abschnitt 5 – Ansehen und Image
+Bitte gib an, inwieweit du den folgenden Aussagen zur TH Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q18
+Die TH Köln genießt ein hohes Ansehen in der Gesellschaft.
+○
+○
+○
+○
+○
+○
+○
+H4
+Q20
+Ein Abschluss der TH Köln verleiht sozialen Status.
+○
+○
+○
+○
+○
+○
+○
+H4
+Q21
+Ich wäre stolz darauf, einen Abschluss der TH Köln zu haben.
+○
+○
+○
+○
+○
+○
+○
+H4
+
+Abschnitt 6 – Region und Wirtschaft
+Bitte gib an, inwieweit du den folgenden Aussagen zur TH Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q26
+Die TH Köln hat ein starkes Netzwerk zu Unternehmen in der Region Köln.
+○
+○
+○
+○
+○
+○
+○
+H5
+Q28
+Studierende der TH Köln finden leicht Kontakt zu Arbeitgebern in der Region.
+○
+○
+○
+○
+○
+○
+○
+H5
+Q29
+Die TH Köln bietet Studierenden viele Möglichkeiten für Praktika bei regionalen Unternehmen.
+○
+○
+○
+○
+○
+○
+○
+H5
+Q31
+Regionale Unternehmen stellen gezielt Absolventinnen und Absolventen der TH Köln ein.
+○
+○
+○
+○
+○
+○
+○
+H5
+Q32
+Die TH Köln hat nur wenige Verbindungen zur regionalen Wirtschaft.
+○
+○
+○
+○
+○
+○
+○
+H5 (r)
+
+Abschnitt 7 – Studium und Praxis
+Bitte gib an, inwieweit du den folgenden Aussagen zur TH Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q34
+Die Lehre an der TH Köln hat einen starken Praxisbezug.
+○
+○
+○
+○
+○
+○
+○
+H6
+Q35
+An der TH Köln lernt man Fähigkeiten, die im Beruf direkt anwendbar sind.
+○
+○
+○
+○
+○
+○
+○
+H6
+Q38
+Das Studium an der TH Köln erleichtert den Übergang vom Studium in den Beruf.
+○
+○
+○
+○
+○
+○
+○
+H6
+
+Abschnitt 8 – Die Universität zu Köln
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q40
+Die Universität zu Köln wirkt auf mich attraktiv.
+○
+○
+○
+○
+○
+○
+○
+H3 · M1
+Q41
+Die Universität zu Köln hat eine hohe Anziehungskraft auf Studieninteressierte.
+○
+○
+○
+○
+○
+○
+○
+H3 · M1
+Q42
+Die Universität zu Köln ist eine Hochschulmarke, die mir gefällt.
+○
+○
+○
+○
+○
+○
+○
+H3 · M1
+
+Information zur Universität zu Köln (bitte aufmerksam lesen)
+[Abb. 3]
+Logo Universität zu Köln mit Hinweis „Exzellenzuniversität“
+Bild hier einfügen
+Die Universität zu Köln hat 2026 im Rahmen der Exzellenzstrategie von Bund und Ländern den Status einer Exzellenzuniversität erhalten. Der Status wird für sieben Jahre vergeben.
+Quelle: [Pressemitteilung der Universität zu Köln bzw. des Landes NRW einfügen]
+
+Q43   Welchen Status hat die Universität zu Köln laut der Information erhalten?
+☐  Exzellenzuniversität
+☐  Technische Universität
+☐  Hochschule für angewandte Wissenschaften
+☐  Das weiß ich nicht mehr
+Zuordnung: Qualitätskontrolle (Manipulationscheck), richtig: Exzellenzuniversität
+Bitte bewerte die Universität zu Köln jetzt noch einmal, nachdem du die Information gelesen hast.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q44
+Die Universität zu Köln wirkt auf mich attraktiv.
+○
+○
+○
+○
+○
+○
+○
+H3 · M2
+Q45
+Die Universität zu Köln hat eine hohe Anziehungskraft auf Studieninteressierte.
+○
+○
+○
+○
+○
+○
+○
+H3 · M2
+Q46
+Die Universität zu Köln ist eine Hochschulmarke, die mir gefällt.
+○
+○
+○
+○
+○
+○
+○
+H3 · M2
+
+Und noch eine Einschätzung zur Information:
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q47
+Der Exzellenzstatus macht die Universität zu Köln als Hochschulmarke attraktiver.
+○
+○
+○
+○
+○
+○
+○
+H3 · D
+Q48
+Seit dem Exzellenzstatus finde ich die Universität zu Köln attraktiver.
+○
+○
+○
+○
+○
+○
+○
+H3 · D
+Q49
+Der Exzellenzstatus macht die Universität zu Köln für Studieninteressierte interessanter.
+○
+○
+○
+○
+○
+○
+○
+H3 · D
+
+Q50   Hattest du vor dieser Befragung bereits davon gehört, dass die Universität zu Köln den Exzellenzstatus erhalten hat?
+☐  Ja
+☐  Nein
+☐  Ich bin mir nicht sicher
+Zuordnung: Kontrollvariable (Vorwissen Exzellenzstatus, Moderator für H3)
+Abschnitt 9 – Angaben zur Person und zum Studium
+Zum Schluss noch einige Angaben zu dir. Sie dienen nur der statistischen Auswertung.
+Q51   Wie alt bist du?
+________ Jahre   ☐ keine Angabe
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q52   Welches Geschlecht hast du?
+☐  weiblich
+☐  männlich
+☐  divers
+☐  keine Angabe
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q53   Welchen Abschluss strebst du aktuell an?
+☐  Bachelor
+☐  Master
+☐  Staatsexamen
+Diplom
+☐  Sonstiges, nämlich: ________
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q54   In welchem Fachsemester befindest du dich (an deiner aktuellen Hochschule)
+________ Fachsemester   ☐ keine Angabe
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q55   Welcher Fächergruppe ist dein Studiengang am ehesten zuzuordnen?
+☐  Wirtschaftswissenschaften
+☐  Rechtswissenschaften
+☐  Geistes- und Kulturwissenschaften
+☐  Naturwissenschaften und Mathematik
+☐  Ingenieurwissenschaften, Technik und Informatik
+☐  Medizin und Gesundheit
+☐  Architektur, Design und Medien
+☐  Lehramt und Erziehungswissenschaften
+☐  Sonstiges, nämlich: ________
+Keine Angabe 
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q56   Wo hast du vor Studienbeginn gewohnt?
+☐  NRW
+☐anderes Bundesland ausser NRW
+EU-Land (ausser DE)
+Nicht-EU-Land
+☐  Keine Angabe
+Zuordnung: Demografie / Moderator (keine Hypothese)
+
+Q59   Wenn du heute frei entscheiden könntest: Wo würdest du für deinen Studiengang am liebsten studieren?
+☐  TH Köln
+☐  Universität zu Köln
+☐  Andere Hochschule in Köln oder der Region
+☐  Andere Hochschule außerhalb der Region
+☐  Weiß nicht
+Zuordnung: Demografie / Präferenz (Moderator, keine Hypothese)
+
+
+Vielen Dank für deine Teilnahme! Die Befragung ist damit beendet.
+Fragebogen B – Bewertung der Universität zu Köln durch Studierende der TH Köln
+Befragte: Studierende der TH Köln (aktuell eingeschrieben)
+Bewertungsobjekt: Universität zu Köln (Fremdbild); Ausnahme: Abschnitt 8 zum Exzellenzstatus bezieht sich in beiden Fragebögen auf die Universität zu Köln
+Skala: durchgehend 6-stufig (1 = stimme überhaupt nicht zu bis 6 = stimme vollkommen zu) plus „keine Angabe“
+Hyp.-Spalte und Zuordnungszeilen dienen nur der Abgabe und werden in der Online-Version ausgeblendet.
+
+Abschnitt 0 – Begrüßung, Information, Datenschutz
+Herzlich willkommen und danke für deine Teilnahme!
+Diese Befragung ist Teil eines Studienprojekts im Modul Brand Management (Master Marktorientierte Unternehmensführung, TH Köln; Betreuung: Prof. Dr. Linn Zaglauer). Es geht darum, wie Studierende Hochschulen in Köln wahrnehmen.
+Dauer: ca. 10–12 Minuten. Es gibt keine richtigen oder falschen Antworten, entscheidend ist dein persönlicher Eindruck. Bitte antworte spontan und ehrlich.
+Datenschutz: Die Teilnahme ist freiwillig und anonym. Es werden keine Namen oder Kontaktdaten erhoben. Die Daten werden nur für dieses Studienprojekt und ausschließlich in zusammengefasster Form ausgewertet (Verarbeitung gemäß DSGVO). Du kannst die Befragung jederzeit abbrechen.
+Kontakt bei Fragen: [E-Mail der Gruppe einfügen]
+☐  Ich habe die Hinweise gelesen und nehme freiwillig teil.
+
+Abschnitt 1 – Einstieg und Screening
+Q1   An welcher Hochschule bist du aktuell eingeschrieben (Hauptstudiengang)?
+☐  Universität zu Köln
+☐  TH Köln
+☐  Andere Hochschule
+☐  Ich bin derzeit nicht eingeschrieben
+Filter: Wenn Antwort ≠ „TH Köln“ → Screen Out (Dank, Ende der Befragung)
+Zuordnung: Screening (Filter)
+Q2   Woher kennst du die Universität zu Köln? (Mehrfachantworten möglich)
+☐  Aus eigener Anschauung (z. B. Besuch auf dem Campus)
+☐  Freunde, Familie oder Bekannte
+☐  Social Media
+☐  Werbung, Plakate oder Veranstaltungen
+☐  Medien und Presse
+☐  Praktikum, Beruf oder Kooperationen
+☐  Recherche zur Studienwahl
+☐  Sonstiges, nämlich: ________
+☐  Ich kenne die Universität zu Köln nicht
+Zuordnung: Kontrollvariable
+Q3   Wie gut kennst du die Universität zu Köln?
+1 = sehr schlecht  ·  6 = sehr gut  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q3
+Ich kenne die Universität zu Köln…
+○
+○
+○
+○
+○
+○
+○
+K
+Zuordnung: Kontrollvariable (Kenntnisgrad der Zielhochschule)
+Abschnitt 2 – Stimulus: Eindruck der Hochschule
+Bitte sieh dir die folgenden Abbildungen zur Universität zu Köln in Ruhe an. Dazu folgen anschließend einige Fragen.
+[Abb. 1]
+Offizielles Logo der Universität zu Köln
+Bild hier einfügen
+[Abb. 2]
+Foto des Hauptgebäudes der Universität zu Köln
+Bild hier einfügen
+Abb. 1: Logo der Universität zu Köln. Quelle: [einfügen]
+Abb. 2: Hauptgebäude der Universität zu Köln. Quelle: [einfügen]
+
+Q4   Welche Hochschule wurde in den Abbildungen gezeigt?
+☐  TH Köln
+☐  Universität zu Köln
+☐  Universität Bonn
+☐  RWTH Aachen
+☐  Das weiß ich nicht mehr
+Zuordnung: Qualitätskontrolle (Gedächtnis-Check), richtig: Universität zu Köln
+Abschnitt 3 – Allgemeiner Eindruck
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q5
+Die Universität zu Köln ist als Hochschulmarke attraktiv.
+○
+○
+○
+○
+○
+○
+○
+H1
+Q6
+Ich habe insgesamt ein positives Bild von der Universität zu Köln.
+○
+○
+○
+○
+○
+○
+○
+H1
+Q7
+Als Studienort wäre die Universität zu Köln für mich interessant.
+○
+○
+○
+○
+○
+○
+○
+H1
+Q8
+Die Universität zu Köln hebt sich positiv von anderen Hochschulen ab.
+○
+○
+○
+○
+○
+○
+○
+H1
+Q9
+Ich würde die Universität zu Köln als Studienort weiterempfehlen.
+○
+○
+○
+○
+○
+○
+○
+H1
+Q10
+Die Universität zu Köln spricht mich als Marke nicht an.
+○
+○
+○
+○
+○
+○
+○
+H1 (r)
+
+Abschnitt 4 – Berufsperspektiven
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q11
+Mit einem Abschluss der Universität zu Köln finde ich leichter einen Job.
+○
+○
+○
+○
+○
+○
+○
+H2
+Q12
+Absolventinnen und Absolventen der Universität zu Köln haben gute Chancen auf dem Arbeitsmarkt.
+○
+○
+○
+○
+○
+○
+○
+H2
+Q13
+Arbeitgeber schätzen einen Abschluss der Universität zu Köln.
+○
+○
+○
+○
+○
+○
+○
+H2
+Q14
+Mit einem Abschluss der Universität zu Köln gelingt der Berufseinstieg schneller.
+○
+○
+○
+○
+○
+○
+○
+H2
+Q15
+Ein Abschluss der Universität zu Köln erhöht die Chance auf eine gut bezahlte Stelle.
+○
+○
+○
+○
+○
+○
+○
+H2
+Q16
+Ein Abschluss der Universität zu Köln verschafft Vorteile im Bewerbungsprozess.
+○
+○
+○
+○
+○
+○
+○
+H2
+Q17
+Ein Abschluss der Universität zu Köln verbessert die Jobchancen nicht merklich.
+○
+○
+○
+○
+○
+○
+○
+H2 (r)
+
+Abschnitt 5 – Ansehen und Image
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q18
+Die Universität zu Köln genießt ein hohes Ansehen.
+○
+○
+○
+○
+○
+○
+○
+H4
+Q19
+Die Universität zu Köln gilt als Hochschule mit hohem Prestige.
+○
+○
+○
+○
+○
+○
+○
+H4
+Q20
+Ein Abschluss der Universität zu Köln verleiht sozialen Status.
+○
+○
+○
+○
+○
+○
+○
+H4
+Q21
+Ich wäre stolz darauf, einen Abschluss der Universität zu Köln zu haben.
+○
+○
+○
+○
+○
+○
+○
+H4
+Q22
+Bitte wähle in dieser Zeile die Antwort „2“ aus.
+○
+○
+○
+○
+○
+○
+○
+QC
+Q23
+Die Universität zu Köln hat einen hervorragenden Ruf in der Öffentlichkeit.
+○
+○
+○
+○
+○
+○
+○
+H4
+Q24
+Die Universität zu Köln ist im Vergleich zu anderen Hochschulen besonders exklusiv.
+○
+○
+○
+○
+○
+○
+○
+H4
+Q25
+Die Universität zu Köln hat in der Gesellschaft kein besonderes Ansehen.
+○
+○
+○
+○
+○
+○
+○
+H4 (r)
+
+Abschnitt 6 – Region und Wirtschaft
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q26
+Die Universität zu Köln hat ein starkes Netzwerk zu Unternehmen in der Region Köln.
+○
+○
+○
+○
+○
+○
+○
+H5
+Q27
+Die Universität zu Köln pflegt enge Kooperationen mit regionalen Unternehmen.
+○
+○
+○
+○
+○
+○
+○
+H5
+Q28
+Studierende der Universität zu Köln finden leicht Kontakt zu Arbeitgebern in der Region.
+○
+○
+○
+○
+○
+○
+○
+H5
+Q29
+Die Universität zu Köln bietet Studierenden viele Möglichkeiten für Praktika bei regionalen Unternehmen.
+○
+○
+○
+○
+○
+○
+○
+H5
+Q30
+Unternehmen in der Region schätzen die Universität zu Köln.
+○
+○
+○
+○
+○
+○
+○
+H5
+Q31
+Regionale Unternehmen stellen gezielt Absolventinnen und Absolventen der Universität zu Köln ein.
+○
+○
+○
+○
+○
+○
+○
+H5
+Q32
+Die Universität zu Köln hat nur wenige Verbindungen zur regionalen Wirtschaft.
+○
+○
+○
+○
+○
+○
+○
+H5 (r)
+
+Abschnitt 7 – Studium und Praxis
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q33
+Die Universität zu Köln bereitet ihre Studierenden gut auf den Berufsalltag vor.
+○
+○
+○
+○
+○
+○
+○
+H6
+Q34
+Die Lehre an der Universität zu Köln hat einen starken Praxisbezug.
+○
+○
+○
+○
+○
+○
+○
+H6
+Q35
+An der Universität zu Köln lernt man Fähigkeiten, die im Beruf direkt anwendbar sind.
+○
+○
+○
+○
+○
+○
+○
+H6
+Q36
+Die Studieninhalte der Universität zu Köln entsprechen den Anforderungen der Arbeitswelt.
+○
+○
+○
+○
+○
+○
+○
+H6
+Q37
+Die Universität zu Köln fördert berufsrelevante Kompetenzen wie Teamarbeit oder Projektmanagement.
+○
+○
+○
+○
+○
+○
+○
+H6
+Q38
+Das Studium an der Universität zu Köln erleichtert den Übergang vom Studium in den Beruf.
+○
+○
+○
+○
+○
+○
+○
+H6
+Q39
+Das Studium an der Universität zu Köln ist wenig praxisorientiert.
+○
+○
+○
+○
+○
+○
+○
+H6 (r)
+
+Abschnitt 8 – Die Universität zu Köln
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q40
+Die Universität zu Köln wirkt auf mich attraktiv.
+○
+○
+○
+○
+○
+○
+○
+H3 · M1
+Q41
+Die Universität zu Köln hat eine hohe Anziehungskraft auf Studieninteressierte.
+○
+○
+○
+○
+○
+○
+○
+H3 · M1
+Q42
+Die Universität zu Köln ist eine Hochschulmarke, die mir gefällt.
+○
+○
+○
+○
+○
+○
+○
+H3 · M1
+
+Information zur Universität zu Köln (bitte aufmerksam lesen)
+[Abb. 3]
+Logo Universität zu Köln mit Hinweis „Exzellenzuniversität“
+Bild hier einfügen
+Die Universität zu Köln hat 2026 im Rahmen der Exzellenzstrategie von Bund und Ländern den Status einer Exzellenzuniversität erhalten. Der Status wird für sieben Jahre vergeben.
+Quelle: [Pressemitteilung der Universität zu Köln bzw. des Landes NRW einfügen]
+
+Q43   Welchen Status hat die Universität zu Köln laut der Information erhalten?
+☐  Exzellenzuniversität
+☐  Technische Universität
+☐  Hochschule für angewandte Wissenschaften
+☐  Das weiß ich nicht mehr
+Zuordnung: Qualitätskontrolle (Manipulationscheck), richtig: Exzellenzuniversität
+Bitte bewerte die Universität zu Köln jetzt noch einmal, nachdem du die Information gelesen hast.
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q44
+Die Universität zu Köln wirkt auf mich attraktiv.
+○
+○
+○
+○
+○
+○
+○
+H3 · M2
+Q45
+Die Universität zu Köln hat eine hohe Anziehungskraft auf Studieninteressierte.
+○
+○
+○
+○
+○
+○
+○
+H3 · M2
+Q46
+Die Universität zu Köln ist eine Hochschulmarke, die mir gefällt.
+○
+○
+○
+○
+○
+○
+○
+H3 · M2
+
+Und noch eine Einschätzung zur Information:
+1 = stimme überhaupt nicht zu  ·  2 = stimme nicht zu  ·  3 = stimme eher nicht zu  ·  4 = stimme eher zu  ·  5 = stimme zu  ·  6 = stimme vollkommen zu  ·  k. A. = keine Angabe
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+k. A.
+Hyp.
+Q47
+Der Exzellenzstatus macht die Universität zu Köln als Hochschulmarke attraktiver.
+○
+○
+○
+○
+○
+○
+○
+H3 · D
+Q48
+Seit dem Exzellenzstatus finde ich die Universität zu Köln attraktiver.
+○
+○
+○
+○
+○
+○
+○
+H3 · D
+Q49
+Der Exzellenzstatus macht die Universität zu Köln für Studieninteressierte interessanter.
+○
+○
+○
+○
+○
+○
+○
+H3 · D
+
+Q50   Hattest du vor dieser Befragung bereits davon gehört, dass die Universität zu Köln den Exzellenzstatus erhalten hat?
+☐  Ja
+☐  Nein
+☐  Ich bin mir nicht sicher
+Zuordnung: Kontrollvariable (Vorwissen Exzellenzstatus, Moderator für H3)
+Abschnitt 9 – Angaben zur Person und zum Studium
+Zum Schluss noch einige Angaben zu dir. Sie dienen nur der statistischen Auswertung.
+Q51   Wie alt bist du?
+________ Jahre   ☐ keine Angabe
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q52   Welches Geschlecht hast du?
+☐  weiblich
+☐  männlich
+☐  divers
+☐  keine Angabe
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q53   Welchen Abschluss strebst du aktuell an?
+☐  Bachelor
+☐  Master
+☐  Staatsexamen
+☐  Sonstiges, nämlich: ________
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q54   In welchem Fachsemester befindest du dich?
+________ Fachsemester   ☐ keine Angabe
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q55   Welcher Fächergruppe ist dein Studiengang am ehesten zuzuordnen?
+☐  Wirtschaftswissenschaften
+☐  Rechts- und Sozialwissenschaften
+☐  Geistes- und Kulturwissenschaften
+☐  Naturwissenschaften und Mathematik
+☐  Ingenieurwissenschaften, Technik und Informatik
+☐  Medizin und Gesundheit
+☐  Architektur, Design und Medien
+☐  Lehramt und Erziehungswissenschaften
+☐  Sonstiges, nämlich: ________
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q56   Welche Staatsangehörigkeit hast du?
+☐  Deutsch
+☐  Deutsch und eine weitere
+☐  Eine andere, nämlich: ________
+☐  Keine Angabe
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q57   In welchem Bundesland hast du vor Studienbeginn hauptsächlich gewohnt?
+Auswahlliste: 16 Bundesländer · außerhalb Deutschlands · keine Angabe
+Zuordnung: Demografie / Moderator (keine Hypothese)
+Q58   War die TH Köln deine erste Wahl bei der Studienplatzsuche?
+☐  Ja
+☐  Nein, meine erste Wahl war: ________
+☐  Keine Angabe
+Zuordnung: Demografie / Präferenz (Moderator, keine Hypothese)
+Q59   Wenn du heute frei entscheiden könntest: Wo würdest du für deinen Studiengang am liebsten studieren?
+☐  TH Köln
+☐  Universität zu Köln
+☐  Andere Hochschule in Köln oder der Region
+☐  Andere Hochschule außerhalb der Region
+☐  Weiß nicht
+Zuordnung: Demografie / Präferenz (Moderator, keine Hypothese)
+Vielen Dank für deine Teilnahme! Die Befragung ist damit beendet.
+3  Literatur (Konstrukte und Skalenanlehnung)
+Esch, F.-R. (2018). Strategie und Technik der Markenführung (9. Aufl.). Vahlen.
+Keller, K. L. (1993). Conceptualizing, measuring, and managing customer-based brand equity. Journal of Marketing, 57(1), 1–22.
+Mael, F., & Ashforth, B. E. (1992). Alumni and their alma mater: A partial test of the reformulated model of organizational identification. Journal of Organizational Behavior, 13(2), 103–123.
+Moosbrugger, H., & Kelava, A. (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer.
+Rossiter, J. R. (2014). Branding explained: Defining and measuring brand awareness and brand attitude. Journal of Brand Management, 21, 533–540.
+Rothwell, A., Herbert, I., & Rothwell, F. (2008). Self-perceived employability: Construction and initial validation of a scale for university students. Journal of Vocational Behavior, 73(1), 1–12.
+Sung, M., & Yang, S.-U. (2008). Toward the model of university image: The influence of brand personality, external prestige, and reputation. Journal of Public Relations Research, 20(4), 357–376.
+Vigneron, F., & Johnson, L. W. (2004). Measuring perceptions of brand luxury. Journal of Brand Management, 11(6), 484–506.
+
+## word/header1.xml
+Brand Management · Fragebögen TH Köln / Universität zu Köln
+
+## word/footer1.xml
+Seite  von

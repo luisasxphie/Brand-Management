@@ -1,0 +1,18 @@
+/* Gemeinsames Design aller Folien. Änderungen hier wirken auf alle Folien: vorher im Team abstimmen. */
+:root{--blau:#1f4e79;--rot:#d9232d;--grau:#5b6573;--hell:#f4f6f9;--text:#1c2430}
+.slide{width:1280px;height:720px;box-sizing:border-box;padding:56px 72px;background:#fff;color:var(--text);font-family:"Helvetica Neue",Arial,sans-serif;display:flex;flex-direction:column;position:relative}
+.slide h1{font-size:54px;margin:0 0 16px;color:var(--blau);line-height:1.1}
+.slide h2{font-size:38px;margin:0 0 28px;color:var(--blau);border-bottom:4px solid var(--rot);padding-bottom:10px}
+.slide p,.slide li{font-size:26px;line-height:1.4}
+.slide ul{margin:0;padding-left:28px}
+.slide .unter{font-size:26px;color:var(--grau)}
+.slide .zwei{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.slide .karte{background:var(--hell);border-left:6px solid var(--blau);padding:18px 24px;border-radius:6px}
+.slide table{border-collapse:collapse;font-size:22px;width:100%}
+.slide th,.slide td{border:1px solid #cfd6df;padding:8px 12px;text-align:left}
+.slide th{background:var(--blau);color:#fff}
+.slide .quelle{position:absolute;left:72px;bottom:22px;font-size:15px;color:var(--grau)}
+.slide .nr{position:absolute;right:40px;bottom:22px;font-size:15px;color:var(--grau)}
+.slide.titel{justify-content:center;background:var(--blau);color:#fff}
+.slide.titel h1{color:#fff;font-size:64px}
+.slide.titel .unter{color:#d5dfec}

@@ -1,6 +1,6 @@
 # Projekt-Hintergrund: Markenanalyse TH Köln (Brand Management)
 
-Stand: 2026-12-21. Quelle: SharePoint "TH Köln - Brand Management" (ToDo, Agenda, Konzept, Auswertungsplan mit Ergebnissen, SPSS-Syntax, Fragebogen V2). Noch nicht eingelesen: Vorlesungsnotizen/Skript (PDF, 36 MB), Kommentare von Prof. Zaglauer, Finaler Fragebogen, CHE-Fragebogen, Ordner Quellen/Archiv. Der Ordner "Controlling" gehört zu einem anderen Fach.
+Stand: 2026-12-21. Quelle: SharePoint "TH Köln - Brand Management" (ToDo, Agenda, Konzept, Auswertungsplan mit Ergebnissen, SPSS-Syntax, Fragebogen V2). Seit 2026-12-21 liegen alle Dokumente des Ordners "Brand Management" als Original (sharepoint/) und als extrahierter Text (sharepoint-text/, vorlesung/) im Repo; diese Zusammenfassung wurde dadurch nicht aktualisiert. Der Ordner "Controlling" gehört zu einem anderen Fach und wird nicht verwendet.
 
 ## Rahmen
 - Kurs Brand Management, Prof. Dr. Linn Zaglauer, Master Marktorientierte Unternehmensführung (TH Köln). Gruppenprojekt: Luisa Sophie Friker, Luisa Silvia Geis, Marcia Anna Irmen.
