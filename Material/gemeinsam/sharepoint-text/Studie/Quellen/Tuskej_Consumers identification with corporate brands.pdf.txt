@@ -1,0 +1,2581 @@
+# Extrahierter Text aus: Studie/Quellen/Tuskej_Consumers identification with corporate brands.pdf
+(15 Seiten; Original unverändert in sharepoint/)
+
+--- Seite 1 ---
+Consumers’ identiﬁcation with corporate
+brands: Brand prestige, anthropomorphism and
+engagement in social media
+Urška Tuškej and Klement Podnar
+Faculty of Social Sciences, University of Ljubljana, Ljubljana, Slovenia
+Abstract
+Purpose – This paper aims to examine relationships between consumer-brand identiﬁcation (CBI), brand prestige (BP), brand anthropomorphism
+(BA) and consumers’ active engagement in brand activities on social media in corporate brand settings.
+Design/methodology/approach – Data collected with an online survey on a sample randomly drawn from an online panel of consumers were used
+to test the proposed theoretical model.
+Findings – Anthropomorphism and prestige of corporate brands were found to positively inﬂuence consumer-brand identiﬁcation. Also, CBI
+positively affects consumers’ active engagement and fully mediates the effect of BP and BA on consumers-brand engagement (CBE) with
+corporate brands.
+Research limitations/implications – Further research in other markets and on a broader set of corporate brands would additionally validate
+results and enable comparisons of impacts among different brand categories. The data were gathered in one country, so further research in other
+markets would additionally validate results of this study.
+Practical implications – Chief executives responsible for corporate brand management are provided with some insights on how appropriate
+corporate brand identity management can strengthen CBI and stimulate CBE on social media.
+Originality/value – This paper provides some novel insights into the research on consumer-brand identiﬁcation. It is the ﬁrst study (to the
+authors’ knowledge) that empirically supports the positive inﬂuence of brand anthropomorphism on CBI in corporate brand settings. It also
+contributes to the clariﬁcation of previously inconsistent results of the inﬂuence of BP on CBI. By showing that consumers’ identiﬁcation with a
+corporate brand plays a vital role in increasing consumers’ active engagement on social media, the study contributes to the relatively sparse body
+of research on CBE.
+Keywords Corporate marketing, Anthropomorphism, Brand identiﬁcation, Corporate branding, Brand engagement, Brand prestige
+Paper type Research paper
+1. Introduction
+In the past two decades, ever since Balmer (1995) has
+accentuated the importance of strategic management of
+corporate brands and their identity, the vital role of
+corporate
+brands
+as
+organisations’
+valuable
+strategic
+resources and assets has been demonstrated (Brown and
+Dacin, 1997; Ind, 1997; Gray and Balmer, 1998; Balmer,
+2001a; Harris and de Chernatony, 2001; Einwiller and Will,
+2002; Balmer and Gray, 2003; Balmer, 2012). Corporate
+brands come to the foreground because the increasingly
+sensitive and astute public wishes to know more about
+organisations’
+ethical
+and
+environmental
+issues;
+thus,
+organisations ﬁnd it increasingly difﬁcult to hide behind
+their product brands (Balmer, 1995). The corporate brand
+deﬁnes the organisation that stands behind the offering
+(Aaker, 2004; Urde, 2013) and is a mean of creating both
+shareholder and stakeholder value (Balmer, 2012). As
+Balmer
+(2001a;
+2001b)
+points
+out,
+corporate
+brand
+management
+goes
+beyond
+classic
+product
+brand
+management, as, unlike for the product brand where only
+the middle management is responsible, everyone in the
+organisation has a responsibility for the corporate brand and
+its maintenance. Corporate brand management requires the
+constant attention of the chief executives and involves
+decisions about the organisational identity that are taken by
+the
+senior
+management
+and
+that
+have
+to
+meet
+the
+expectations of a whole range of internal and external
+stakeholders (for detailed comparison of product and
+corporate brands, see Balmer, 2001b). Corporate brands
+“are born out of corporate identities, but live in the minds of
+groups and individuals” (Balmer, 2010, p. 186). As such,
+corporate brand has become not only the key construct but
+also the ﬂag bearer of the corporate marketing (Balmer,
+2001a; Abratt and Kleyn, 2012). An important interest of
+corporate-level marketing is how a company as a brand can
+maintain ongoing relationships with customers and other
+The current issue and full text archive of this journal is available on
+Emerald Insight at: www.emeraldinsight.com/1061-0421.htm
+Journal of Product & Brand Management
+27/1 (2018) 3–17
+© Emerald Publishing Limited [ISSN 1061-0421]
+[DOI 10.1108/JPBM-05-2016-1199]
+The authors would like to thank the Slovenian Institute for Market and
+Media Research, Mediana, for supporting the research. The authors would
+also like to thank two anonymous reviewers for their valuable comments
+and suggestions on the manuscript.
+3
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 2 ---
+stakeholder and communities (Balmer and Greyser, 2006).
+A strong corporate brand functions as a focus of attention,
+interest
+and
+activity
+of
+various
+stakeholders
+in
+their
+relationship with the corporation (Balmer, 2010; Podnar,
+2015). Institutions where the corporate brand speciﬁcally
+acts as an entity’s cornerstone for its relations with
+stakeholders
+are
+characterised
+with
+corporate
+brand
+orientation (Balmer, 2013). For such orientation, the issue
+of
+corporate
+brand
+identiﬁcation
+is
+highly
+signiﬁcant
+(Balmer, 2013). In the context of relationships that can
+occur between a corporate brand and its stakeholders,
+identiﬁcation of employees (Dutton et al., 1994; Bergami
+and Bagozzi, 2000; Podnar et al., 2011) and consumers
+(Bhattacharya and Sen, 2003; Ahearne et al., 2005) with a
+company represents a psychological bond that underlies
+deep, voluntarily and long-term relationships with the
+corporate brand. While identiﬁcation of employees as
+formal members of organisation received much attention in
+academic research (for literature review see Podnar, 2011),
+scholars (Bhattacharya and Sen, 2003; Tildesley and Coote,
+2009; Elbedweihy and Jayawardhena, 2014) call for a more
+detailed consideration of consumers’ identiﬁcation with
+corporate and product brands that occurs even without
+formal membership ties. Speciﬁcally, authors address an
+urge to operationalise consumer-brand identiﬁcation (CBI)
+(Tildesley and Coote, 2009) and highlight the importance to
+further
+investigate
+its
+antecedents
+and
+consequences
+(Kuenzel and Vaux Halliday, 2008; Stokburger-Sauer et al.,
+2012; Elbedweihy and Jayawardhena, 2014). In addition,
+Balmer and Liao (2007; Balmer et al., 2010) expose the need
+to focus the empirical concern on investigating consumers’
+identiﬁcation with corporate brands, as it is an important
+but neglected area. As corporate brands can help individuals
+deﬁne who they are, an identity category enjoys a prominent
+place in corporate marketing and can be highly meaningful
+to stakeholders (Balmer, 2010). To ﬁll these gaps, the paper
+aims to offer novel insights on the antecedents and
+consequences of CBI in corporate brand settings.
+It has been established that CBI depends on the extent to which
+a company’s perceived identity is seen as an attractive means of
+satisfying
+one
+or
+more
+individual’s
+self-deﬁnitional
+needs
+(Bhattacharya and Sen, 2003). In line with the aforementioned,
+corporate brand prestige has already been deﬁned as an antecedent
+of CBI (Bhattacharya and Sen, 2003). However, previous
+empirical studies do not offer a clear-cut answer on whether brand
+prestige inﬂuences CBI. Namely, some of the studies conﬁrmed
+the positive inﬂuence of corporate and product brand prestige on
+CBI (Bhattacharya et al., 1995; Kuenzel and Vaux Halliday, 2008;
+Currás-Pérez et al., 2009), whereas others did not (Ahearne et al.,
+2005; Stokburger-Sauer et al., 2012). Because of discordant
+previous ﬁndings, this paper attempts to further investigate the
+relation
+between
+brand
+prestige
+and
+consumer-brand
+identiﬁcation in corporate brand settings.
+Further, when deﬁning antecedents of CBI, one should also
+consider the nature of ties that bind consumers to brands
+(Stokburger-Sauer et al., 2012). Aaker (1997) and Fournier
+(1998)
+have
+emphasised
+the
+important
+role
+of
+brand
+anthropomorphism, i.e. the capability to perceive a brand as a
+humanlike entity, in the formation of close relationships
+between consumers and brands. Although in marketing,
+brand anthropomorphism has been recognised as one of the key
+cognitive processes that inﬂuences the formation of close
+consumer-brand
+relationships,
+scholars
+emphasise
+that
+the
+concept remains unsatisfactorily conceptualised (Hart et al.,
+2013), empirically insufﬁciently supported (Puzakova et al., 2009;
+Aggarwal and McGill, 2012; Fournier and Alvarez, 2012) and as a
+consequence unsuitably managed phenomenon (Brown, 2010).
+Our paper thus focuses on adequate conceptualisation and
+operationalisation of anthropomorphism of corporate brands.
+Besides, Fournier and Alvarez (2012) call for an empirical
+examination of effects that anthropomorphic perceptions of
+brands have on consumers’ relationships with these brands. Thus,
+our study explores the inﬂuence of anthropomorphism of
+corporate brand on consumers’ identiﬁcation with a corporate
+brand that has – to our knowledge – not been empirically
+investigated yet.
+Finally, in the times when the internet and social media (SM)
+are fundamentally changing the way the world communicates
+and interacts, research on consumers’ engagement is becoming
+highly relevant in marketing (Brodie et al., 2011). For
+companies and their brands, SM presents an advantageous
+platform for engaging consumers into the brand and for
+building stronger and more meaningful relations with them
+(Hennig-Thurau et al., 2010; Labrecque, 2014). Consumer-
+brand engagement on SM has been found to positively
+inﬂuence consumers’ connection and emotional bond with a
+brand, as well as their brand loyalty and brand usage intent
+(Brodie et al., 2013; Hollebeek et al., 2014). However, although
+companies recognise the need to be active on SM, there is not
+much evidence on under what conditions people voluntarily
+take an action and engage in brand activities on SM. While
+the
+existing
+body
+of
+literature
+has
+problematised
+the
+relationship between brand community identiﬁcation and
+brand community engagement (Algesheimer et al., 2005;
+Doohwang et al., 2011), scholars have only recently begun to
+explore the engaging dynamics that can occur between
+consumers
+and
+speciﬁc
+brands
+(Brodie
+et
+al.,
+2011;
+Hollebeek, 2011). Thus, we would like to contribute to this
+emerging ﬁeld of research by proposing consumers’ active
+engagement in corporate brand activities on SM as the
+consequence of their identiﬁcation with this brand.
+In an attempt to ﬁll the aforementioned gaps and contribute to
+the body of knowledge of corporate marketing, the present study
+aims to explore to what extent a consumer’s perception of a
+corporate brand as prestigious and humanlike affects his/her
+identiﬁcation with this brand. Also, this study aims to test the extent
+to which consumer’s identiﬁcation with a corporate brand impacts
+his/her active engagement in brand activities on SM. In addition,
+consumer-brand identiﬁcation is often found to mediate the effects
+between independent and dependent variables (Ahearne et al.,
+2005; He and Li, 2011; Marin et al., 2009; Mobin et al., 2016), and
+for that reason the mediating role of CBI is tested as well.
+The rest of the paper is detailed as follows: we ﬁrst review
+the relevant literature that supports our hypotheses in
+Section 2. Methodological insights are provided in Section 3
+followed by the results of our empirical study in Section 4.
+The paper concludes with a discussion encompassing
+theoretical and practical implications of the study, as well as
+its limitations and implications for future research in
+Section 5.
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+4
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 3 ---
+2. Literature review and research hypotheses
+2.1 Understanding consumer-brand identiﬁcation
+Most of the deﬁnitions of consumer-brand identiﬁcation draw
+on the social identity theory (Tajfel and Turner, 1986) and its
+application within organisational identiﬁcation (Mael and
+Ashforth, 1992; Dutton et al., 1994). Consumer-brand
+identiﬁcation is either deﬁned as “the extent to which the
+consumer sees his or her own self-image as overlapping with the
+brand’s
+image”
+(Bagozzi
+and
+Dholakia,
+2006,
+p.
+49;
+Algesheimer et al., 2005; Brown et al., 2005; Carlson et al.,
+2009) or as “a customer’s psychological state of perceiving,
+feeling, and valuing his or her belongingness with a brand”
+(Lam et al., 2010, p. 129; Donavan et al., 2006; Lam et al.,
+2012). In line with the conceptualisation of organisational
+identiﬁcation (Mael and Ashforth, 1992; Dutton et al., 1994;
+Podnar et al., 2011), we deﬁne consumers’ identiﬁcation with a
+corporate brand as the perceived feeling of oneness with a
+corporate
+brand.
+However,
+contrary
+to
+many
+previous
+deﬁnitions transferred from the organisational to consumer-
+brand context, we argue that consumer-brand identiﬁcation is
+an identity-based tie between the consumer and the brand, as
+reported
+by
+authors
+(Papista
+and
+Dimitriadis,
+2012;
+Stokburger-Sauer et al., 2012). Consumers link various
+consumption objects and brands to their own identity and
+perceive these objects as a part of their self (Schultz Kleine
+et al., 1995; Escalas and Bettman, 2003).
+The source of symbolic meanings of consumption objects
+that consumers can use to co-construct their identities is
+twofold – symbolic meanings have on the one hand social and
+cultural origins (McCracken, 1986) and on the other, they
+originate from direct interaction between the consumer and the
+brand (Belk, 1988). Because of this twofold origin of brand
+associations serving as the basis for creation of self-brand
+connection, we have to consider both when proposing a
+deﬁnition of consumer-brand identiﬁcation. Literature review
+on CBI shows that one part of the existing research focuses on
+consumer-brand identiﬁcation as the perceived sense of
+oneness with a brand as a commonly shared symbol of a group
+(Escalas and Bettman, 2003; Bagozzi and Dholakia, 2006;
+Donavan et al., 2006), while the other part focuses on the
+understanding
+of
+consumer-brand
+identiﬁcation
+as
+the
+perceived feeling of oneness formed in a direct interaction
+between the consumer and the brand as a social entity with its
+own projected identity (Kuenzel and Vaux Halliday, 2008;
+Stokburger-Sauer et al., 2012). The object of identiﬁcation in
+both cases is the brand; in the ﬁrst case, it is perceived as a
+symbol of the group and in the second as a social unit with its
+own projected identity. Podnar (2015, p. 185) shows that
+corporate brands have, similar to service and product brands,
+two important functions: being an object of personal and social
+identiﬁcation. Because of the dual origin of brand associations
+and the dual role of brands as objects of identiﬁcation, we
+understand consumers’ identiﬁcation with a corporate brand as
+a perceived feeling of oneness with a corporate brand as a social
+unit with its own identity and as a symbol of a group.
+2.2 Corporate brand prestige
+The relationship between consumer-brand identiﬁcation and
+brand prestige originates from the social identity theory,
+according to which people aspire to maintain a positive self-
+image and thus strive to link their identities with social
+categories enabling them the satisfaction of this need (Abrams
+and Hogg, 2004). Corporate brand prestige is an integral part of
+studying corporate associations (Brown and Dacin, 1997) and
+relates to the evaluation of corporate brand’s position as
+superior to others (Perrow, 1961; Prince and Davies, 2009;
+Baek, et al., 2010). When speaking of perceptions of prestige of
+the company by internal stakeholders, authors usually refer to
+the concept of perceived external prestige deﬁned as “members’
+beliefs about outsiders’ perceptions of the organisation”
+(Dutton
+et
+al.,
+1994,
+p.
+248).
+Consumers
+as
+external
+stakeholders do not evaluate the prestige of the company only
+on the basis of what others think about the company but also on
+the basis of the perceived competitive quality and performance
+of the corporate brand and its products. Perrow (1961) deﬁnes
+corporate prestige in the eyes of external stakeholders as the
+combined evaluation of the quality of company’s products and
+services and of the symbolic value that the company establishes
+through its communication and interaction with the society.
+This is in line with recent deﬁnitions of brand prestige as a
+positive evaluative judgement about the high status of a brand
+(Czellar,
+2001)
+accompanied
+by
+feelings
+of
+esteem
+and
+admiration as a result of internalisation of the objective and
+symbolic realities of the brand (Prince and Davies, 2009; Baek
+et al., 2010). In line with the aforementioned, we deﬁne corporate
+brand prestige as a set of corporate associations established on the
+basis of an individual’s overall evaluation of the competitive
+market and social positions of the corporate brand as superior to
+other brands. More precisely, corporate brand prestige refers to
+individual’s evaluation of corporate brand position reﬂecting the
+extent to which market and social positions of the corporate
+brand are perceived as esteemed, respected, appreciated and
+superior to others.
+Because of the tendency to maintain and enhance their
+positive self-esteem, people in general are inclined more to link
+their identities with entities that they perceive as more
+prestigious, reputable and generally better, more attractive,
+admired and respected than others (Mael and Ashforth, 1992;
+Dutton et al., 1994). This relationship between prestige and
+identiﬁcation is well established in the organisational behaviour
+literature (Ashforth and Mael, 1989; Dutton et al., 1994; Fuller
+et al., 2006; Podnar, 2011). In a similar way as employees,
+customers can also use corporate brand prestige to express
+speciﬁc aspects of their self. In consumer research, prestige
+brands are often regarded as a symbolic means through which
+consumers can evaluate and express their social status and
+enhance their identity (Eastman et al., 1999). Previous
+empirical studies have already conﬁrmed that higher perceived
+corporate prestige affects stronger identiﬁcation between
+museum members and the museum (Bhattacharya et al.,
+1995), participants of a sponsored event and the event
+(Cornwell and Coote, 2005), passengers of a luxury boat trip
+and the cruise trip (Hwang and Han, 2014), sports team fans
+and the team (Donavan et al., 2006; Carlson et al., 2009) and
+students and their university (Balmer and Liao, 2007). All the
+aforementioned studies conﬁrm the positive inﬂuence of
+corporate brand prestige on consumers’ identiﬁcation among
+consumers who take a role as members of the organisation or an
+event. Yet, higher brand prestige affects stronger identiﬁcation
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+5
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 4 ---
+also when no previous membership ties exist between the
+consumer and an organisation, like in the case of proﬁt
+companies and consumers of their products (Wu and Tsai,
+2007; Kuenzel and Vaux Halliday, 2008). Thus:
+H1.
+Corporate
+brand
+prestige
+positively
+inﬂuences
+consumers’ identiﬁcation with a corporate brand.
+2.3 Corporate brand anthropomorphism
+The term anthropomorphism derives from Greek words
+ánthropo-s (human) and morfe- (form) and is deﬁned as a
+cognitive process of “attribution of human characteristics to
+nonhuman things or events” (Guthrie, 1993, p. 3). Individuals
+tend to anthropomorphise various non-human entities, such as
+deities
+and
+other
+supernatural
+beings
+(Guthrie,
+1993;
+Niemyjska and Drat-Ruszczak, 2013), pets (Epley et al., 2008),
+natural phenomena (Waytz et al., 2010a), computers, robots
+and
+other
+technical
+objects
+(Gong,
+2008;
+Eyssel
+and
+Kuchenbrandt, 2012), as well as companies (Podnar and
+Melewar, 2010; Stinnett et al., 2013) and consumption objects
+(Delbaere et al., 2011).
+The fact that consumers have no difﬁculties to attribute
+humanlike traits to companies and products has been noted quite
+early (Newman, 1953; Gardner and Levy, 1955). It has been
+established that consumers easily attribute personality, lifestyle and
+personal traits to consumption objects represented by a brand
+(Plummer, 1984). As such, Aaker (1997) and Fournier (1998)
+used the concept of brand anthropomorphism as a basis for the
+transfer of ﬁndings from interpersonal psychological processes to
+the processes that can occur between consumers and brands. Even
+though
+there
+has
+recently
+been
+a
+growing
+interest
+for
+anthropomorphism in marketing literature with various foci –
+characters that appear in marketing communications (Hosany et
+al., 2013), products (Delbaere et al., 2011; Hart et al., 2013) and
+corporate and product brands (Aggarwal and McGill, 2012;
+Stinnett et al., 2013) – scholars warn that this phenomenon in the
+marketing context is insufﬁciently deﬁned (Hart et al., 2013). Our
+study draws on the psychological theory of anthropomorphism
+(Epley et al., 2007; Waytz et al., 2010b) to deﬁne corporate brand
+anthropomorphism as a variant cognitive process that represents
+consumers’ tendency to attribute humanlike characteristics to
+corporate brands based on their overall actions and perceive them
+as entities with their own motivations, intentions and emotions.
+It has been found that an exposure to an anthropomorphised
+objects triggers similar cognitive responses than exposure to
+another human being (Chartrand et al., 2008). This applies even
+if individuals know that the object does not actually possess
+humanlike
+traits
+(Epley
+et
+al.,
+2007).
+Research
+on
+anthropomorphism of technical objects shows that people
+perceive the relationship with an anthropomorphised object as
+stronger, more positive and more personal (Luczak et al., 2003;
+Kiesler et al., 2008; Eyssel and Kuchenbrandt, 2012). According
+to Vidal (2007), anthropomorphism represents an effective and
+spontaneous way of building stronger and more personal
+relationships
+with
+technical
+objects.
+Recent
+research
+on
+anthropomorphism
+in
+marketing
+also
+shows
+that
+brand
+anthropomorphism increases the extent to which consumers are
+inclined to cooperate with brands (Aggarwal and McGill, 2012;
+Stinnett et al., 2013). Close and personally relevant interactions
+of consumers with brands have already been proposed to
+inﬂuence identity-based relationships with brands (Bhattacharya
+and Sen, 2003; Fournier and Alvarez, 2012). Additionally,
+previous studies conﬁrmed that consumer-brand identiﬁcation is
+stronger when consumers have a better knowledge of brand
+identity (Balmer and Liao, 2007; Kuenzel and Vaux Halliday,
+2008) and when the brand is perceived as warm (Stokburger-
+Sauer et al., 2012). Drawing on the above research, we
+hypothesise that brand anthropomorphism is a driver of CBI.
+H2.
+Corporate brand anthropomorphism positively inﬂuences
+consumers’ identiﬁcation with a corporate brand.
+2.4 Consumers’ active engagement in corporate brand
+activities on social media
+Because of changes in recent years that affect the way we
+consume (Gambetti and Grafﬁgna, 2010), companies realise
+more
+than
+ever
+that
+products,
+services,
+brands
+and
+communications can no longer be developed autonomously
+and detached from consumers. Rather, their value needs to be
+co-created
+in
+interaction
+with
+them
+(Prahalad
+and
+Ramaswamy, 2004). Vargo and Lusch (2004, p. 11) write that
+companies have to change their view of consumers who should
+no longer be seen as an operand resource (“target”) but should
+rather become an operant resource (“coproducer”). Brodie
+et al. (2011) deﬁne the role of interactive customer experience
+and value co-creation as the underlying conceptual foundation
+of consumer-brand engagement (CBE) concept. Speciﬁcally,
+CBE is suggested to extend beyond the more traditional
+concept of consumer involvement, which is deﬁned as a
+personal relevance of the product to the needs and values of the
+consumer
+(Zaichkowsky,
+1985).
+Unlike
+involvement,
+consumers’ engagement occurs by virtue of interactive, co-
+creative customer experiences with a focal agent/object (e.g. a
+brand) in focal service relationships under a speciﬁc set of
+context-dependent conditions (Brodie et al., 2011, p. 60). Such
+understanding is also the basis for Vivek et al.’s (2012, p. 133)
+deﬁnition of CBE as “the intensity of an
+individual’s
+participation in and connection with an organisation’s offerings
+or organisational activities, which either the customer or the
+organisation initiates”. In line with the aforementioned, our
+paper understands CBE as a general process that describes the
+strength and intensity of the interactive experience between the
+consumer and the corporate brand. In the current study, our
+interest is on the speciﬁc aspect of CBE that has received much
+attention in recent years – consumers’ active engagement in
+brand activities on SM (Mollen and Wilson, 2010; Brodie et al.,
+2013; Hollebeek et al., 2014). SM describes platforms of digital
+communication that underline participation and collaboration
+in digital environment (Vernuccio, 2014). These new media,
+developed in an era described by the term “Web 2.0” (O’Reilly,
+2005), offer companies multifarious ways to reach customers
+and
+communicate,
+collaborate
+and
+connect
+with
+them
+(Hennig-Thurau et al., 2010). Consequently, communication
+scholars and practitioners are increasingly acknowledging the
+fundamental role of corporate brands in co-creating their
+identity and values through active participation with their
+consumers in SM environments (Keller, 2009; Vernuccio,
+2014). According to Gummerus et al. (2012), the behavioural
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+6
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 5 ---
+manifestation of consumers’ engagement is directly related to
+the emergence of new media and to the new ways in which
+consumers can interact with companies. In line with the above,
+we deﬁne consumers’ active engagement in brand activities on
+SM as consumer behaviour that goes beyond purchase
+behaviour (van Doorn et al., 2010) and manifests in the extent
+to which individuals actively and consciously participate in
+brand’s activities on SM (Brodie et al., 2013). Although we
+recognise
+that
+consumer-brand
+engagement
+has
+three
+dimensions – cognitive, affective and behavioural (Brodie et al.,
+2011; Hollebeek, 2011) – this study focuses only on the
+behavioural dimension of CBE.
+Support
+for
+the
+relationship
+between
+consumers’
+identiﬁcation with a corporate brand and his/her active
+engagement in brand activities on SM can be found in the
+social identity theory positing that people are generally more
+inclined to support those categories that contribute more to the
+construction of important aspects of their identities (Ashforth
+and Mael, 1989). A review of marketing literature shows that
+consumers who identify stronger with a brand, signiﬁcantly
+contribute to company’s success because their desire to satisfy
+their identity needs by using a company’s brands results in their
+participation in various behaviours that are beneﬁcial for the
+company. Consumers who identify stronger with the brand are,
+among other, more loyal to the brand (Kuenzel and Vaux
+Halliday, 2008; Stokburger-Sauer et al., 2012), more inclined
+to share positive information about the brand and its products
+(Ahearne et al., 2005; Kuenzel and Vaux Halliday, 2008) and
+more willing to help the company in obtaining new customers
+(Wu and Tsai, 2007). Lam et al. (2012) show that stronger CBI
+also increases consumers’ tendency for online brand identity-
+promoting behaviour that is manifested in voluntary and active
+participation in brand’s online activities. Further, Algesheimer
+et al. (2005; Doohwang et al., 2011) have found that consumer–
+community identiﬁcation increases active consumer engagement
+in brand community. Further, studies that focus on CBE have
+revealed that CBI and CBE are related concepts (Brodie et al.,
+2011; 2013; Hollebeek et al., 2014). Although some previous
+papers deﬁne CBE as an antecedent of CBI, they also highlight
+that CBE can be either an antecedent or a consequence of
+emotional and identity bonds between consumers and particular
+brands. The study by Hollebeek et al. (2014) investigating the
+inﬂuence of CBE on CBI showed that out of the three
+dimensions of CBE, only the affective engagement strongly
+inﬂuences CBI, while cognitive and even more so active
+(behavioural) engagement have only a weak inﬂuence on CBI.
+Because our study examines the relationship between CBI and
+the active behavioural CBE, we draw on the aforementioned
+research showing that when studying active engagement, CBI
+should be considered as an antecedent of consumers’ behavioural
+engagement. Accordingly, we hypothesise:
+H3.
+Consumers’ identiﬁcation with a corporate brand
+positively inﬂuences consumers’ active engagement in
+corporate brand activities on social media.
+Previous ﬁndings show that perceiving brands as more prestigious
+(Baek et al., 2010; Hwang and Han, 2014) and humanlike
+(Aggarwal and McGill, 2012; Stinnett et al., 2013) also affects
+consumer behaviour. Therefore, both antecedents of consumers’
+identiﬁcation with a brand could be treated as antecedents of
+consumers’ active engagement. In addition, previous research
+shows that consumer-brand identiﬁcation often mediates the
+effects between its antecedents and consequences. Consumers’
+identiﬁcation with a corporate brand was found to mediate the
+effect of corporate social responsibility on loyalty (Marin et al.,
+2009) and consumer satisfaction (He and Li, 2011) and of
+perceived salesperson and company characteristics on costumer
+product use (Ahearne et al., 2005). Thus, consistent with the
+literature, we additionally propose:
+H3a.
+Consumers’ identiﬁcation with a corporate brand
+mediates the positive effect of corporate brand
+prestige
+on
+consumers’
+active
+engagement
+in
+corporate brand activities on social media.
+H3b.
+Consumers’ identiﬁcation with a corporate brand
+mediates the positive effect of corporate brand
+anthropomorphism on consumers’ active engagement
+in corporate brand activities on social media.
+Based on our review of the literature, we propose a model to
+capture relationships identiﬁed amongst the relevant variables
+of the current research as shown in Figure 1.
+3. Method
+3.1 Participants and data collection procedure
+Quantitative research was conducted to test the hypothesised
+model. The data were gathered through an online survey in
+February 2016 using one of the largest online panels of
+Slovenian consumers, which is actively managed by the
+Slovenian Institute for Market and Media Research, Mediana,
+and complies with the Esomar guidelines for online samples
+(Esomar, 2012). The sample of consumers aged from 18 to 64
+years (n = 1,973) was randomly drawn from the panel with a
+Figure 1 Theoretical model of consumer’s identiﬁcation with a corporate brand
+Consumer-brand
+identification
+ Brand
+presge
+         Brand
+anthropomorphism
+Consumer-brand
+engagement in SM
+H1
+H2
+H3
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+7
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 6 ---
+systematic sampling procedure. The sampling frame was
+stratiﬁed by region and
+is representative for Slovenian
+population according to gender, age and statistical region.
+Panellists were invited to participate in an online survey via an
+email containing a personalised invitation and a unique URL of
+the website with a survey that allowed for an anonymous
+participation. Three days after the initial invitation, a follow-up
+email was sent to stimulate more responses. A total of 1,943
+respondents received an invitation (23 rejected and 7 out of
+ofﬁce emails were returned), resulting in 554 completed
+surveys and 28.5 per cent response rate, which is adequate for
+online surveys ( Callegaro et al., 2015).
+Most of the survey questions demanded that the respondents
+had a spceiﬁc brand in mind when answering the questions. The
+respondents were asked already in the beginning of the survey to
+choose a brand that they (a) knew well and (b) was somehow
+close to them. We used these two criteria of brand selection to
+get sufﬁcient variance of consumer-brand identiﬁcation, which
+presumes some awareness of and relationship with a brand. We
+provided respondents with a pre-set list of 26 brands that
+included corporate and product brands to ensure a valid brand
+choice that does not include consumption products or other
+brands (retailer or service brands, celebrities, etc.) that were not
+a subject of this research. The list contained brands from ﬁve
+product categories – cars, cosmetics, mobile phones, fashion
+and food and beverage. To not limit the respondents, they could
+also select a brand of their choice. To minimise response bias,
+the sequence of brands for the initial “brand choice” and the
+sequence of the following brand-related questions was random.
+The software automatically inserted the name of the chosen
+brand into each brand-related question.
+For the purpose of this study, product brands were excluded
+from the ﬁnal sample. Furthermore, unengaged cases, outliers,
+cases that got through the survey too quick and cases that
+replied illogically to control questions were also excluded from
+the ﬁnal sample, resulting in a sample size of 249. The
+participants of the ﬁnal sample had an average age of 43 years;
+more than half of them were males (61 per cent) and slightly
+more than half (53 per cent) live in an urban area. The list of
+corporate brands divided into two groups according to the type
+of the corporate brand is presented in Table I.
+3.2 Measures development
+To ensure face validity, all concepts were operationalised on
+the basis of thorough previous deﬁnitions of each construct. If
+applicable, we used items from existing measures and adapted
+them to ﬁt the deﬁnition of the concept and the context of our
+survey. To additionally assure that the measures reﬂect the
+concept in question, two experts from the ﬁeld went through
+the questionnaire to check whether the proposed measures
+reﬂect the concepts concerned and few items were corrected
+according to their suggestions. To ensure that questions are
+understood by respondents and do not adversely affect survey
+cooperation, the questionnaire was pretested with qualitative
+and
+quantitative
+methods
+in
+two
+phases.
+First,
+the
+questionnaire was evaluated with six one-on-one in-depth
+interviews. In the second phase, the questionnaire was
+additionally tested online with four marketing experts (two
+from Academy and two from Praxis) and a small sample of
+respondents (N = 26) using an open source online survey
+application EnKilk. Based on the feedback, some changes were
+made for the purposes of better clarity and suitable wording. All
+items were measured using a seven-point Likert-type scale with
+anchors from “strongly disagree” to “strongly agree” with the
+“no-opinion” option to reduce the pressure to give substantive
+responses. Details on speciﬁc measures are discussed below:
+
+Consumer-brand identiﬁcation measure: In line with the
+proposed deﬁnition of CBI, our instrument includes items
+that
+measure
+consumer-brand
+identiﬁcation
+as
+a
+perception and as a feeling of oneness with a brand as a
+unique social unit with its own identity and as a symbol of
+a group. Items were developed
+based on previous
+measures of consumer-brand identiﬁcation (Stokburger-
+Sauer et al., 2012; Papista and Dimitriadis, 2012; Tuškej
+et al., 2013) and on instruments measuring the strength of
+self-brand connection (Escalas and Bettman, 2003; Park
+et al., 2013). The resulting six-item scale showed a good
+reliability (Cronbach’s alpha = 0.90).
+
+Corporate
+brand
+prestige
+measure:
+To
+operationalise
+corporate brand prestige, items were adapted from
+previously used brand prestige scales (Prince and Davies,
+2009; Baek et al., 2010; Stokburger-Sauer et al., 2012).
+We took special care to include indicators that measure
+the extent to which an individual perceives the corporate
+brand as prestigious on the basis of its public image and of
+its competitive position. The resulting three-item scale
+showed good reliability (Cronbach’s alpha = 0.85).
+
+Corporate
+brand
+anthropomorphism
+measure:
+Uniquely
+humanlike characteristics were selected based on the
+individual differences in anthropomorphism questionnaire
+(IDAQ), developed to measure anthropomorphism of
+various non-human entities by Waytz et al. (2010a). Waytz
+et al. (2010a) measured anthropomorphism with a set of
+human characteristics and with additional functional, non-
+anthropomorphic traits “to dissociate anthropomorphism
+from dispositional attribution more generally and to ensure
+that differences in anthropomorphism did not merely reﬂect
+differences in scale use” (Waytz et al., 2010a, p. 229). The
+selection of anthropomorphic and non-anthropomorphic
+corporate brand traits that are in line with IDAQ is based
+mostly on the study by Podnar and Melewar (2010) and on
+several other studies (Delbaere et al., 2011; Złotowski et al.,
+Table I List of corporate brands according to corporate brand type
+Type of brand
+Monolithic brand
+Endorsed brand
+Name
+n
+Name
+n
+Local brand
+Afrodita
+13
+Laško Zlatorog
+36
+Union beer
+18
+Global brand
+Renault
+25
+Samsung Galaxy
+23
+VW
+24
+iPhone
+21
+H&M
+18
+Adidas sports shoes
+10
+Citroën
+14
+Nike sports shoes
+4
+BMW
+12
+Self-chosen
+1
+Coca-Cola
+10
+Audi
+8
+Desigual
+4
+Self-chosen
+8
+Total
+136
+113
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+8
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 7 ---
+2014). The result is a set of ﬁve uniquely human
+(anthropomorphic)
+and
+ﬁve
+functional,
+non-
+anthropomorphic traits. An exploratory factor analysis was
+conducted
+to
+test
+if
+anthropomorphic
+and
+non-
+anthropomorphic brand traits form two distinct factors. The
+results presented in Table II show that in accordance with
+the
+ﬁndings
+of
+Waytz
+et
+al.
+(2010a),
+brand
+anthropomorphism can be dissociated from dispositional
+attribution of more general brand traits. Thus, the proposed
+ﬁve-item scale was proved to be a good measure for brand
+anthropomorphism
+and
+it
+showed
+good
+reliability
+(Cronbach’s alpha = 0.91).
+
+Consumers’ active brand engagement measure: To measure
+consumers’ active engagement in brand activities on SM, an
+own measurement scale was developed, as consumer
+engagement is a rather new concept (Brodie et al., 2011) and
+measurement instruments for the concept are scarce (for
+exceptions see: Vivek, 2009; Hollebeek et al., 2014). The
+consumer-brand engagement measurement scale bases on
+ﬁndings of qualitative studies conducted by Hollebeek
+(2011; Hollebeek and Chen, 2014) and Brodie et al. (2011;
+2013) in combination with items used for measuring
+engagement in online and SM brand activities (Doohwang
+et al., 2011; Gummerus et al., 2012; Lam et al., 2012). The
+result was a three-item measurement scale that showed good
+reliability (Cronbach’s alpha = 0.85).
+4. Results
+4.1 Descriptive statistics and assessment of validity and
+reliability of measures
+The
+hypothesised
+four-factor
+measurement
+model
+composed of corporate brand prestige, corporate brand
+anthropomorphism,
+consumer-brand
+identiﬁcation
+and
+consumers’ active engagement in brand’s SM activities was
+tested with conﬁrmatory factor analysis (CFA). Means,
+standard deviations, correlations and reliabilities of four
+studied latent constructs are presented in Table III. The
+results support the prediction that studied constructs are
+positively related to one another (correlation coefﬁcients are
+shown
+below
+the
+diagonal)
+and
+indicate
+good
+internal
+consistency with Cronbach’s alphas ranging from 0.84 to 0.91.
+Structural equation modelling (SEM) software Amos 21.0
+was used to perform CFA. Before conducting CFA, missing
+data were replaced with a model-based strategy expectation-
+maximisation (EM) estimation, which is one of the commonly
+used methods for data imputation in SEM (Hair et al., 2006).
+Missing data in our study are less than 5 per cent and are
+missing completely at random, as Little’s MCAR test is not
+signiﬁcant (p = 0.139). Therefore, non-biased estimations of
+missing values using the EM algorithm (Hair et al., 2006) are
+expected. Data also do not violate the assumption of normal
+multivariate distribution.
+Maximum likelihood method was used to estimate the
+hypothesised model. The results indicate that the hypothesised
+measurement model ﬁts the observed data well. First, different
+goodness-of-ﬁt indices show a good ﬁt between the proposed
+model and the data (CMIN/df = 1.504, CFI = 0.978, SRMR =
+0.012, RMSEA = 0.045). Although the chi-square statistic is
+signiﬁcant (which is usual with sample size of 250 and models with
+more than 30 parameters), overall ﬁt statistics suggest that the
+estimated model reproduces the sample covariance matrix very
+well.
+Second, the results show evidence of construct validity of the
+proposed measurement model. Based on the parameters
+displayed in Table IV and following Hair et al. (2006)
+guidelines, we can support convergent, as well as discriminant
+and
+nomological,
+validities
+of
+our
+measures.
+First,
+all
+standardised factor loadings are statistically signiﬁcant and
+range from 0.673 to 0.884. Most of the estimates – except for
+one linking consumer engagement to item 3 in the CBE
+measure – fall above the more conservative 0.7 cut-off for
+convergent validity conﬁrmation. Additionally, the average
+variance extracted (AVE) range from 61 per cent for CBI to 67
+per cent for BA and exceeds the 50 per cent threshold with all
+constructs.
+Finally,
+composite
+reliabilities
+(CRs)
+for
+all
+constructs range from 0.851 for brand prestige to 0.910 for
+brand anthropomorphism and exceeds the 0.7 standard that
+suggests adequate construct reliability. To test discriminant
+validity, we compared the AVE estimates for each construct
+with the inter-construct squared correlations. As all AVE
+estimates are greater than the corresponding inter-construct
+squared correlation estimates in Table II (above the diagonal),
+discriminant validity for all measured constructs can be
+conﬁrmed. Finally, nomological validity of the proposed
+measurement model can be supported because all constructs –
+as predicted – are positively related to one another.
+Because all constructs were measured using only one method
+(self-reports obtained through an online survey), we also tested
+the model for the common method bias (Podsakoff et al., 2003).
+We used a common latent factor to capture the common variance
+among all observed variables in the model. We compared the
+unconstrained common latent factor model with a fully zero
+constrained common latent factor model. The chi-square
+difference between these two models came to be insigniﬁcant,
+indicating that common method variance did not bias the results.
+4.2 Testing main effects among concepts
+As the proposed measurement model was consistent with the
+data, we could use it to estimate the hypothesised model shown
+Table II Pattern matrix of exploratory factor analysis of corporate
+brand anthropomorphism (PAF, Oblimin)
+Factor
+Brand trait
+Anthropomorphic
+brand trait
+Nonanthropomorphic
+brand trait
+Emotional
+0.782
+Self-conscious
+0.749
+Sociable
+0.918
+Honest
+0.765
+Has good intentions
+0.720
+Useful
+0.624
+Durable
+0.691
+Good quality-price ratio
+0.523
+Comfortable
+0.534
+Convenient
+0.661
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+9
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 8 ---
+in Figure 1. The hypothesised theoretical model includes three
+exogenous latent variables (corporate brand prestige, corporate
+brand anthropomorphism, and consumer-brand identiﬁcation)
+and one endogenous variable (consumers’ active engagement in
+brand activities on SM). Consumer-brand identiﬁcation is
+explained through corporate brand prestige and corporate
+brand anthropomorphism, while consumers’ active engagement
+in brand activities on SM is explained through all three
+exogenous variables. The proposed model was tested with SEM
+using Amos 21.0. Maximum likelihood method was used to
+estimate the proposed model. First, the overall ﬁt of the
+proposed model was evaluated. The results show that the
+hypothesised model ﬁts the data well. Different goodness-of-ﬁt
+indices show a good ﬁt between the proposed model and the
+data (CMIN/df = 1.504, CFI = 0.978, SRMR = 0.012,
+RMSEA = 0.045) and suggest that the estimated model
+reproduces the sample covariance matrix very well.
+Second, the interpretation of parameter estimates reveals speciﬁc
+effects among concepts in the model. Results presented in Figure
+2 show that all main inﬂuences proposed in H1-H3 are
+statistically signiﬁcant. As predicted in H1, BP positively
+inﬂuences CBI, and the inﬂuence can be deﬁned as moderately
+strong (g = 0.34, p < 0.001). As predicted in H2, the BA also
+leads to higher CBI, and its inﬂuence is even stronger (g = 0.49,
+p < 0.001). Both predictors jointly explain more than a half (55
+per cent) of variance of CBI. These results are also in line with H3
+showing that CBI positively and strongly affects CBE on SM (g
+= 0.54, p < 0.001). BP, BA and CBI explain more than a third
+(35 per cent) of variance of CBE on SM.
+4.3 Testing mediating effects among concepts
+To fully support H3, we tested if CBI mediates the effect of
+BP and BA on CBE in a three-step test. First, a structural
+model without the mediating variable (CBI) was tested for
+Table III Descriptive statistics, reliability and correlations between measures
+Variable
+Mean
+SD
+Cronbach’s
+Alpha
+BP
+BA
+CBI
+CBE
+Brand prestige
+5.74
+1.12
+0.84
+1
+0.36
+0.40
+0.16
+Brand anthropomorphism
+5.14
+1.39
+0.91
+0.60**
+1
+0.48
+0.20
+Consumer-brand identiﬁcation
+4.52
+1.44
+0.90
+0.63**
+0.69**
+1
+0.35
+Consumer-brand engagement
+3.58
+1.86
+0.85
+0.39**
+0.44**
+0.59**
+1
+Note: **Correlation is statistically signiﬁcant at p < 0.001
+Table IV Measures and CFA
+Parameter estimates
+Item
+Unstandardized Standardized
+CR
+AVE
+Consumer-brand identiﬁcation (CBI)
+0.90
+0.61
+[B]a reﬂects who I am
+1
+0.74
+[B] help me show what I believe in
+1.22
+0.85
+[B] embodies my personal beliefs
+1.13
+0.79
+[B] embodies beliefs that I share with other members of the community
+1.06
+0.80
+I have a lot in common with other people using [B]
+1.14
+0.79
+We who use [B] share common values
+1.02
+0.72
+Brand anthropomorphism (BA)
+0.91
+0.67
+Emotional
+1
+0.75
+Self-conscious
+0.96
+0.87
+Sociable
+0.94
+0.80
+Honest
+1.01
+0.84
+Has good intentions
+0.93
+0.82
+Brand prestige (BP)
+0.85
+0.66
+[B] is seen as one of the best brands in the category
+1
+0.84
+[B] has high status
+1.01
+0.81
+I think that people generally appreciate [B]
+0.87
+0.78
+Consumer’s active CBE on SM
+0.85
+0.66
+I follow [B] on SM, like Facebook, Twitter, Instagram, etc.
+1
+0.88
+I like or share interesting stuff published by [B] on SM, such as Facebook, Twitter and Instagram
+0.94
+0.86
+I like to check web-sites, forums and blogs to see what others think about [B]
+0.72
+0.67
+Notes: CR = composite reliability; AVE = average variance extracted; a[B] is used to mark the name of a corporate brand that was used in the original scale
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+10
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 9 ---
+the direct effects of PR and BA on CBE. Results presented
+in Table V show a positive and signiﬁcant direct effect of BP
+(g = 0.32, p < 0.001) and BA (g = 0.20, p = 0.022) on CBE.
+Second, the effects of the model without CBI were
+compared to a model in which CBI is included as a
+mediating variable. Results show that direct effects of BP
+(g = 0.03, p = 0.857) and BA (g = 0.06, p = 0.522) on CBE
+becomes insigniﬁcant when CBI is included in the model,
+indicating a full mediation effect of CBI (Baron and Kenny,
+1986). Third, a Sobel test was conducted to additionally
+conﬁrm the mediation role of CBI. The results of the Sobel
+test in Table V also conﬁrmed that CBI fully mediates the
+effect of BP on CBE and the effect of BA on CBE.
+4.4 Testing alternative models
+The results show that the proposed theoretical model ﬁts the
+data well and that the relations among concepts are in line with
+the proposed theoretical ﬁndings. We nonetheless created two
+alternative
+models
+with
+a
+different
+conﬁguration
+of
+hypothesised relations and tested if the data ﬁts them better or
+equally well. In line with Stokburger-Sauer et al. (2012), in the
+ﬁrst alternative model (Alternative Model 1), the roles of the
+antecedent variables and the focal dependent variable (CBI)
+were reversed. In the second alternative model (Alternative
+Model 2), we additionally reversed the role of CBE on SM so
+that CBI and CBE were treated as predictors and BA and BP
+were treated as consequences. If our theory holds, the data ﬁt of
+these two alternative models should be worse compared to our
+hypothesised model. Following this logic, we tested two
+alternative models with SEM. The results presented in
+Table VI show that the overall data ﬁt of the alternative models
+was worse compared to the ﬁt of our hypothesised models. The
+comparison
+of
+chi-square
+statistics
+conﬁrmed
+that
+the
+hypothesised model ﬁts the data signiﬁcantly better compared
+to each of the alternative models.
+5. Discussion
+5.1 Theoretical contribution
+This study provides relevant insights into the growing body of
+research on consumer-brand identiﬁcation (Bhattacharya and
+Sen, 2003; Ahearne et al., 2005; Stokburger-Sauer et al., 2012)
+and consumer-brand relationships (Fournier, 1998; Thomson
+et al., 2005). By focussing on consumers’ relationships with a
+corporate brand, the study adds to the broader ﬁeld of
+corporate-level branding and marketing (Balmer, 1995; Balmer
+and Greyser, 2006; Balmer, 2011; Podnar, 2015).
+The main contribution of this research can be found in
+proposing and empirically testing the theoretical model of
+consumers’ identiﬁcation with a corporate brand. This study
+supports the notion that strong and favourable corporate
+brands are companies’ vital assets in maintaining ongoing
+relationships with various stakeholder groups and networks
+(Balmer, 1995; 2001a; Balmer and Greyser, 2006; Balmer,
+Figure 2 Results of structural equation modelling (hypothesised model)
+Consumer-brand
+identification
+ Brand
+presge
+         Brand
+anthropomorphism
+Consumer-brand
+engagement in SM
+0.34**
+0.49**
+0.54**
+0.06
+0.03
+0.35
+0.55
+0.60**
+Note: **Statistically significant at p < 0.001
+Table V Mediation effects test
+Relationship
+Direct effect
+(without mediator)
+Indirect effect
+(with mediator)
+Mediation effect
+Sobel test
+(t-statistics)
+BP ! CBI ! CBE
+0.32 (3.719)**
+0.06 (0.657)
+Full mediation
+3,444**
+BA ! CBI ! CBE
+0.20 (2.285)*
+0.03 (0.180)
+Full mediation
+3,948**
+Notes: *Statistically signiﬁcant at p < 0.05; and **Statistically signiﬁcant at p < 0.001
+Table VI Comparison of proposed hypothesized model with alternative models
+Model
+x 2(df)
+CFI
+SRMR
+RMSEA
+x 2 difference
+Hypothesized model
+169.958 (113)
+0.978
+0.012
+0.045
+Alternative Model 1
+182.330 (116)
+0.949
+0.016
+0.048
+12.372 (1), p = 0.006
+Alternative Model 2
+181.992 (114)
+0.952
+0.072
+0.066
+12.034 (1), p = 0.001
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+11
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 10 ---
+2010; Balmer, 2013). It has been shown that corporate brands
+have a vital role in building not only strong relations with their
+employees
+but
+also
+strong
+and
+close
+identity-based
+relationships
+with
+their
+external
+stakeholders,
+namely,
+consumers. Speciﬁcally, the study shows that consumers’
+identiﬁcation with a
+corporate brand
+is stronger when
+consumers perceive the corporate brand as more prestigious
+and more humanlike. The study also establishes the positive
+effect of consumers’ identiﬁcation with a corporate brand on
+higher active CBE on SM. Some key contributions of this study
+can be summed up as follows.
+First,
+our
+study
+complements
+previously
+inconsistent
+ﬁndings about the relationship between brand prestige and
+consumer-brand identiﬁcation. The results support previous
+ﬁndings that conﬁrmed the positive inﬂuence of higher brand
+prestige on consumers’ identiﬁcation with the brand (Kuenzel
+and Vaux Halliday, 2008; Currás-Pérez et al., 2009) and
+oppose ﬁndings that did not support this inﬂuence (Ahearne
+et al., 2005; Stokburger-Sauer et al., 2012). This ﬁnding
+supports that not only employees (Bergami and Bagozzi, 2000;
+Fuller et al., 2006; Podnar, 2011) but also consumers identify
+with a corporate brand stronger when they perceive its identity
+as more prestigious. The established positive inﬂuence of
+corporate brand prestige on consumers’ identiﬁcation is in line
+with the social identity theory (Abrams and Hogg, 2004),
+proposing that individuals are keener to identify with the
+categories that help them maintain and enhance positive self-
+esteem. Our study thus conﬁrms that because of their symbolic
+value, prestigious corporate brands can be used for self-
+expressive purposes. Moreover, when consumers perceive a
+speciﬁc corporate brand as more prestigious than others, the
+propensity that they will perceive and feel this brand as a part of
+their self, becomes higher. Thus, it is vital for a company to
+invest an effort in the exceptional quality of its products and in
+the maintenance of a superior public image of the corporate
+brand to entice consumers’ identiﬁcation with this brand.
+Second, this research empirically examines the relationship
+between
+consumer-brand
+identiﬁcation
+and
+brand
+anthropomorphism.
+The
+ﬁnding
+that
+corporate
+brand
+anthropomorphism
+positively
+inﬂuences
+consumer-
+brand identiﬁcation corresponds with Stokburger-Sauer et al.
+(2012) who proposed that when deﬁning antecedents of CBI,
+one should also consider the ties that bind consumers to
+brands. brand anthropomorphism was already suggested to
+play a vital role in establishing close, humanlike relationships
+between consumers and brands (Fournier, 1998; Puzakova
+et al., 2009; Fournier and Alvarez, 2012). The results of our
+study demonstrate that corporate brand anthropomorphism
+has a vital role in building close and identity-based relationships
+between consumers and anthropomorphised corporate brands.
+By establishing that even weak forms of anthropomorphism
+inﬂuence consumers’ cognitions, emotions and behaviours, our
+study adds to the growing research on anthropomorphism in
+cognitive psychology (Epley et al., 2007; Waytz et al., 2010b).
+Therefore, this study adds to the concept of not only consumer-
+brand identiﬁcation but also brand anthropomorphism, which
+is until now regarded as being insufﬁciently explored (Puzakova
+et al., 2009; Brown, 2010; Fournier and Alvarez, 2012; Hart
+et al., 2013). Of a special importance is also the valid and
+reliable measure of corporate brand anthropomorphism. It was
+conﬁrmed that corporate brand anthropomorphism can be
+measured in the same way as anthropomorphism of other non-
+human entities, such as animals, natural phenomena and
+technological devices (Waytz et al., 2010a).
+Third, previous research already conﬁrmed that consumer-
+brand identiﬁcation leads to supporting behaviour, such as higher
+purchase and repurchase intent (Kuenzel and Vaux Halliday,
+2008; Currás-Pérez et al., 2009), more frequent use of branded
+products (Ahearne et al., 2005; Donavan et al., 2006; Carlson et
+al., 2009), higher spending (Carlson et al., 2009), lower probability
+to switch the brand (Lam et al., 2010), positive word-of-mouth
+(Brown et al., 2005; Kuenzel and Vaux Halliday, 2008; Tuškej et
+al., 2013) or consumer recruitment (Wu and Tsai, 2007). This
+study adds another behavioural consequence to CBI research that
+goes beyond purchase behaviour, namely, consumers’ active
+engagement in brand activities on SM. In the era, in which
+numerous online platforms enable companies and consumers alike
+to take an active part in the interactive one-to-one (consumer-
+brand),
+as
+well
+as
+many-to-many
+(consumer-brand-other
+consumers) activities and communications, CBE is regarded as a
+relevant strategic direction for marketing success (Brodie et al.,
+2011). However, most research addressing engaging consumer
+behaviour in online settings is carried out in brand community
+environments where active consumer engagement in BC is found
+to be a consequence of consumers’ identiﬁcation with the
+community (Algesheimer et al., 2005; Doohwang et al., 2011).
+Our study conﬁrms that also outside of brand community settings,
+consumers’ identiﬁcation with a corporate brand positively
+impacts their ambition for active engagement in brand activities on
+SM. The study implies that consumers who identify strongly with
+a corporate brand are more likely to support the brand also in SM
+environment, speciﬁcally by actively engaging in corporate brand’s
+activities on SM. This ﬁnding is in line with Lam et al. (2012) who
+conﬁrmed the positive impact of consumer-brand identiﬁcation on
+identity-promoting behaviour in an online environment. This
+research also adds to the growing body of research on consumer-
+brand engagement that needs – according to the authors (Brodie et
+al.,
+2011;
+2013;
+Hollebeek,
+2011)
+–
+further
+empirical
+investigation. The results of the present study shed some light on
+the CBI–CBE relation by showing that CBI can be regarded as an
+antecedent of the speciﬁc form of consumer-brand engagement,
+namely, active engagement in brand activities on SM. Besides, by
+deeper
+exploration
+of
+relations
+among
+corporate
+brand
+anthropomorphism, corporate brand prestige, CBI and CBE, the
+study highlights the crucial role of CBI in generating higher
+consumer engagement in brand activities on SM. Thus, CBI was
+found to fully mediate the effects of both of its antecedents on
+CBE.
+Finally, our study supports the notion that consumers’
+identiﬁcation can derive from brand’s role as a commonly
+shared cultural symbol (McCracken, 1986; Escalas and
+Bettman,
+2003)
+and
+from
+direct
+interactions
+between
+consumers and brands (Belk, 1988; Park et al., 2013). We
+conﬁrm this notion by using our own unique measuring
+instrument that measures the extent to which a consumer
+perceives and/or feels the oneness with a speciﬁc corporate
+brand as a unique social unit and as a social symbol that is
+commonly shared among a group of individuals. The results
+conﬁrm the validity and reliability of the proposed instrument
+that measures the speciﬁc nature of CBI in the context of
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+12
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 11 ---
+relationships that can occur between the consumer and the
+brand. Thus, our study provides empirical support for previous
+proposals (Balmer and Liao, 2007; Podnar, 2015) that
+corporate brands have two important identity functions: they
+can be objects of personal and social identiﬁcation.
+5.2 Limitations and directions for future research
+Although this study offers relevant new insights on the
+understanding of the process of consumers’ identiﬁcation with
+corporate brands, it is not without limitations. The ﬁrst refers
+to the context of the study. The initial data for the study were
+gathered for different types of brands including corporate and
+product brands. The exclusion of responses for product brands
+resulted in a smaller sample (n = 249), which brings some
+deﬁciencies for further comparisons among brand types and
+brand categories. The data were gathered in one country only.
+Therefore, it would be worthwhile to replicate the study on an
+even broader set of exclusively corporate brands. A bigger
+sample of corporate brands including companies offering
+products and services in different brand categories would
+enable further comparisons of the established inﬂuences.
+Speciﬁcally, a bigger sample would enable testing for further
+moderating effects of different types of corporate brands,
+namely,
+monolithic
+and
+endorsed
+brands.
+Further,
+a
+comparison of inﬂuences on consumer-brand identiﬁcation
+between a corporate brand and company’s product brands
+would make a beneﬁcial contribution to an even deeper
+understanding of relationships consumers can form with
+particular brands. Further research in other markets would
+additionally validate the results of this study.
+Second, although the study conﬁrmed that corporate brand
+prestige positively inﬂuences consumer-brand identiﬁcation,
+we should consider the results of previous studies (Ahearne
+et al., 2005; Stokburger-Sauer et al., 2012) that did not ﬁnd
+support for this inﬂuence. Therefore, it would be beneﬁcial to
+make further investigation into potential moderating variables
+that cause differences in the inﬂuence of brand prestige on
+consumer-brand identiﬁcation.
+Third,
+our
+study
+found
+that
+corporate
+brand
+anthropomorphism
+positively
+inﬂuences
+consumer-
+brand
+identiﬁcation.
+Since
+As
+the
+research
+on
+brand
+anthropomorphism is still in its infancy (Puzakova et al., 2009;
+Fournier and Alvarez, 2012), a measure for the concept had to
+be developed anew. Although the measure of corporate brand
+anthropomorphism was found to be reliable and valid, further
+research is needed to additionally validate this measuring
+instrument. Further research should additionally test the role of
+brand anthropomorphism in the context of other close
+relationships between consumers and brands and make
+additional
+support
+for
+the
+ﬁnding
+that
+brand
+anthropomorphism
+is
+an
+antecedent
+of
+consumer-brand
+anthropomorphism and not of other consequences of CBI.
+Fourth,
+our
+study
+conﬁrmed
+that
+consumer-brand
+identiﬁcation
+inﬂuences
+consumers’
+active
+CBE
+on
+SM.
+However, the relation between consumer-brand identiﬁcation
+and consumer engagement should be attentively explored in
+further research. Our study focussed only on one special form of
+consumer
+engagement.
+However,
+further
+research
+should
+consider that consumer-brand engagement was established to be
+a multidimensional construct (Brodie et al., 2011; Hollebeek,
+2011; Vivek, 2009) and that it can under different sets of
+circumstances take a part as an antecedent and a consequence of
+close, identity-based relationships consumers form with brands
+(Brodie et al., 2013; Hollebeek et al., 2014). Therefore, further
+research
+should
+test
+which
+forms
+and/or
+dimensions
+of
+consumer-brand
+engagement
+inﬂuence
+consumer-brand
+identiﬁcation and which can be deﬁned as its consequences.
+5.3 Managerial implications
+Meaningful
+and
+long-term
+relationships
+that
+consumers
+voluntarily
+build
+with
+brands
+represent
+a
+signiﬁcant
+competitive advantage for the company. According to Brodie
+et al. (2011; 2013), consumer-brand engagement should be the
+focus of corporate strategies and brand management directives
+in current interactive and dynamic environments. Our study
+shows that one way of getting consumers to engage actively into
+activities of corporations on SM could be by strengthening
+consumer-brand identiﬁcation. Consumers who perceive and
+feel a corporate brand as a part of their self, are more likely to
+follow this brand on various SM, such as Facebook, Twitter or
+Instagram, they are more willing to share the information
+published by the corporate brand, and are more inclined to
+check SM platforms to see what others think about this brand.
+Therefore, the segment of identiﬁed consumers is a worthwhile
+target that adds much to the positive brand image co-
+construction in digital environments. As highlighted by de
+Chernatony (2001), a brand is a brand regardless of its
+environment, but what is different in digital environments is the
+way the brand essence is executed. Because of the possibility of
+an active participation of consumers in co-creating corporate
+brand identity in SM settings, it is vital to know with whom to
+collaborate and participate. The consumers, who perceive a
+brand as a part of their self, are a valuable target, as they will
+voluntarily engage more actively in brand activities on SM and
+will consequently help co-create an image of a brand on this
+participative channel. From the corporate brand identity
+management perspective, it is worthwhile that engaging
+communication with the most identiﬁed consumers takes place
+online so that also newcomers and lurkers see that the fans of
+the company on SM take an active part in its activities. On the
+basis of this study, it could be suggested that by managing SM
+communication channels, chief executives, brand managers
+and other communication strategists should take a special care
+for the segment of consumers who identify with a brand. They
+should react on their activities consistently and attentively, they
+should inform them ﬁrst about the novelties and specialities, as
+well as about potential changes or delicate information. If
+starting with SM communications anew, it would be advisable
+to target most identiﬁed consumers ﬁrst and then spread the
+target group on those who are less inclined to the brand.
+As consumer-brand identiﬁcation inﬂuences various desired
+consumer behaviours and their positive attitude towards the
+corporate brand and other company’s brands, CBI has become a
+desired strategic direction. Therefore, it has become crucial for
+corporate brands to act as symbols that consumers can perceive
+and/or feel as a part of their identity. Although consumer-brand
+identiﬁcation should be treated as a relationship that cannot be
+unilaterally imposed by companies (Bhattacharya and Sen, 2003),
+some corporate brands are more likely to be perceived as entities
+with which consumer can and do identify. The ﬁndings of this
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+13
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 12 ---
+study show that consumer’s identiﬁcation with a corporate brand
+is stronger when the brand is perceived as more prestigious and
+humanlike. From the corporate brand identity management point
+of view, this ﬁnding implies that ﬁrst, corporate brands should
+show their human character. Corporate brands should clearly
+show what they stand for, who they are and who stands behind
+them, they should strive for active, responsive and humanlike
+interactions with consumers and should not be afraid to express
+their feelings and mistakes, which makes them even more
+authentic and humanlike. Second, corporate brand management
+should take special effort also in retaining the exceptional quality of
+its products and maintaining superior public image of a corporate
+brand to stimulate stronger consumers’ identiﬁcation.
+References
+Aaker, D.A. (2004), “Leveraging the corporate Brand”,
+California Management Review, Vol. 46 No. 3, pp. 6-18.
+Aaker, J.L. (1997), “Dimensions of Brand personality”, Journal
+of Marketing Research, Vol. 34 No. 3, pp. 347-356.
+Abrams, D. and Hogg, M.A. (2004), “Collective identity: group
+membership and self-conception”, in Brewer, M.B. and
+Hewstone, M. (Eds), Self and Social Identity. Perspectives on
+Social Psychology, Blackwell Publishing, Malden, pp. 147-181.
+Abratt, R. and Kleyn, N. (2012), “Corporate identity,
+corporate branding and corporate reputations: reconciliation
+and integration”, European Journal of Marketing, Vol. 46
+Nos 7/8, pp. 1048-1063.
+Aggarwal, P. and McGill, A.L. (2012), “When brands seem
+human, do humans act like brands? Automatic behavioral
+priming effects of brand anthropomorphism”, Journal of
+Consumer Research, Vol. 39 No. 2, pp. 307-323.
+Ahearne, M., Bhattacharya, C.B. and Gruen, T. (2005),
+“Antecedents
+and
+consequences
+of
+customer-company
+identiﬁcation: expanding the role of relationship marketing”,
+Journal of Applied Psychology, Vol. 90 No. 3, pp. 574-585.
+Algesheimer, R., Dholakia, U.M. and Herrmann, A. (2005),
+“The social inﬂuence of brand community: evidence from
+European car clubs”, Journal of Marketing, Vol. 69 No. 3,
+pp. 19-34.
+Ashforth, B.E. and Mael, F. (1989), “Social identity theory and
+the organization”, The Academy of Management Review,
+Vol. 14 No. 1, pp. 20-39.
+Baek, T.H., Kim, J. and Yu, J.H. (2010), “The differential
+roles of brand credibility and brand prestige in consumer
+brand choice”, Psychology and Marketing, Vol. 27 No. 7,
+pp. 662-678.
+Bagozzi, R.P. and Dholakia, U.M. (2006), “Antecedents and
+purchase consequences of customer participation in small
+group Brand communities”, International Journal of Research
+in Marketing, Vol. 23 No. 1, pp. 45-61.
+Balmer,
+J.M.T.
+(1995),
+“Corporate
+branding
+and
+connoisseurship”,
+Journal
+of
+General
+Management,
+Vol. 21 No. 1, pp. 24-46.
+Balmer,
+J.M.T.
+(2001a),
+“Corporate
+identity,
+corporate
+branding and corporate marketing: seeing through the fog”,
+European Journal of Marketing, Vol. 35 Nos 3/4, pp. 248-291.
+Balmer, J.M.T. (2001b), “The three virtues and seven deadly
+sins of corporate Brand management”, Journal of General
+Management, Vol. 27 No. 1, pp. 1-17.
+Balmer, J.M.T. (2010), “Explicating corporate brands and
+their management: reﬂections and directions from 1995”,
+Journal of Brand Management, Vol. 18 No. 3, pp. 180-196.
+Balmer, J.M.T. (2011), “Corporate marketing myopia and
+inexorable rise of a corporate marketing logic: perspectives
+from identity based views of the ﬁrm”, European Journal of
+Marketing, Vol. 42 Nos 9/10, pp. 879-906.
+Balmer,
+J.M.T.
+(2012),
+“Corporate
+Brand
+management
+imperatives: custodianship, credibility, and calibration”,
+California Management Review, Vol. 54 No. 3, pp. 6-33.
+Balmer, J.M.T. (2013), “Corporate Brand orientation: what is
+it? What of it?”, Journal of Brand Management, Vol. 20 No. 9,
+pp. 723-741.
+Balmer, J.M.T. and Gray, E.R. (2003), “Corporate brands:
+what are they? What of them?”, European Journal of
+Marketing, Vol. 37 Nos 7/8, pp. 972-997.
+Balmer,
+J.M.T.
+and
+Greyser,
+S.A.
+(2006),
+“Corporate
+marketing:
+integrating
+corporate
+identity,
+corporate
+branding, corporate communications, corporate image and
+corporate
+reputation”,
+European
+Journal
+of
+Marketing,
+Vol. 40 Nos 7/8, pp. 730-741.
+Balmer, J.M.T. and Liao, M.-N. (2007), “Student corporate
+brand identiﬁcation: an exploratory case study”, Corporate
+Communications: An International Journal, Vol. 12 No. 4,
+pp. 356-375.
+Balmer, J.M.T., Liao, M.-N. and Wang, W.-Y. (2010),
+“Corporate
+brand
+identiﬁcation
+and
+corporate
+brand
+management: how top business schools do it”, Journal of
+General Management, Vol. 35 No. 4, pp. 77-102.
+Baron, R.M. and Kenny, D.A. (1986), “The moderator–
+mediator variable distinction in social psychological research:
+conceptual, strategic, and statistical considerations”, Journal
+of
+Personality
+&
+Social
+Psychology,
+Vol.
+51
+No.
+6,
+pp. 1173-1182.
+Belk, R.W. (1988), “Possessions and the extended self”,
+Journal of Consumer Research, Vol. 15 No. 2, pp. 139-168.
+Bergami, M. and Bagozzi, R.P. (2000), “Self-categorization,
+affective commitment and group self-esteem as distinct
+aspects of social identity in the organization”, British Journal
+of Social Psychology, Vol. 39 No. 4, pp. 555-577.
+Bhattacharya, C.B. and Sen, S. (2003), “Consumer-company
+identiﬁcation: a framework for understanding consumers’
+relationships with companies”, Journal of Marketing, Vol. 67
+No. 2, pp. 76-88.
+Bhattacharya, C.B., Rao, H. and Glynn, M.A. (1995),
+“Understanding the bond of identiﬁcation: an investigation
+of its correlates among art museum”, Journal of Marketing,
+Vol. 59 No. 4, pp. 46-57.
+Brodie, R.J., Hollebeek, L.D., Juric, B. and Ilic, A. (2011),
+“Customer engagement: conceptual domain, fundamental
+propositions, and implications for research”, Journal of
+Service Research, Vol. 14 No. 3, pp. 252-271.
+Brodie, R.J., Ilic, A., Juric, B. and Hollebeek, L. (2013),
+“Consumer engagement in a virtual brand community: an
+exploratory analysis”, Journal of Business Research, Vol. 66
+No. 1, pp. 105-114.
+Brown, S. (2010), “Where the wild brands are: some thoughts
+on anthropomorphic marketing”, The Marketing Review, Vol.
+10 No. 3, pp. 209-224.
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+14
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 13 ---
+Brown, T.J. and Dacin, P.A. (1997), “The company and the
+product: corporate associations and consumer product
+responses”, Journal of Marketing, Vol. 61 No. 1, pp. 68-84.
+Brown, T.J., Barry, T.E., Dacin, P.A. and Gunst, R.F. (2005),
+“Spreading
+the
+word:
+investigating
+antecedents
+of
+consumers’ positive word-of-mouth intentions and behaviors
+in a retailing context”, Journal of the Academy of Marketing
+Science, Vol. 33 No. 2, pp. 123-138.
+Callegaro, M., Lozar Manfreda, K. and Vehovar, V. (2015),
+Web Survey Methodology, Sage Publications, Thousand Oaks,
+CA.
+Carlson, B.D., Donavan, T.D. and Cumiskey, K.J. (2009),
+“Consumer-brand relationships in sport: brand personality
+and
+identiﬁcation”,
+International
+Journal
+of
+Retail
+&
+Distribution Management, Vol. 37 No. 4, pp. 370-384.
+Chartrand, T.L., Fitzsimons, G.M. and Fitzsimons, G.J.
+(2008), “Automatic effects of anthropomorphized objects of
+behavior”, Social Cognition, Vol. 26 No. 2, pp. 198-209.
+Cornwell, T.B. and Coote, L.V. (2005), “Corporate sponsorship
+of a cause: the role of identiﬁcation in purchase intent”, Journal
+of Business Research, Vol. 58 No. 3, pp. 268-276.
+Currás-Pérez, R.E., Bigné-Alcañiz, E. and Alvarado-Herrera,
+A. (2009), “The role of self-deﬁnitional principles in
+consumer
+identiﬁcation
+with
+a
+socially
+responsible
+company”, Journal of Business Ethics, Vol. 89 No. 4,
+pp. 547-564.
+Czellar, S. (2001), “An exploratory inquiry on the antecedents
+of prestige judgments”, available at: http://archive-ouverte.
+unige.ch/unige:5837 (accessed 13 November 2015).
+de Chernatony, L. (2001), “Succeeding with brands on the
+internet”, Journal of Brand Management, Vol. 8 No. 3,
+pp. 186-195.
+Delbaere, M., McQuarrie, E.F. and Phillips, B.J. (2011),
+“Personiﬁcation in advertising: using a visual metaphor to
+trigger anthropomorphism”, Journal of Advertising, Vol. 40
+No. 1, pp. 121-130.
+Donavan, D.T., Janda, S. and Suh, J. (2006), “Environmental
+inﬂuences in corporate brand identiﬁcation and outcomes”,
+Journal of Brand Management, Vol. 14 Nos 1/2, pp. 125-136.
+Doohwang, L., Hyuk, S.K. and Jung, K.K. (2011), “The
+impact of online brand community type on consumer’s
+community engagement behaviors: consumer-created vs.
+marketer-created online Brand community in online social-
+networking web sites”, CyberPsychology, Behavior & Social
+Networking, Vol. 14 Nos 1/2, pp. 59-63.
+Dutton, J.E., Dukerich, J.M. and Harquail, C.V. (1994),
+“Organizational
+images
+and
+member
+identiﬁcation”,
+Administrative Science Quarterly, Vol. 39 No. 2, pp. 239-263.
+Eastman, J.K., Goldsmith, R.E. and Flynn, L.R. (1999),
+“Status
+consumption
+in
+consumer
+behavior:
+scale
+development and validation”, Journal of Marketing Theory &
+Practice, Vol. 7 No. 3, pp. 41-51.
+Einwiller, S. and Will, M. (2002), “Towards an integrated
+approach to corporate branding – an empirical study”,
+Corporate Communications: An International Journal, Vol. 7
+No. 2, pp. 100-109.
+Elbedweihy, A.M. and Jayawardhena, C. (2014), “Consumer-
+Brand identiﬁcation: a social identity based review and
+research directions”, The Marketing Review, Vol. 14 No. 2,
+pp. 205-228.
+Epley, N., Akalis, S., Waytz, A. and Cacioppo, J.T. (2008),
+“Creating
+social
+connection
+through
+inferential
+reproduction: loneliness and perceived agency in gadgets,
+gods, and greyhounds”, Psychological Science, Vol. 19 No. 2,
+pp. 114-120.
+Epley, N., Waytz, A. and Cacioppo, J.T. (2007), “On seeing
+human:
+a
+three-factor
+theory
+of
+anthropomorphism”,
+Psychological Review, Vol. 114 No. 4, pp. 864-886.
+Escalas, J.E. and Bettman, J.R. (2003), “You are what they eat:
+the inﬂuence of reference groups on consumers’ connections
+to brands”, Journal of Consumer Psychology, Vol. 13 No. 3,
+pp. 339-348.
+Esomar. (2012), “28 Questions to help buyers of online
+panels”,
+available
+at:
+www.esomar.org/knowledge-and-
+standards/research-resources/28-questions-on-online-sampling.
+php (accessed 18 July 2016).
+Eyssel,
+F.
+and
+Kuchenbrandt,
+D.
+(2012),
+“Social
+categorization of social robots: Anthropomorphism as a
+function of robot group membership”, British Journal of
+Social Psychology, Vol. 51 No. 4, pp. 724-731.
+Fournier, S. (1998), “Consumers and their brands: developing
+relationship
+theory
+in consumer research”, Journal
+of
+Consumer Research, Vol. 24 No. 4, pp. 343-353.
+Fournier, S. and Alvarez, C. (2012), “Brands as relationship
+partners: warmth, competence, and in-between”, Journal of
+Consumer Psychology, Vol. 22 No. 2, pp. 177-185.
+Fuller, J.B., Hester, K., Barnett, T., Frey, L., Relyea, C. and
+Beu, D. (2006), “Perceived external prestige and internal
+respect: new insights into the organizational identiﬁcation
+process”, Human Relations, Vol. 59 No. 6, pp. 815-846.
+Gambetti, R.C. and Grafﬁgna, G. (2010), “The concept of
+engagement: a systematic analysis of the ongoing marketing
+debate”, International Journal of Market Research, Vol. 52
+No. 6, pp. 801-826.
+Gardner, B.B. and Levy, S.J. (1955), “The product and the
+Brand”, Harvard Business Review, Vol. 33 No. 2, pp. 33-39.
+Gong, L. (2008), “How social is social responses to computers?
+The function of the degree of anthropomorphism in
+computer representations”, Computers in Human Behavior,
+Vol. 24 No. 4, pp. 1494-1509.
+Gray, E.R. and Balmer, J.M.T. (1998), “Managing corporate
+image and corporate reputation”, Long Range Planning,
+Vol. 31 No. 5, pp. 695-702.
+Gummerus, J., Liljander, V., Weman, E. and Pihlström, M.
+(2012),
+“Customer
+engagement in
+a
+facebook brand
+community”, Management Research Review, Vol. 35 No. 9,
+pp. 857-877.
+Guthrie, S.E. (1993), Faces in the Clouds, Oxford University
+Press, Oxford.
+Hair, J.F.J., Black, W.C., Babin, B.J., Anderson, R.E. and
+Tatham, R.L. (2006), Multivariate Data Analysis, 6th ed.,
+Pearson Education, Upper Saddle River, NJ.
+Harris, F. and de Chernatony, L. (2001), “Corporate branding
+and corporate Brand performance”, European Journal of
+Marketing, Vol. 35 Nos 3/4, pp. 441-457.
+Hart, P.M., Jones, S.R. and Royne, M.B. (2013), “The human
+lens: how anthropomorphic reasoning varies by product
+complexity
+and
+enhances
+personal
+value”,
+Journal
+of
+Marketing Management, Vol. 29 Nos 1/2, pp. 105-121.
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+15
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 14 ---
+He, H. and Li, Y. (2011), “CSR and service brand: the
+mediating effect of brand identiﬁcation and moderating
+effect of service quality”, Journal of Business Ethics, Vol. 100
+No. 4, pp. 673-688.
+Hennig-Thurau, T., Malthouse, E.C., Friege, C., Gensler, S.,
+Lobschat, L., Rangaswamy, A. and Skiera, B. (2010), “The
+impact of new media on customer relationships”, Journal of
+Service Research, Vol. 13 No. 3, pp. 311-329.
+Hollebeek,
+L.D.
+(2011),
+“Exploring
+customer
+brand
+engagement: deﬁnition and themes”, Journal of Strategic
+Marketing, Vol. 19 No. 7, pp. 555-573.
+Hollebeek, L.D. and Chen, T. (2014), “Exploring positively-
+versus negatively-valenced brand engagement: a conceptual
+model”, Journal of Product & Brand Management, Vol. 23
+No. 1, pp. 62-74.
+Hollebeek, L.D., Glynn, M.S. and Brodie, R.J. (2014),
+“Consumer
+brand
+engagement
+in
+social
+media:
+conceptualization,
+scale
+development
+and
+validation”,
+Journal of Interactive Marketing, Vol. 28 No. 2, pp. 149-165.
+Hosany, S., Prayag, G., Martin, D. and Lee, W.-Y. (2013),
+“Theory and strategies of anthropomorphic brand characters
+from Peter Rabbit, Mickey Mouse, and Ronald McDonald,
+to Hello Kitty”, Journal of Marketing Management, Vol. 29
+Nos 1/2, pp. 48-68.
+Hwang, J. and Han, H. (2014), “Examining strategies for
+maximizing and utilizing brand prestige in the luxury cruise
+industry”, Tourism Management, Vol. 40, pp. 244-259.
+Ind, N. (1997), The Corporate Brand, Macmillan Business,
+London.
+Keller, K.L. (2009), “Building strong brands in modern
+marketing
+communications
+environment”,
+Journal
+of
+Marketing Communications, Vol. 15 Nos 2/3, pp. 139-155.
+Kiesler, S., Powers, A., Fussell, S.R. and Torrey, C. (2008),
+“Anthropomorphic interactions with a robot and robot-like
+agent”, Social Cognition, Vol. 26 No. 2, pp. 169-181.
+Kuenzel, S. and Vaux Halliday, S. (2008), “Investigating
+antecedents
+and
+consequences
+ofbrand
+identiﬁcation”,
+Journal of Product & Brand Management, Vol. 17 No. 5,
+pp. 293-304.
+Labrecque,
+L.I.
+(2014),
+“Fostering
+consumer–brand
+relationships in social media environments: the role of
+parasocial interaction”, Journal of Interactive Marketing,
+Vol. 28 No. 2, pp. 134-148.
+Lam, S.K., Ahearne, M. and Schillewaert, N. (2012), “A
+multinational examination of the symbolic-instrumental
+framework of consumer-brand identiﬁcation”, Journal of
+International Business Studies, Vol. 43 No. 3, pp. 306-331.
+Lam, S.K., Ahearne, M., Hu, Y. and Schillewaert, N. (2010),
+“Resistance to brand switching when a radically new brand is
+introduced: a social identity theory perspective”, Journal of
+Marketing, Vol. 74 No. 6, pp. 128-146.
+Luczak, H., Roetting, M. and Schmidt, L. (2003), “Let’s talk:
+anthropomorphization as means to cope with stress of
+interacting with technical devices”, Ergonomics, Vol. 46
+Nos 13/14, pp. 1361-1374.
+McCracken,
+G.
+(1986),
+“Culture
+and
+consumption:
+a
+theoretical account of the structure and movement of the
+cultural meaning of consumer good”, Journal of Consumer
+Research, Vol. 13 No. 1, pp. 71-84.
+Mael, F. and Ashforth, B.E. (1992), “Alumni and their alma
+mater:
+a
+partial
+test
+of
+the
+reformulated
+model
+of
+organizational
+identiﬁcation”,
+Journal
+of
+Organizational
+Behavior, Vol. 13 No. 2, pp. 103-123.
+Marin, L., Ruiz, S. and Rubio, A. (2009), “The role of identity
+salience in the effects of corporate social responsibility on
+consumer behavior”, Journal of Business Ethics, Vol. 84 No. 1,
+pp. 65-78.
+Mobin, F., Imran, K. and Zillur, R. (2016), “How does
+corporate association inﬂuence consumer Brand loyalty?
+Mediating role of Brand identiﬁcation”, Journal of Product &
+Brand Management, Vol. 25 No. 7, pp. 629-641.
+Mollen,
+A.
+and
+Wilson,
+H.
+(2010),
+“Engagement,
+telepresence
+and
+interactivity
+in
+online
+consumer
+experience:
+reconciling
+scholastic
+and
+managerial
+perspectives”,
+Journal
+of
+Business
+Research,
+Vol.
+63
+Nos 9/10, pp. 919-925.
+Newman, W.H. (1953), “Basic objectives which shape the
+character of a company”, The journal of Business of the
+University of Chicago, Vol. 26 No. 4, pp. 211-223.
+Niemyjska, A. and Drat-Ruszczak, K. (2013), “When there is
+nobody, angels begin to ﬂy: supernatural imagery elicited by
+a loss of social connection”, Social Cognition, Vol. 31 No. 1,
+pp. 57-71.
+O’Reilly, T. (2005), “What is web 2.0 design patterns and
+business models for the next generation of software”,
+available at: www.oreilly.com/pub/a/web2/archive/what-is-
+web-20.html (accessed 22 July 2016).
+Papista, E. and Dimitriadis, S. (2012), “Exploring consumer-
+brand relationship quality and identiﬁcation: qualitative
+evidence
+from
+cosmetics
+brands”,
+Qualitative
+Market
+Research: An International Journal, Vol. 15 No. 1, pp. 33-56.
+Park,
+W.C.,
+Eisingerich,
+A.B.
+and
+Park,
+J.W.
+(2013),
+“Attachment-aversion
+(AA)
+model
+of
+customer-Brand
+relationships”, Journal of Consumer Psychology, Vol. 23 No. 2,
+pp. 229-248.
+Perrow, C. (1961), “Organizational prestige: some functions
+and dysfunctions”, American Journal of Sociology, Vol. 66
+No. 4, pp. 335-341.
+Plummer, J.T. (1984), “How personality makes difference”,
+Research Currents, Vol. 24 No. 6, pp. 27-31.
+Podnar, K. (2011), “Perceived external prestige, organizational
+identiﬁcation and organizational commitment: an empirical
+examination”,
+Teorija
+in
+praksa,
+Vol.
+48
+No.
+6,
+pp. 1611-1627.
+Podnar, K. (2015), Corporate Communication: A Marketing
+Viewpoint, Routledge, Taylor & Francis Group, London,
+New York, NY.
+Podnar, K. and Melewar, T.C. (2010), “Understanding and
+interpreting the relationship between human and corporate
+identity:
+an
+empirical
+study”,
+Global
+Business
+and
+Management Research: An International Journal, Vol. 2 No. 4,
+pp. 366-385.
+Podnar, K., Golob, U. and Jancic, Z. (2011), “Identiﬁcation
+with an organisation as a dual construct”, European Journal of
+Marketing, Vol. 45 Nos 9/10, pp. 1399-1415.
+Podsakoff, P.M., MacKenzie, S.B., Lee, J.Y. and Podsakoff, N.
+P. (2003), “Common method biases in behavioral research:
+a
+critical
+review
+of
+the
+literature
+and
+recommended
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+16
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026
+--- Seite 15 ---
+remedies”, Journal of Applied Psychology, Vol. 88 No. 5,
+pp. 879-903.
+Prahalad, C.K. and Ramaswamy, V. (2004), “Co-creation
+experiences: the next practice in value creation”, Journal of
+Interactive Marketing, Vol. 18 No. 3, pp. 5-14.
+Prince, M. and Davies, M.A. (2009), “A latent class analysis of
+Brand prestige”, Model Assisted Statistics and Applications,
+Vol. 4 No. 3, pp. 171-180.
+Puzakova, M., Kwak, H. and Rocereto, J.F. (2009), “Pushing
+the envelope of brand and personality: antecedents and
+moderators of anthropomorphized brands”, Advances in
+Consumer Research, Vol. 36, pp. 413-420.
+Schultz Kleine, S., Kleine III, R.E. and Allen, C.T. (1995),
+“How is a possession ‘me’ or ‘not me’? Characterizing types
+and an antecedent of material possession attachment”, Journal
+of Consumer Research, Vol. 22 No. 3, pp. 327-343.
+Stinnett, R., Hardy, E. and Waters, R. (2013), “Who are
+we?
+The
+impacts
+of
+anthropomorphism
+and
+the
+humanization
+of
+nonproﬁts
+on
+brand
+personality”,
+International Review on Public and Nonproﬁt Marketing,
+Vol. 10 No. 1, pp. 31-48.
+Stokburger-Sauer, N., Ratneshwar, S. and Sen, S. (2012),
+“Drivers of consumer-brand identiﬁcation”, International
+Journal of Research in Marketing, Vol. 29 No. 4, pp. 406-418.
+Tajfel, H. and Turner, J.C. (1986), “The social identity theory
+of intergroup behavior”, in Austin, W.G. and Worchel, S.
+(Eds),
+Psychology
+of
+Intergroup
+Relations,
+Nelson-Hall
+Publishers, Chicago, pp. 7-24.
+Thomson, M., MacInnis, D.J. and Park, W.C. (2005), “The
+ties that bind: measuring the strength of consumers’
+emotional attachments to brands”, Journal of Consumer
+Psychology, Vol. 15 No. 1, pp. 77-91.
+Tildesley, A.E. and Coote, L.V. (2009), “This brand is me: a
+social identity based measure of brand identiﬁcation”,
+Advances in Consumer Research, Vol. 36, pp. 627-628.
+Tuškej, U., Golob, U. and Podnar, K. (2013), “The role of
+consumer-brand identiﬁcation in building Brand relationships”,
+Journal of Business Research, Vol. 66 No. 1, pp. 53-59.
+Urde, M. (2013), “The corporate brand identity matrix”, Journal
+of Brand Management, Vol. 20 No. 9, pp. 742-761.
+van Doorn, J., Lemon, K.N., Mittal, V., Nass, S., Pick, D.,
+Pirner, P. and Verhoef, P.C. (2010), “Customer engagement
+behavior: theoretical foundations and research directions”,
+Journal of Service Research, Vol. 13 No. 3, pp. 253-266.
+Vargo, S.L. and Lusch, R.F (2004), “Evolving to a new
+dominant logic for marketing”, Journal of Marketing, Vol. 68
+No. 1, pp. 1-17.
+Vernuccio,
+M.
+(2014),
+“Communicating
+corporate
+brands
+through social media: an exploratory study”, International
+Journal of Business Communication, Vol. 51 No. 3, pp. 211-233.
+Vidal,
+D.
+(2007),
+“Anthropomorphism
+or
+Sub-
+anthropomorphism? An anthropological approach to gods
+and robots”, Journal of the Royal Anthropological Institute,
+Vol. 13 No. 4, pp. 917-933.
+Vivek, S.D. (2009), A Scale of Consumer Engagement,
+Dissertation, The Graduate School of The University of
+Alabama, Tuscaloosa, Alabama.
+Vivek,
+S.D.,
+Beatty,
+S.E.
+and
+Morgan,
+R.M.
+(2012),
+“Customer engagement: exploring customer relationships
+beyond purchase”, Journal of Marketing Theory & Practice,
+Vol. 20 No. 2, pp. 122-146.
+Waytz, A., Cacioppo, J. and Epley, N. (2010a), “Who sees
+human?
+The
+stability
+and
+importance
+of
+individual
+differences
+in
+anthropomorphism”,
+Perspectives
+on
+Psychological Science, Vol. 5 No. 3, pp. 219-232.
+Waytz, A., Epley, N. and Cacioppo, J.T. (2010b), “Social
+cognition unbound: insights into anthropomorphism and
+dehumanization”, Current Directions in Psychological Science,
+Vol. 19 No. 1, pp. 58-62.
+Wu, W.-Y. and Tsai, C.-H. (2007), “The empirical study of
+CRM:
+consumer-company
+identiﬁcation
+and
+purchase
+intention in the direct selling industry”, International Journal
+of Commerce and Management, Vol. 17 No. 3, pp. 194-210.
+Zaichkowsky,
+J.L.
+(1985),
+“Measuring
+the
+involvement
+construct”, Journal of Consumer Research, Vol. 12 No. 3,
+pp. 341-352.
+Złotowski,
+J.
+Strasser,
+E.
+and
+Bartneck,
+C.
+(2014),
+“Dimensions of anthropomorphism - from humanness
+to
+humanlikeness”,
+available
+at:
+www.bartneck.de/
+publications/2014/dimensionsAnthropomorphism/zlotowski
+BartneckHRI2014.pdf (accessed 12 March 2015).
+Further reading
+Arnould, E.J. and Thompson, C.J. (2005), “Consumer
+Culture Theory (CCT): twenty years of research”, Journal of
+Consumer Research, Vol. 31 No. 4, pp. 868-882.
+About the authors
+Urška Tuškej is a PhD candidate at the Marketing
+Communication
+Programme
+at
+the
+Faculty
+of
+Social
+Sciences,
+University
+of
+Ljubljana.
+Her
+main
+interest
+areas
+are
+brand
+management,
+integrated
+marketing
+communication and consumer behaviour. Since 2007, she
+has worked as a consultant in marketing agency Formitas
+BBDO.
+Klement Podnar has a PhD and is a Professor of Marketing
+Communication at the Faculty of Social Sciences, University
+of Ljubljana. He teaches corporate communication, basics of
+visual communication and marketing. His research interests
+lie in corporate marketing and communications, corporate
+social responsibility and brand identiﬁcation. His research has
+been published in different international journals. He serves as
+an
+editorial
+board
+member
+and
+reviewer
+in
+several
+international journals. Klement Podnar is the corrosponding
+author and can be contacted at: klement.podnar@fdv.uni-lj.si
+For instructions on how to order reprints of this article, please visit our website:
+www.emeraldgrouppublishing.com/licensing/reprints.htm
+Or contact us for further details: permissions@emeraldinsight.com
+Identiﬁcation with corporate brands
+Urška Tuškej and Klement Podnar
+Journal of Product & Brand Management
+Volume 27 · Number 1 · 2018 · 3–17
+17
+Downloaded from www.​emerald.​com/​jpbm/​article-pdf/​27/​1/​3/​2849211/​jpbm-05-2016-1199.​pdf by Technische Hochschule Koeln user on 05 November 2026

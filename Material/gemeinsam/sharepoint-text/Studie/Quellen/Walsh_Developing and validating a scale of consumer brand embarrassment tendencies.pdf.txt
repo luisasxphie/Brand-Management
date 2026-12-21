@@ -1,0 +1,1389 @@
+# Extrahierter Text aus: Studie/Quellen/Walsh_Developing and validating a scale of consumer brand embarrassment tendencies.pdf
+(10 Seiten; Original unverändert in sharepoint/)
+
+--- Seite 1 ---
+Developing and validating a scale of consumer brand
+embarrassment tendencies
+Gianfranco Walsh a,⁎, Arne K. Albrecht a, Charles F. Hofacker b, Ian Grant c, Ikuo Takahashi d
+a Friedrich-Schiller University of Jena, Carl-Zeiss-Strasse 3, 07743 Jena, Germany
+b Florida State University, FL, USA
+c University of Strathclyde, Glasgow, UK
+d Keio University, Japan
+a b s t r a c t
+a r t i c l e
+i n f o
+Article history:
+Received 1 April 2013
+Received in revised form 1 June 2014
+Accepted 1 October 2014
+Available online 4 September 2015
+Keywords:
+Brand embarrassment
+Negative emotions
+Scale development
+Validation
+A valid brand embarrassment tendency scale seeks to measure individual differences in people's proneness to
+feel embarrassed in relation to brands. Three studies identify potential items and validate the scale. In Study 1,
+with a sample of 338 German respondents, factor analyses and comprehensive validation procedures indicate
+one dimension that represents embarrassment tendency in relation to branded products. In Study 2, with a sam-
+ple of 231 U.S. participants, a conﬁrmatory factor analysis of the one-dimensional scale reveals its nomological
+validity. Study 3 applies the scale to two speciﬁc brands, with acceptable levels of reliability and validity. The re-
+sults thus suggest the new scale is reliable, valid, parsimonious, and generalizable in two Western cultures. The
+brand embarrassment construct is useful for both developing theory and providing advice to marketing
+practitioners.
+© 2015 Elsevier Inc. All rights reserved.
+1. Introduction
+Marketers acknowledge the importance of emotional connections
+between consumers and brands. Rich literature pertaining to positive
+brand relationships covers topics as diverse as brand love (e.g., Alberta,
+Merunka, & Valette-Florence, 2008), passion (Fournier, 1998), attach-
+ment (Malär, Krohmer, Hoyer, & Nyffenegger, 2011), delight (Kumar,
+Olshavsky, & King, 2001), and satisfaction (Fournier & Mick, 1999). De-
+spite continuing interest though, scholars have not examined negative
+emotions in relation to brands (Romani, Grappi, & Dalli, 2007). With a
+few pertinent exceptions (e.g., Romani, Grappi, & Dalli, 2012; Sandıkcı
+& Ekici, 2009), much less is known about how consumers experience
+and cope with negative brand-related emotions, leading Fournier and
+Alvarez (2013, p. 253) to argue that “A bias toward positive brand rela-
+tionships permeates existing branding models.” To address this bias,
+the present study investigates consumers' proneness to a negative
+brand-related emotion—brand embarrassment tendency (BET). Drawing
+on embarrassment literature (Miller, 1996), this study deﬁnes BET as a
+consumer's proneness to a short-lived state of abashment and social chagrin,
+resulting from brand-related purchases or consumption experiences that in-
+crease the threat of unwanted social evaluation, from real or imagined
+audiences.
+Extensive social science studies (e.g., Miller, 1996; Modigliani, 1968;
+Sharkey, 1992; Tangney, 1995) testify to the value of understanding the
+commonly held, self-conscious emotion of embarrassment, particularly
+in terms of how this emotion might affect product considerations, pur-
+chase, and consumption (Iacobucci, Calder, Malthouse, & Duhachek,
+2003; Verbeke & Bagozzi, 2002). Research notes consumer embarrass-
+ment in relation to products such as condoms (Dahl, Manchanda, &
+Argo, 2001), douches (Lau-Gesk & Drolet, 2008), adult magazines or
+bookstores (Berkowitz, 2006), and adult undergarments (Iacobucci
+et al., 2003).
+Despite such recognition of how embarrassment might shape
+consumption practices, the propensity of consumers to experience
+brand-related embarrassment remains unknown (Romani, Sadeh, &
+Dalli, 2008). With their symbolic nature and ability to communicate infor-
+mation about the self to others (Escalas & Bettman, 2005), brands offer
+the potential to embarrass consumers in various contexts. No scale exists
+to capture consumers' BET in different situations though; the only existing
+measure comes from Romani et al. (2012), who use three items to assess
+brand-related embarrassment among Italian consumers. This measure
+captures negative brand-related emotions but may be insufﬁcient to de-
+termine various facets of the construct, and no evidence indicates wheth-
+er the measure is generalizable across cultures.
+The present study develops and validates a measure of differences in
+consumers' susceptibility to brand embarrassment. In the absence of a
+list of valid items that reﬂect the broad spectrum of BET, testing the
+construct would be ineffectual. Therefore, this research represents an
+important ﬁrst step in developing a measure of proneness to brand
+Journal of Business Research 69 (2016) 1138–1147
+⁎ Corresponding author. Tel.: +49 3641 943111, fax: +49 3641 9 43112.
+E-mail addresses: walsh@uni-jena.de (G. Walsh), arne.albrecht@uni-jena.de
+(A.K. Albrecht), chofack@business.fsu.edu (C.F. Hofacker), ian.grant@strath.ac.uk (I. Grant)
+, takahasi@fbc.keio.ac.jp (I. Takahashi).
+http://dx.doi.org/10.1016/j.jbusres.2015.08.029
+0148-2963/© 2015 Elsevier Inc. All rights reserved.
+Contents lists available at ScienceDirect
+Journal of Business Research
+--- Seite 2 ---
+embarrassment and assessing its generalizability to different countries.
+In addition to delineating the construct domain, the validation applies
+the BET scale to two countries: Germany and the United States.
+Germany and the United States are both individualistic countries, are
+two major global economies and constitute two of the world's largest
+markets for brands (Interbrand, 2014). Consumers from different
+cultures differ in their views of and relationships with brands
+(e.g., Chang & Chieng, 2006), as well as what they consider potentially
+embarrassing.
+The potential contributions of this research thus are both theoretical
+and practical. Theoretically, this study provides insights into consumers'
+feelings and the effects on the propensity to buy or talk favorably about
+brands. A BET scale also can help test models that predict effects of
+brand embarrassment on important downstream variables, which
+should lead to a better integration of negative emotions with traditional
+branding research that has focused almost exclusively on positive emo-
+tions. Practically, the scale can be extended to develop brand embarrass-
+ment benchmarks, which manufacturers could use for comparisons and
+to adjust brand strategies most appropriately. Similarly, managers could
+use the scale to support segmentation, within and across countries.
+2. Conceptualizing consumer brand embarrassment
+2.1. Self-conscious emotion
+Social scientists recognize the importance of embarrassment, a pow-
+erful emotion that occurs in social interactions, driven by concerns
+about what others think. Psychological scales measure dispositional
+embarrassment in general (e.g., Kelly & Jones, 1997) but contain few
+mentions of brands or consumption. Instead, a dispositional emotion
+implies a propensity to experience the emotion across a range of situa-
+tions (Tangney, 1990). Embarrassment instead is a “self-conscious”
+emotion, along with pride, shame, and guilt, characterized by self-
+evaluative processes in relation to important standards for behavior
+(e.g., Haidt, 2003; Tangney & Fischer, 1995). Self-conscious emotions
+typically require self-evaluation and the ability to infer others' mental
+states (Tangney & Fischer, 1995), elicited by anticipated responses by
+others to the person's own behavior. Even though common English
+usage does not always distinguish between embarrassment, shame
+and guilt, it is noted that these three self-conscious emotions are consid-
+ered distinct psychological phenomena (Haidt, 2003).
+Embarrassment occurs when others witness a (real or imagined)
+social transgression, creating a threat to the person's desired social
+identity (Miller, 1996). The emotion thus results from fear of negative
+judgments by others or the belief that others have reason to question
+the focal person's judgment (Sabini, Seipmann, & Stein, 2001).
+The situational self-esteem model (Modigliani, 1968) attempts to
+explain what causes embarrassment by focusing on the consequences
+of a loss of personal dignity or respect due to perceptions of negative
+evaluations by others. The underlying theory argues that embarrass-
+ment follows from concerns about observable behavior and desires to
+conform and please others (Miller, 1996), such that the emotion is spe-
+ciﬁc to each interaction, for which an evaluation can be negative or neu-
+tral. Because consumer's reactions to and experiences of brands do not
+follow predictable social paths or scripts, embarrassment in this study
+is less constrained. The emphasis on social interaction also is consistent
+with theories of branding and social construction. The social evaluative
+component of embarrassment provides the conceptual link with brands
+and branded consumption.
+2.2. Embarrassment elicited by brands
+Branded products and services can inﬂuence or even shape consum-
+er emotions. Dobni and Zinkhan's (1990) deﬁnition of brand image
+highlights the emotional and reasoned cognitions consumers attach
+to brands. Socially constructed meanings and identities between
+advertisers and consumers revolve around the shared sense of identity
+and meaning. The symbolic nature of consumption means that brands
+help establish consumers' sense of identity, status, and self-esteem
+(e.g., Strizhakova, Coulter, & Price, 2008). A consumer who perceives a
+brand as incompatible with a sense of identity and beliefs rejects the
+brand (Sprott, Czellar, & Spangenberg, 2009), and Blair and Roese
+(2013) posit that buying products that contradict a desired public iden-
+tity brings about embarrassment.
+Acceptance or rejection of brand choices depends on a shared appre-
+ciation of symbolic attributes (Banister & Hogg, 2003). Reference or peer
+groups thus play important parts in the socialized adoption and con-
+sumption of brands (Sirgy, 1982). Consumers construct self-concepts
+in part by imagining and experiencing how peers react to consumption
+choices (Markus & Kunda, 1986). A shared emotional connection results
+from the attitudes and actions of others, and the need for overt or tacit
+approval often leads consumers to consider the risks associated with
+purchasing or consuming a particular branded product or service
+(Chaudhuri, 1997). As Tangney, Stuewig, and Mashek (2007, p. 360)
+argue, “embarrassment-prone individuals are highly aware of and con-
+cerned with social rules and standards, they may be especially vulnera-
+ble to the inﬂuence of peer pressure.”
+The more important a brand is to a group's identity, the stronger the
+normative inﬂuence of peers on individual group members (Bagozzi &
+Dholakia, 2006; Strizhakova et al., 2008). Social appraisal and evalua-
+tions of likely consequences therefore deﬁne brand acceptance or rejec-
+tion. Consumers who anticipate negative evaluations likely seek to
+avoid such social encounters; for example, when the upmarket sports
+fashion brand Fred Perry became a symbol of the skinhead community
+in Europe, the target market of upper-middle class, “sporty” consumers
+avoided the connection with the racist image (Salzer-Mörling &
+Strannegård, 2004). Such an embarrassment-inducing violation of ac-
+cepted group norms can occur in relation to various types of brands.
+Many peer groups exert pressure to conform with the group's brand
+preferences (Isaksen & Roper, 2008). Brand embarrassment results
+when consumers violate group norms, including those promoting con-
+sumption values such as sustainability and frugality (e.g., Peattie &
+Peattie, 2009). As the Fred Perry example shows, brand embarrassment
+is not limited to cheap or low-status brands. Green consumers might
+feel embarrassed by consuming wasteful products, even if the products
+enjoy high status. Thus, consumers may experience brand embarrass-
+ment when buying, using, or displaying any brands that inhibit group
+acceptance.
+3. Scale development process
+3.1. Scale generation
+Table 1 summarizes the scale development process. Prior to item
+generation, an extensive literature review served to identify consump-
+tion contexts in which products and brands elicit negative emotions.
+In 19 in-depth interviews with German consumers (63% women), the
+process also uncovered different facets of perceived brand embarrass-
+ment to investigate in the quantitative survey. The interviews followed
+a discussion guide, with speciﬁc instructions for how to conduct the in-
+terviews. All participants responded to questions about (a) what traits
+or actions they associate with the words “embarrassment” and “brand
+embarrassment,” (b) what distinguishes an embarrassing from a non-
+embarrassing brand, and (c) which factors inﬂuence the experience of
+brand embarrassment.
+Participants had no difﬁculty articulating associations with the no-
+tion of brand embarrassment, which spanned many product categories
+(e.g., alcoholic beverages, cars, clothes), though the majority entailed
+clothing and fashion items. Several informants spontaneously men-
+tioned unbranded products, a term used by Jedidi, Jagpal, and; Ferjani
+(2009, p. 847): “By deﬁnition, the unbranded product is a product
+with no brand equity. Examples include a private label or a generic
+1139
+G. Walsh et al. / Journal of Business Research 69 (2016) 1138–1147
+--- Seite 3 ---
+product.” Frequently these tend to be offered by discount retailers with
+which consumers prefer not to be associated.
+Two researchers coded the responses independently by the themes
+that emerged from the responses. The level of agreement between the
+two coders was 79%, indicating a high level of agreement (Hughes &
+Garrett, 1990). The transcribed responses next underwent research
+scrutiny, revealing 28 items that seemed to capture the essence of the
+points made by the informants.
+To determine content validity, four management and social-
+psychology professors and seven doctoral students qualitatively
+assessed the items. They determined the degree to which the items
+adequately reﬂected the content domain being measured. Using a
+Q-sort technique, 32 postgraduate marketing students reviewed
+the 28 items, each printed on an index card. Each judge carefully
+read and assigned each card to categories, according to the similarity
+of the item with other items as they relate to brand embarrassment.
+This sorting procedure produced two categories (one with ambiguous/
+unclear items) of perceived brand embarrassment, with 24 items. The
+4 dropped items appeared too ambiguous to more than half the judges.
+The test of interrater reliability used the intraclass correlation
+coefﬁcient, which was r = .73 (p b .05), close to the value of .75
+which indicates good reliability (Portney & Watkins, 1993). Next, six
+marketing PhD students examined the allocation of cards to the two
+categories by the judges, to corroborate the results (i.e., qualitatively as-
+sess the sorting result). Overall, the allocations remained similar for the
+two categories.
+Three marketing professors and three marketing students also
+formed a panel to scrutinize the items. Driven by face validity consider-
+ations, the panel eliminated one item. As a further test of content valid-
+ity, panel members read the conceptual descriptions of the item
+category containing the (unambiguous/clear) BET items and rated the
+23 items as “very,” “somewhat,” or “not applicable” to the underlying
+construct. If the judges consistently rated an item as at least “somewhat
+applicable,” that item remained, leading to the retention of 20 items.
+These qualitative results suggest conceptualizing consumer brand
+embarrassment as a reﬂective construct with one dimension. Brand em-
+barrassment is a reﬂective construct, because changes in overall brand
+embarrassment alter responses to all items (Jarvis, MacKenzie, &
+Podsakoff, 2003.
+3.2. Study 1: Scale reﬁnement
+The overall design of the scale development process sought to support
+generalizability to different countries. The initial scale development
+efforts were conducted in Germany. The quantitative Study 1 also
+proceeded in German in Germany; Study 2 took place in English in the
+United States, and Study 3 used Germans in Germany. Furthermore,
+Study 1 focused on scale reﬁnement and validation, whereas Study 2 ad-
+dressed scale conﬁrmation, validation, and nomological validity. Study 3
+was concerned with validating the BET scale in relation to speciﬁc brands.
+For Study 1, an online survey of consumers gathered brand percep-
+tions. A ﬁve-point Likert scale (1 = fully disagree, 5 = fully agree) an-
+chored all responses. An e-mailed link sent to marketing students
+from a major German university granted access to the online question-
+naire. The instructions asked the students to recruit three other people
+to complete the survey, at least two of whom were non-students. To
+avoid an order effect, the sequence of items in the questionnaire was
+random. More than 330 people answered the questionnaire, an approx-
+imately 50% response rate. Most respondents (62%) were between 22
+and 30 years of age, as Table 2 notes. This relatively young sample is ad-
+vantageous, because younger consumers tend to be more socially aware
+in their brand choices.
+The ﬁrst step of the measurement procedure applied an internal
+criterion to assess the 20 items. In the item-to-total correlation test,
+three items with low (b.40) correlations were discarded. An exploratory
+factor analysis (EFA) with principal axis factor analysis and oblique rota-
+tion assessed the remaining 17 items. The sampling adequacy value of .89
+indicated the correlation matrix was adequate for principal axis analysis.
+Five items with low item-to-item correlations (r b .20) were eliminated,
+though ﬁrst, the authors scrutinized the items to ensure that their remov-
+al would not lower the scale's face validity. Another EFA on the remaining
+12 statements used a minimum eigenvalue of 1 as the criterion for inclu-
+sion. A scree test determined the number of factors to retain; the result
+was a one-factor solution that accounted for 62% of variation. The mea-
+sure of sampling adequacy (.83) indicated the appropriateness of the cor-
+relation matrix. No cross-loadings of obliquely rotated factors emerged.
+The 12 items are in Table 3; a review of the content of each item revealed
+that the factor addressed the main aspects of BET.
+Next, a conﬁrmatory factor analysis (CFA) provided a test of the one-
+factor structure identiﬁed with the EFA, on the same sample. A 12-item,
+one-dimensional CFA model used AMOS 18 with a maximum-likelihood
+estimator; the overall ﬁt was acceptable. However, three items (starred
+in Table 3) with high modiﬁcation indices and/or low standardized
+loadings (cut-off = .40) were deleted. With the retained nine items,
+the CFA assessed a one-factor measurement model and revealed a
+Table 1
+Scale development procedure.
+Steps in the process
+Study details
+1. Construct deﬁnition and scale design
+2. Item generation
+Literature review
+Depth interviews (n = 19)
+Coding of responses (initial item pool, 28 items)
+Preliminary,
+qualitative study
+3. Item judging
+Expert evaluation for content validity (n = 11)
+Q-sorting (n = 32)
+Interrater reliability
+Check of categorization process (n = 6) (reduced item
+pool, 24 items)
+Preliminary validation
+4. Initial puriﬁcation
+Expert evaluation for face validity (n = 6) (reduced
+item pool, 24 items)
+Further expert evaluation for content validity (reduced
+item pool, 20 items)
+Further face and
+content validation
+5. Scale reﬁnement
+Item-to-total correlations (reduced item pool, 17
+items)
+Exploratory factor analysis (reduced item pool, 12
+items)
+Study 1, n = 338
+6. Initial validation
+Conﬁrmatory factor analysis
+Overall ﬁt
+Dimensionality
+Factor loadings
+Reliability
+Validity
+Discriminant validity (correlation between BET and
+tendency to conform)
+Predictive validity (brand consciousness regressed on
+BET) (reduced item pool of 9 items)
+Study 1, n = 338
+7. U.S. validation
+Conﬁrmatory factor analysis
+Overall ﬁt
+Dimensionality
+Factor loadings
+Reliability
+Validity
+Nomological validity (BET regressed on frugality and
+material values) (ﬁnal scale: 9 items)
+Study 2, n = 231
+8. Further validation (Germany); brand-speciﬁc BET
+Conﬁrmatory factor analysis
+Overall ﬁt
+Factor loadings
+Reliability
+Discriminant validity (BET delineated from brand
+guilt)
+Predictive validity (on buying intention and
+consumer-brand identiﬁcation regressed on BET)
+Study 3, n = 271
+1140
+G. Walsh et al. / Journal of Business Research 69 (2016) 1138–1147
+--- Seite 4 ---
+good ﬁt (χ2(27) = 84.22, p b .001, χ2/df = 3.11; goodness-of-ﬁt index
+[GFI] = .94, conﬁrmatory ﬁt index [CFI] = .97, root mean square error
+of approximation [RMSEA] = .077) (Hu & Bentler, 1999). The nine indi-
+cators all had coefﬁcients of determination above the .40 threshold
+(standardized loadings from .67 to .85). The average variance extracted
+(AVE) was .56 (Fornell & Larcker, 1981). The results of this second CFA
+appear in column 2 of Table 3.
+The scale reﬁnement process thus resulted in a parsimonious, one-
+dimensional scale. The scale generation process produced 28 items, 9
+of which appeared in the ﬁnal BET scale. The item means, standard de-
+viations, and interitem correlations for the German and U.S. samples are
+in Appendix 0a. Appendix 0b contains the interconstruct correlations
+for Germany (panel A) and the U.S. (panel B).
+To assess discriminant validity, a CFA included BET and tendency to
+conform as latent constructs (Anderson & Gerbing, 1988). Tendency to
+conform implies consumption behaviors characterized by a consumer's
+concern about adhering to group norms, measured with six items from
+Kahle (1995) (see Appendix 0). The measurement model revealed good
+ﬁt (χ2(101) = 276.08, p b .001, χ2/df = 2.73, GFI = .91, CFI = .91,
+RMSEA = .072). The correlation between constructs was .54 (squared
+correlation = .29), and the AVE of each construct was greater than
+.50, in support of discriminant validity between the two constructs.
+For predictive validity, a six-item measure of consumer brand con-
+sciousness underwent a regression on the aggregated BET measure.
+Brand consciousness is an orientation toward buying more expensive,
+best-selling, advertised, well-known national brands, in the belief that
+higher price means better quality (Sproles & Kendall, 1986) (see
+Appendix 0). Depending on the context and the presence of peers, differ-
+ent types of brands might be embarrassing to a consumer, though BET
+may be more prevalent in relation to lower-tier brands. Prior theory pre-
+dicts a signiﬁcant, positive relationship between BET and brand con-
+sciousness, such that consumers with high BET levels likely seek out
+branded products to increase their comfort. These consumers also may
+have greater BET with respect to low status brands; as Escalas and
+Bettman (2003) suggest, a peer group's brand usage inﬂuences individual
+self–brand connections.
+An aggregation process grouped the nine brand embarrassment items
+in Table 3 (column 2), as well as the six-item dependent variable. The re-
+gression analysis indicated a respectable value for the coefﬁcient of deter-
+mination (R2 = .14) and a beta value of .37 (p b .01). The BET measure
+had a positive effect on brand consciousness: The more embarrassed a
+consumer tends to be about buying, using, and displaying certain brands,
+the more likely that person is to be brand conscious. This strong, positive
+relationship supports the predictive validity of the brand embarrassment
+measure.
+3.3. Study 2: Scale validation in the United States
+For Study 2, to increase generalizability, the investigation took place in
+the United States. As in Study 1, the data collection relied on online ques-
+tionnaires. The measures from Study 1 underwent translation into English
+and back-translation. Marketing professors from a southern U.S. universi-
+ty allowed students in their classes to participate in exchange for assign-
+ment credits. As in Study 1, the instructions asked students to recruit
+other student and non-students participants to ﬁll out the survey too.
+The questionnaire contained the nine BET items and two customer ante-
+cedent variables to establish the scale's nomological validity: frugality and
+material values. The data collection lasted four weeks and generated 231
+usable responses, as Table 2 details.
+The test of the one-dimensional measure identiﬁed with the ﬁrst, Ger-
+man sample used a CFA, with maximum-likelihood estimation. The sam-
+ple showed signiﬁcant loadings for all nine items and coefﬁcients of
+determination above .50. Fit indices suggested that the model
+represented the input data well (χ2(27) = 64.67, p b .001, χ2/df = 2.40;
+GFI = .94, CFI = .98, RMSEA = .078). All indices exceeded recommended
+threshold levels (Browne & Cudeck, 1993). Table 3 contains the results of
+the reliability analysis and CFA (see Appendix 0 for item means, standard
+deviations, and interitem correlations).
+As a test of nomological validity, the questionnaire in Study 2 also in-
+cluded Lastovicka, Bettencourt, Hughner, and Kuntze's (1999) frugality
+and Richinss (2004) material values scales. These measures theoretically
+should link to brand embarrassment. As a consumer trait, frugality reﬂects
+the degree to which consumers are restrained in acquiring products and
+using products resourcefully. A tendency toward economical uses of con-
+sumable resources likely coincides with less interest or involvement in
+brands (Goldsmith, Reinecke Flynn, & Clark, 2014). Frugality then should
+have a negative association with the tendency to be embarrassed by
+brands. Materialism instead refers to the importance consumers ascribe
+to ownership and acquisition of material goods, including branded prod-
+ucts, to achieve major life goals or desired states (Richins & Dawson,
+1992). Materialism should correlate positively with the tendency to be
+embarrassed.
+The operationalization of frugality used ﬁve items from Lastovicka
+et al. (1999); material values relied on three items from Richinss (2004)
+materialism short scale. A composite reliability coefﬁcient (frugality =
+.88; material values = .76) and CFA assessed the reliability of both scales
+and conﬁrmed the appropriateness of the operationalizations (see
+Appendix 0). The AVEs of the two scales were .65 (frugality) and .52 (ma-
+terial values).
+An ordinary least square (OLS) regression tested the postulated ef-
+fects of frugality and material values on BET. As expected, frugality
+Table 2
+Sample descriptions.
+Characteristic
+Sample 1, Germany (n = 338)
+Sample 2, U.S. (n = 231)
+Sample 3, Germany (n = 271)
+Age
+≤21
+16.8%
+6%
+19.6%
+22–30
+62.4%
+65%
+73.2%
+31–39
+11.2%
+13.4%
+4.2%
+40–49
+4.4%
+6.9%
+1.5%
+N 50
+6.3%
+8.7%
+1.5%
+Gender
+Male
+173 (51.2%)
+106 (45.9%)
+122 (46.4%)
+Female
+166 (48.8%)
+125 (54.1%)
+142 (53.6%)⁎
+Education
+Some high school or less
+3%
+High school graduate
+8.4%
+Vocational school/some college
+46.2%
+Bachelor degree/graduate school
+42.3%
+Monthly personal income
+≤€ 1000 ($ 1300)
+€ 1001–2000 ($ 2600)
+€ 2001–3000 ($ 3900)
+€ 3001–4000 ($ 5200)
+N € 4000
+no answer
+36.7%
+23.1%
+14.5%
+2.7%
+3.3%
+18.9%
+⁎ n = 7 respondents declined to provide gender information.
+1141
+G. Walsh et al. / Journal of Business Research 69 (2016) 1138–1147
+--- Seite 5 ---
+exerted a negative effect on BET, with a beta value of −.26 (p b .01),
+whereas material values had a positive effect, with a beta value of .38
+(p b .01). The coefﬁcient of determination measured the strength of
+these associations; the adjusted R-square value of .27 indicated that
+frugality and material values accounted for 27% of the variance in the
+BET construct. Thus, frugality and material values are relevant to BET,
+in support of the BET scale's nomological validity.
+3.4. Measurement invariance across countries
+Developing a scale that can be used across countries requires testing
+for measurement invariance, which meant reviewing the data sets from
+Germany and the U.S. (Study 1 and Study 2 data) for similar patterns of
+factor loadings (conﬁgural invariance) and equality of those factor
+loadings (metric invariance).
+Table 3
+Summary psychometric data for the nine-item brand embarrassment tendency scale.
+Sample 1 (Germany)
+Sample 2 (U.S.)
+Sample 3 (Germany)§
+Standardized
+loadings (CFA 1)
+Standardized
+loadings (CFA 2)
+Standardized
+loadings (CFA)
+Standardized loadings (CFA);
+Ed Hardy/Adidas
+α = .86
+CR = .87
+AVE = .42
+α = .91
+CR = .89
+AVE = .56
+α = .93
+CR = .93
+AVE = .66
+α = .96†/.91††
+CR = .96/.91
+AVE = .71/.55
+1
+I do not want my friends and acquaintances to see that I buy
+products from discount retailers.a
+.82
+.85
+.77
+.91/.69
+2
+Sometimes I feel embarrassed because of the brands I wear and use.
+.82
+.80
+.74
+.88/.88
+3
+Friends and acquaintances sometimes comment on the brands I
+wear, which makes me feel uncomfortable.a
+.72
+.76
+.73
+.78/.66
+4
+I avoid using unbranded products in the presence of friends and
+acquaintances.
+.72
+.75
+.74
+.92/.87
+5
+I ﬁnd buying unbranded clothes embarrassing.
+.69
+.73
+.78
+.89/.83
+6
+Shopping at discount retailers makes me feel uncomfortable.
+.69
+.73
+.82
+.59/.56
+7
+I feel embarrassed when I believe that others think the worse of me
+because of the brands I use and wear.
+.61
+.72
+.89
+.74/.60
+8
+Using unbranded products in the presence of friends and
+acquaintances is embarrassing to me.
+.68
+.69
+.91
+.94/.80
+9
+I avoid wearing unbranded clothes in public.
+.63
+.67
+.88
+.86/.69
+10
+I do not wear certain brands because my friends do not approve of
+them.
+.46
+⁎
+11
+Friends and acquaintances sometimes comment on the brands I use
+and wear, which I ﬁnd awkward.
+.38
+⁎
+12
+When going out with friends I am more likely to wear branded
+clothes than at home.
+.38
+⁎
+13
+I feel embarrassed when friends and acquaintances see gourmet food
+products in my home.IIC
+14
+I sometimes feel uneasy when using and wearing certain brands in
+the presence of others.IIC
+15
+I do not wear certain brands because my friends do not approve of
+them.IIC
+16
+I feel uneasy when friends and acquaintances see me wearing
+exclusive clothing brands.IIC
+17
+When groups that I do not want to identify with start using “my”
+favorite brands I will no longer consider those brands.IIC
+18
+I feel embarrassed when friends and acquaintances see gourmet food
+products in my home.ITC
+19
+I wear certain brands because they are accepted amongst my
+friends.ITC
+20
+At college (school, at work) I would wear certain brands to be
+accepted by others.ITC
+21
+When I wear branded clothes I want my friends and acquaintances to
+see it.CV
+22
+When spending time with my friends I am eager to wear the right
+brands, more so than at home.CV
+23
+I tend to hide bags from retailers that I am embarrassed to shop at.CV
+24
+Sometimes I am very reluctant to tell people where I bought my
+clothes.QS
+25
+Sometimes I do not own up to where I bought things.QS
+26
+I avoid brands endorsed by celebrities with questionable
+reputations.QS
+27
+I tend to buy the advertised brands so that I will not be shown up in
+front of my peers.QS
+28
+I avoid using brands that could give off a negative image of me.QS
+Notes: α = Cronbach's alpha; CR = composite reliability; AVE = average variance extracted.
+⁎ Item dropped because of high modiﬁcation index and low standardized loading.
+a Items for which equality constraints were relaxed during the assessment of measurement invariance; Items 24–28 dropped after the Q-sort procedure; items 21–23 were dropped
+through content validationCV; items 18–20 dropped due to low item-to-total correlationsITC; items 13–17 dropped due to low item-to-item correlationsIIC.
+† α based on n = 243.
+†† α based on n = 271.
+§ BET items used in Study 3 were phrased to apply to the two brands (adapted items are available from the authors upon request).
+1142
+G. Walsh et al. / Journal of Business Research 69 (2016) 1138–1147
+--- Seite 6 ---
+The invariance assessment began with EFAs, using an oblique rota-
+tion. All items load in both countries on their target factors, and both
+models explain more than 60% of variance (Germany = 61%; U.S. =
+71%) indicating a reasonable factor structure. The investigation of mea-
+surement invariance across countries entailed a multi-group CFA with
+the two countries as groups and BET as a reﬂective, one-dimensional
+construct. The model ﬁt was good (Table 4), in support of conﬁgural in-
+variance; the items loaded substantially on their target factors.
+Constraining the factor loadings to be the same in the two countries,
+as a test of metric invariance (Table 4), revealed a signiﬁcant increase
+in χ2 (p b .01) and poorer ﬁt than the baseline model. Thus, the analysis
+does not support full measurement invariance across countries.
+Partial measurement equivalence is a reasonable compromise for
+cross-cultural comparisons (Steenkamp & Baumgartner, 1998). The
+test for partial metric invariance relaxed the equality constraints for
+items with comparably high modiﬁcation indices (Steenkamp &
+Baumgartner, 1998), for which item content might differ across coun-
+tries, according to the authors' real-world experiences with cultural dif-
+ferences. Partial measurement invariance arose after relaxing two
+equality constraints (Table 3). The χ2 difference test indicates the equal-
+ity (p N .05) of the partially constrained compared with the baseline
+model (Table 4).
+3.5. Study 3: Scale validation in relation to two brands in Germany
+Studies 1 and 2 demonstrated the BET scale's psychometric sound-
+ness. However, since brand managers may be particularly interested
+in measuring BET in relation to speciﬁc brands, the scale had to be ap-
+plied to different brands. Toward that end, the researchers compiled a
+list of the 35 most and least embarrassing shoe and apparel brands in
+Germany using insights from consumers and branding experts. A pre-
+test with n = 114 respondents was conducted to rate the 35 brands in
+terms of embarrassment they would invoke. A ﬁve-point Likert scale
+(1 = not at all embarrassing, 5 = very embarrassing) anchored all re-
+sponses. In addition, a 6 = “I am not familiar with this brand” response
+category was provided.
+The pretest identiﬁed two brands with the highest and lowest
+embarrassment scores, respectively—Ed Hardy (M = 4.51) vs. Adidas
+(M = 1.31), with higher scores representing more embarrassing per-
+ceptions. These two brands were used in the main study which in-
+volved respondents that had to answer questions only in relation
+to brands they knew (i.e., Ed Hardy or Adidas or both). The advan-
+tage of using real brands is the enhanced external validity of the
+study. BET items used in Study 3 were phrased to apply to the two
+brands. For example, the general item “I do not want my friends
+and acquaintances to see that I buy products from discount retailers”
+became “I do not want my friends and acquaintances to see that I buy
+the Ed Hardy/Adidas brand” and “Friends and acquaintances some-
+times comment on the brands I wear, which makes me feel uncom-
+fortable” was changed to “Friends and acquaintances sometimes
+make comments when I wear Ed Hardy/Adidas, which makes me
+feel uncomfortable”.
+The data collection relied on online questionnaires (as in Studies
+1 and 2) and a within-subjects design. To investigate brand-speciﬁc
+BET, data were obtained from German consumers who were incen-
+tivized by a rafﬂe drawing for Amazon gift vouchers. The data collec-
+tion lasted three weeks and generated 271 usable responses, as
+Table 2 notes.
+Two separate CFAs were performed—one for the Ed Hardy-speciﬁc
+BET (n = 243) and for Adidas-speciﬁc BET (n = 271), respectively.
+Both CFAs produced acceptable results, with χ2/df = 3.23, CFI = .98,
+GFI = .94, RMSEA = .096 for Ed Hardy and χ2/df = 3.09, CFI = .97,
+GFI = .95, RMSEA = .09 for Adidas. One of the nine indicators (item
+6) measuring Ed Hardy-related BET had a coefﬁcient of determination
+below the threshold of .40 (standardized loadings from .59 to .94).
+Two of the nine indicators (item 6 and 7) measuring Adidas-related
+BET had coefﬁcients of determination below the threshold (standard-
+ized loadings from .56 to .88) resulting in AVEs of .71 (Ed Hardy) and
+.55 (Adidas; Table 3).
+The assessment of the discriminant validity of the BET measure
+reﬂected the relation to brand guilt, which refers to a consumer's emo-
+tional response of feeling bad about buying, using or wearing a brand.
+Brand guilt (αEd Hardy = .89/αAdidas = .95) was measured with three
+items adapted from Harth, Kessler, and Leach's (2008) group-related
+guilt measure (sample item: “Wearing the Ed Hardy/Adidas brand
+would cause be to feel remorse”) (see Appendix 0).
+A CFA in relation to the Ed Hardy brand including BET and brand
+guilt evidenced an acceptable model ﬁt with χ2/df = 3.56, CFI = .96,
+GFI = .90, RMSEA = .1. The correlation between both constructs was
+.51 (squared correlation = .26) and the AVE for each construct was
+greater than .7 (Fornell & Larcker, 1981), in support of discriminant va-
+lidity of the two constructs.
+For Adidas a CFA including BET and brand guilt also evidenced a
+good model ﬁt with χ2/df = 2.44, CFI = .97, GFI = .93, RMSEA = .07.
+The correlation between both constructs was .5 (squared correlation =
+.25) and the AVE for each construct was greater than .5, in support of
+discriminant validity of the two constructs.
+For predictive validity, two measures were regressed on brand-
+speciﬁc BET in structural models—buying intention (αEd Hardy = .90/
+αAdidas = .89) and consumer-brand identiﬁcation (αEd Hardy = .78/
+αAdidas = .89), measured with three items, respectively (see Appendix
+0). In both cases BET predicted buying intention (Ed Hardy: b = −.25,
+se = .03, ß = −.56, p b .001, R2 = .31; Adidas: b = −.86, se = .14,
+ß = −.41, p b .001, R2 = .17) and consumer-brand identiﬁcation (Ed
+Hardy: b = −.29, se = .03, ß = −.58, p b .001, R2 = .34; Adidas:
+b = −.64, se = .14, ß = −.32, p b .001, R2 = .10), thus evidencing pre-
+dictive validity.
+4. Discussion
+This research provides empirical evidence that some consumers may
+experience negatively valenced emotions in relation to brands. The
+newly developed, nine-item scale captures consumers' embarrassment
+tendencies in relation to buying, using, and displaying brands. This one-
+dimensional construct shows discriminant, predictive, and nomological
+validity, according to investigations of the relations between BET and
+key behavioral marketing constructs, such as tendency to conform,
+Table 4
+Measurement invariance across countries.
+Model χ2
+(df)
+Δχ2
+(Δdf)
+RMSEA
+CFI
+TLI
+Equality
+supported
+(A) Baseline multigroup model
+216.87 (58)
+–
+.73
+.94
+.92
+–
+(B) Full metric invariance
+307.13 (70)
+90.26 (12)⁎⁎
+.78
+.92
+.91
+No
+(C) Partial metric invariance
+244.42 (67)
+27.55
+(9)
+.61
+.93
+.91
+Yes
+⁎⁎ p b .01.
+1143
+G. Walsh et al. / Journal of Business Research 69 (2016) 1138–1147
+--- Seite 7 ---
+brand consciousness, frugality, material values, buying intention, and
+consumer-brand identiﬁcation.
+Several quantitative data collection and assessment methods
+afﬁrm the BET phenomenon identiﬁed by the qualitative study.
+This important step provides marketing researchers with a better
+understanding of the phenomenon and captures the sentiments of
+consumers toward buying, using, and displaying brands. Conceptual-
+izing BET as a one-dimensional construct has both conceptual and
+managerial beneﬁts. At the conceptual level, in two individualistic
+countries, the measure makes sense a priori. With modest modiﬁca-
+tions, marketing scholars can include embarrassment as a negative,
+self-conscious emotion and thus derive more realistic theories and
+models. From a managerial perspective, the BET scale provides an
+easy-to-use tool for managers of various brands, especially those
+that rely on social acceptance among users. The BET scale adapts eas-
+ily to measuring embarrassment felt in speciﬁc consumption situa-
+tions too, as evidenced by Study 3.
+The
+present
+study
+extends
+research
+that
+distinguishes
+embarrassing situations from embarrassing interactive behavior
+(Miller, 1996) by identifying material possessions as sources of
+embarrassment. By moving beyond generic product embarrassment,
+the study ﬁndings in the potentially more important brand domain
+acknowledge the weight of symbolic meaning. The ﬁndings also
+have profound importance for settings in which social currency
+determines the brand's acceptability and thus brand loyalty. Brand
+embarrassment incidents instead can cause immediate damage to
+the equity of both strong and weak brands.
+4.1. Managerial implications
+For many brand manufacturers and retailers, evoking positive
+brand-related feelings is an important goal (Aaker, 1997), and
+branding research often focuses on positive feelings associated
+with buying and using branded products.
+Psychological proneness to embarrassment per se is beyond man-
+agerial control, yet managers can design marketing programs to ap-
+peal to those consumers. The present research shows that consumers
+are heterogeneous in their likelihood of being embarrassed by
+brands or tendency to be embarrassed for having failed to achieve
+social approval for their preferred brands. Brand manufacturers
+may measure BET and explore differences between users of their
+brand and users of other brands. If managers can correctly identify
+BET, further research could identify which elements of their brand's
+offer appear to contribute to such feelings. For example, the Ed Hardy
+brand is perceived as embarrassing by some because it considered
+cheap and tacky. Managers then take an ideal position from which
+to emphasize certain attributes and downplay others, by reshaping
+communication strategies, branding, packaging, labeling, selling,
+and retail tactics. The proposed scale is well suited to gathering
+benchmark data regarding current levels of customer BET. Also, the
+ﬂexibility of the BET scale allows for the wording of its items to be
+easily adjusted to different product contexts. The scale allows
+brand managers and retailers to identify brand embarrassment-
+prone consumers and to use the BET scores as a basis for market
+segmentation. The short length of the BET scale means it can be
+easily administered, for example, when customers register for a
+store loyalty card.
+Furthermore, the ﬁndings suggest that the BET measure has an
+effect on relevant outcome variables. For example, BET exerts a
+negative impact on consumer buying intention (German sample;
+Study 3). By identifying the affected dependent variables, managers
+can take steps to address the most critical brand embarrassment
+issues. Companies that can reduce customers' brand embarrassment
+may be in a better position to gain market share. For example, in the
+1980s the German discount retailer Aldi had a reputation for grubby
+stores and cheap, low-quality products, leading many consumers to
+avoid being seen in public with Aldi plastic bags. If Aldi used the
+BET scale, adjusted to its context, it could use repositioning through
+investments in product quality and store layout which would allow
+Aldi to improve its reputation to make shopping at Aldi not
+embarrassing.
+Finally, as international business grows ever more quickly, mar-
+keters must increase their understanding of customers' cultural diversi-
+ty and their preferences for brands. International brand managers ought
+to be interested in further BET-related studies in other countries, where
+brands and consumers' perceptions may differ.
+4.2. Limitations and research directions
+Several limitations of this study should be addressed. First, German
+consumers informed the item generation; German and American con-
+sumers helped reﬁne and validate the scale. This approach represents a
+good start, considering the differences in consumer behaviors across
+countries (Zhang, Beatty, & Walsh, 2008). Additional research should ex-
+amine the generalizability of the results across a wider variety of coun-
+tries, including non-Western and less economically advanced countries.
+Furthermore, it is conceivable that some consumers are particularly
+prone to brand embarrassment in relation to certain products (e.g., high
+status vs. low status products), suggesting that future research should
+also assess the BET scale with regard to different product classes.
+Second, the data came from a quasi-snowball sampling approach, cap-
+tured by surveys in all three studies. Some respondents may have created
+some bias in the results by denoting how they felt while taking the survey,
+not when the embarrassing events occurred. To address this limitation,
+researchers might examine actual behaviors instead of self-reported recall
+or behavioral intentions and employ a probability sampling approach.
+However, response bias is unlikely to be a problem for the qualitative
+data, which came from respondents who recalled recent brand-related,
+embarrassing incidents.
+Third, this study considered two antecedents of BET for validation pur-
+poses; additional research could seek to identify other antecedents, such
+as brand-speciﬁc risk or involvement (Laurent & Kapferer, 1985), which
+may explain more variance. Future research could also strengthen the dis-
+criminant validity of the BET scale by relating it to Romani et al.'s (2012)
+three-item embarrassment measure.
+The development of the brand embarrassment scale did not speciﬁ-
+cally seek to measure BET in the context of using, wearing, or buying
+clothing, yet in the qualitative phase, informants tended to describe em-
+barrassment mainly in relation to this product category, which then in-
+ﬂuenced the items derived. For Study 3, the BET items used were
+modiﬁed to ﬁt the clothing context, where the scale performed well.
+However, the scale should apply to other product categories, such as
+consumer electronics and furniture, and when social scrutiny is impor-
+tant, such as alcoholic drinks. Research thus should examine scale gen-
+eralizability in different product contexts or extend it to services.
+Another interesting topic is whether brand embarrassment moderates
+antecedent–outcome relationships and whether it covaries with other
+unfavorable perceptions and attitudes, such as brand rejection. Further re-
+search could investigate BET in relation to consumer brand experiences
+too Miller (1996) reports a negative relationship between embarrass-
+ment and previous experience with a situation, such that lack of experi-
+ence with a brand could lead to feelings of embarrassment and have
+implications for certain consumption groups, such as vulnerable adoles-
+cents, new immigrants to an area, or consumers ﬁrst trying out unfamiliar
+market territories.
+Acknowledgments
+The authors thank June Tangney and Simona Romani for construc-
+tive comments on an earlier version of the paper as well as three anon-
+ymous reviewers for insights that helped shape this paper.
+1144
+G. Walsh et al. / Journal of Business Research 69 (2016) 1138–1147
+--- Seite 8 ---
+Appendix 1
+a. Item means, standard deviations, and correlations for the German (Study 1) and U.S. (Study 2) samples.
+Item
+Mean
+SD
+1
+2
+3
+4
+5
+6
+7
+8
+9
+1
+1.32/2.34
+.72/1.32
+1
+.712⁎⁎**
+.64⁎⁎
+.56⁎⁎
+.59⁎⁎
+.68⁎⁎
+.56⁎⁎
+.53⁎⁎
+.72⁎⁎
+2
+1.39/2.45
+.74/1.25
+.53⁎⁎
+1
+.71⁎⁎
+.64⁎⁎
+.56⁎⁎
+.59⁎⁎
+.68⁎⁎
+.56⁎⁎
+.53⁎⁎
+3
+1.40/2.29
+.77/1.25
+.64⁎⁎
+.61⁎⁎
+1
+.58⁎⁎
+.55⁎⁎
+.52⁎⁎
+.55⁎⁎
+.53⁎⁎
+.43⁎⁎
+4
+1.41/2.83
+.77/1.40
+.53⁎⁎
+.53⁎⁎
+.50⁎⁎
+1
+.54⁎⁎
+.58⁎⁎
+.52⁎⁎
+.45⁎⁎
+.52⁎⁎
+5
+1.54/2.74
+.82/1.33
+.59⁎⁎
+.54⁎⁎
+.56⁎⁎
+.56⁎⁎
+1
+.56⁎⁎
+.44⁎⁎
+.63⁎⁎
+.51⁎⁎
+6
+1.32/2.39
+.67/1.17
+.64⁎⁎
+.57⁎⁎
+.63⁎⁎
+.59⁎⁎
+.62⁎⁎
+1
+.48⁎⁎
+.44⁎⁎
+.37⁎⁎
+7
+1.59/2.66
+.87/1.39
+.69⁎⁎
+.71⁎⁎
+.65⁎⁎
+.67⁎⁎
+.71⁎⁎
+.73⁎⁎
+1
+.53⁎⁎
+.45⁎⁎
+8
+1.81/2.64
+.96/1.33
+.69⁎⁎
+.70⁎⁎
+.64⁎⁎
+.71⁎⁎
+.69⁎⁎
+.71⁎⁎
+.79⁎⁎
+1
+.55⁎⁎
+9
+1.90/2.47
+.93/1.27
+.66⁎⁎
+.61⁎⁎
+.59⁎⁎
+.67⁎⁎
+.72⁎⁎
+.75⁎⁎
+.76⁎⁎
+.81⁎⁎
+1
+b. Correlation coefﬁcients, means, standard deviations.
+Means
+SD
+1
+2
+Panel A (Study 1)
+1.
+Brand embarrassment
+tendency
+1.62
+.58
+2.
+Tendency to conform
+2.51
+.62
+.25⁎⁎
+3.
+Brand consciousness
+2.52
+.53
+.50⁎⁎
+.40⁎⁎
+Panel B (Study 2)
+1.
+Brand embarrassment
+tendency
+2.54
+1.08
+2.
+Frugality
+3.78
+.86
+−.41⁎⁎
+3.
+Material values
+3.36
+.85
+.53⁎⁎
+-.26⁎⁎
+Notes: The ﬁrst set of means and standard deviations (SD) are for the German sample; the second set is for the U. S. sample. For correlations, values above the main diagonal pertain to the
+German sample and those below the diagonal to the U. S. sample. Scales use ﬁve-point disagree-agree endpoints.
+⁎⁎ p.b.001 for values in Appendix 1a.
+⁎⁎ p.b.01 for values in Appendix 1b.
+Appendix 2 Customer correlates of brand embarrassment tendency.
+AVE and CR
+Source
+Tendency to conform, Study 1
+AVE = .69/CR = .92
+M = 2.51/SD = .62
+Kahle (1995)
+It is important to me that others like my looks and my dress style.
+.88
+When I am unsure as to how to behave in a social situation I try to do what others do.
+.83
+My friends and I tend to buy the same brands.
+.78
+When I buy an expensive product I wonder about what others think.
+.86
+I buy brands that my friends like.
+.79
+When I buy the same products as my friends it feels as if I am closer to them.
+.83
+Brand consciousness, Study 1
+AVE = .60/CR = .86
+M = 2.52/SD = .52
+Sproles and Kendall (1986)
+I tend to choose the more expensive brands.
+.79
+The well-known national brands are best for me.
+.84
+The higher the price of the product, the better the quality.
+.78
+The most advertised brands tend to be a good choice.
+.69
+I do not typically look carefully to ﬁnd the best value for the money.
+.75
+A product has to be perfect, or the best, to satisfy me.
+.77
+Frugality, Study 2
+AVE = .78/CR = .94
+M = 3.78/SD = .86
+Lastovicka et al. (1999)
+If you take good care of your possessions, you will deﬁnitely save money in the long run.
+.87
+There are many things that are normally thrown away that are still quite useful.
+.92
+Making better use of my resources makes me feel good.
+.84
+If you can re-use an item you already have, there's no sense in buying something new.
+.89
+I believe in being careful how I spend my money.
+.88
+Material values, Study 2
+AVE = .65/CR = .85
+M = 3.36/SD = .85
+Richins (2004)
+I admire people who own expensive cars, homes, and clothes.
+.79
+I like to keep my life simple as far as possessions are concerned. (R)
+.92
+I'd be happier if I could afford to buy more things.
+.69
+Buying intention, Study 3
+AVE = (.76) [.73]/ CR = (.90)
+[.89]
+M = (.26) [2.3]/ SD = (.58) [1.02]
+Ko, Kim, and Lee (2009)
+I intend to purchase the brand Ed Hardy [Adidas] in the future.
+(.88) [.90]
+Next time I will go shopping for fashion, I will also consider buying Ed Hardy [Adidas]
+products.
+(.83) [.78]
+I deﬁnitely intend to buy Ed Hardy [Adidas] products, soon.
+(.90) [.88]
+(continued on next page)
+1145
+G. Walsh et al. / Journal of Business Research 69 (2016) 1138–1147
+--- Seite 9 ---
+(continued)
+AVE and CR
+Source
+Tendency to conform, Study 1
+AVE = .69/CR = .92
+M = 2.51/SD = .62
+Kahle (1995)
+Brand commitment, Study 3
+AVE = (.62) [.73]/ CR = (.82)
+[.89]
+M = (.23) [1.98]/ SD = (.48)
+[1.03]
+Stokburger-Sauer, Ratneshwar, and Sen
+(2012)
+I am very fond of the brand Ed Hardy [Adidas].
+(.72) [.76]
+I am very committed to the brand Ed Hardy [Adidas].
+(1.0) [.95]
+I consider myself to be very loyal to the brand Ed Hardy [Adidas].
+(.58) [.85]
+Brand guilt, Study 3
+AVE = (.77) [.87]/ CR = (.91)
+[.95]
+M = (1.37) [.38]/ SD = (1.19)
+[.69]
+Harth et al. (2008)
+If I would buy the brand Ed Hardy [Adidas], I would feel guilty.
+(.91) [.94]
+If I would wear the brand Ed Hardy [Adidas], I would have a bad conscience.
+(.96) [.94]
+If I would wear the brand Ed Hardy [Adidas], I would feel ashamed.
+(.74) [.93]
+Notes: AVE = average variance extracted; CR = composite reliability; R = reversed item; M = mean; SD = standard deviation; values in () refer to Ed Hardy, values in [] refer to Adidas.
+References
+Aaker, J. (1997). Dimensions of brand personality. Journal of Marketing Research, 34(3),
+347–357.
+Alberta, N., Merunka, D., & Valette-Florence, P. (2008). When consumers love their
+brands: Exploring the concept and its dimensions. Journal of Business Research,
+10(61), 1062–1075.
+Anderson, J. C., & Gerbing, D. W. (1988). Structural equation modeling in practice: A review
+and recommended two-step approach. Psychological Bulletin, 103(3), 411–423.
+Bagozzi, P., & Dholakia, U. M. (2006). Antecedents and purchase consequences of customer
+participation in small brand communities. International Journal of Research in Marketing,
+23(1), 45–61.
+Banister, E. N., & Hogg, M. K. (2003). Negative symbolic consumption and consumers'
+drive for self esteem: The case of the fashion industry. European Journal of Marketing,
+38(7), 850–868.
+Berkowitz, D. (2006). Consuming Eroticism Gender Performances and Presentations in
+Pornographic Establishments. Journal of Contemporary Ethnography, 35(5), 583–606.
+Blair, S., & Roese, N. J. (2013). Balancing the basket: The role of shopping basket compo-
+sition in embarrassment. Journal of Consumer Research, 40(4), 676–691.
+Browne, M. W., & Cudeck, R. (1993). Alternative ways of assessing model ﬁt. In K. A.
+Bollen, & J. S. Long (Eds.), Testing structural equation models (pp. 136–162). California,
+Sage: Newbury Park.
+Chang, P. L., & Chieng, M. H. (2006). Building consumer–brand relationship: A cross-
+cultural experiential view. Psychology and Marketing, 23(11), 927–959.
+Chaudhuri, A. (1997). Consumption emotion and perceived risk: A macro-analytic
+approach. Journal of Business Research, 39(2), 81–92.
+Dahl, D. W., Manchanda, R. V., & Argo, J. J. (2001). Embarrassment in consumer purchase:
+The roles of social presence and purchase familiarity. Journal of Consumer Research,
+28(3), 473–481.
+Dobni, D., & Zinkhan, G. M. (1990). In search of brand image: A foundation analysis.
+Advances in Consumer Research, 17, 110–119.
+Escalas, J. E., & Bettman, J. R. (2003). You are what they eat: The inﬂuence of reference
+groups on consumers' connections to brands. Journal of Consumer Psychology, 13(3),
+339–348.
+Escalas, J. E., & Bettman, J. R. (2005). Self-construal, reference groups, and brand meaning.
+Journal of Consumer Research, 32(3), 378–389.
+Fornell, C., & Larcker, D. F. (1981). Evaluating structural equation models with unobservable
+variables and measurement error. Journal of Marketing Research, 18, 39–50 [February].
+Fournier, S. (1998). Consumers and their brands: Developing relationship theory in con-
+sumer research. Journal of Consumer Research, 24(4), 343–373.
+Fournier, S., & Alvarez, C. (2013). Relating badly to brands. Journal of Consumer Psychology,
+23(2), 253–264.
+Fournier, S., & Mick, D. G. (1999). Rediscovering satisfaction. Journal of Marketing, 63, 5–23
+[October].
+Goldsmith, R. E., Reinecke Flynn, L., & Clark, R. A. (2014). The etiology of the frugal con-
+sumer. Journal of Retailing and Consumer Services, 21(2), 175–184.
+Haidt, J. (2003). The moral emotions. In R. Davidson, & H. Goldsmith (Eds.), Handbook of
+effective sciences (pp. 852–870). Oxford University Press.
+Harth, N. S., Kessler, T., & Leach, C. W. (2008). Advantaged group's emotional reactions to
+intergroup inequality: The dynamics of pride, guilt, and sympathy. Personality and
+Social Psychology Bulletin, 34(1), 115–129.
+Hu, L. T., & Bentler, P. M. (1999). Cutoff criteria for ﬁt indices in covariance structural
+analysis: Conventional criteria versus new alternatives. Structural Equation
+Modeling, 6(1), 1–56.
+Hughes, M. A., & Garrett, D. E. (1990). Intercoder reliability estimation approaches in mar-
+keting: A generalizability theory framework for quantitative data. Journal of
+Marketing Research, 27, 185–195 (May 2).
+Iacobucci, D., Calder, B. J., Malthouse, E. C., & Duhachek, A. (2003). Psychological, market-
+ing, physical, and sociological factors affecting attitudes and behavioral intentions for
+customers resisting the purchase of an embarrassing product. Advances in Consumer
+Research, 30, 236–240.
+Interbrand (2014). Interbrand's 15th annual Best Global Brands Report. http://interbrand.
+com/en/newsroom/15/interbrands-th-annual-best-global-brands-report (accessed
+16 April 2015)
+Isaksen, J. K., & Roper, S. (2008). The impact of branding on low-income adolescents: A
+vicious cycle? Psychology and Marketing, 25(11), 1063–1087.
+Jarvis, C. B., MacKenzie, S. B., & Podsakoff, P. M. (2003). A critical review of construct indi-
+cators and measurement model misspeciﬁcation in marketing and consumer re-
+search. Journal of Consumer Research, 30(September), 199–218.
+Jedidi, K., Jagpal, H., & Ferjani, M. (2009). A conjoint approach for consumer-and ﬁrm-
+level brand valuation. Journal of Marketing Research, 46(6), 846–862.
+Kahle, L. R. (1995). Observations: Role-relaxed consumers: Empirical evidence. Journal of
+Advertising Research, 35(3), 59–62.
+Kelly, K. M., & Jones, W. H. (1997). Assessment of dispositional embarrassability. Anxiety,
+Stress and Coping. An International Journal, 10(4), 307–333.
+Ko, E., Kim, E. Y., & Lee, E. K. (2009). Modeling consumer adoption of mobile shopping for
+fashion products in Korea. Psychology and Marketing, 26(7), 669–687.
+Kumar, A., Olshavsky, R. W., & King, M. F. (2001). Exploring alternative antecedents of
+customer delight. Journal of Consumer Satisfaction, Dissatisfaction and Complaining
+Behaviour, 14, 14–26.
+Lastovicka, J., Bettencourt, L., Hughner, R., & Kuntze, R. J. (1999, June). Lifestyle of the tight
+and frugal: Theory and measurement. Journal of Consumer Research, 26, 85–98.
+Lau-Gesk, L., & Drolet, A. (2008). The publicly self-consciousness consumer: Prepared to
+be embarrassed. Journal of Consumer Psychology, 18(2), 127–136.
+Laurent, G., & Kapferer, J. -N. (1985). Measuring consumer involvement proﬁles. Journal of
+Marketing Research, 22(1), 41–53.
+Malär, L., Krohmer, H., Hoyer, W. D., & Nyffenegger, B. (2011). Emotional brand attach-
+ment and brand personality: The relative importance of the actual and the ideal
+self. Journal of Marketing, 75(4), 35–52.
+Markus, H., & Kunda, Z. (1986). Stability and malleability of the self concept. Journal of
+Personality and Social Psychology, 51(4), 858–866.
+Miller, R. S. (1996). Is embarrassment a blessing or a curse? In R. S. Miller (Ed.), Embarrass-
+ment: Poise and peril in everyday life (pp. 245–262). New York/London: Guildford Press.
+Modigliani, A. (1968). Embarrassment and embarrassability. Sociometry, 31(3), 313–326.
+Peattie, K., & Peattie, S. (2009). Social marketing: A pathway to consumption reduction?
+Journal of Business Research, 62(2), 260–268.
+Portney, L.G. & Watkins, M. P. (1993, June). Foundations of clinical research: Applications
+to practice. Norwalk (CT): Appleton & Lange.Richins, M. L. (2004) The material values
+scale: Measurement properties and development of a short form. Journal of Consumer
+Research, 31, 209–219.
+Richins, M. L. (2004). The material values scale: Measurement properties and develop-
+ment of a short form. Journal of Consumer Research, 31(1), 209–219.
+Richins, M. L, & Dawson, S. (1992, December). A consumer values orientation for materi-
+alism and its measurement: Scale development and validation. Journal of Consumer
+Research, 19, 303–316.
+Romani, S., Grappi, S., & Dalli, D. (2012). Emotions that drive consumers away from
+brands: Measuring negative emotions toward brands and their behavioral effects.
+International Journal of Research in Marketing, 29, 55–67.
+Romani, S., Grappi, S., & Dalli, E. D. (2007). Measuring negative emotions to brands: Impli-
+cations for brand strategy. In J. R. Priester, D. J. MacInnis, & C. Whan Park (Eds.), New
+frontiers in branding: attitudes, attachments, and relationships (pp. 46–51). Santa
+Monica, CA: Society for Consumer Psychology.
+Romani, S., Sadeh, H., & Dalli, D. (2008). When the brand is bad, I'm mad!: An exploration
+of negative emotions to brands. In A. L. McGill, & S. Shavitt (Eds.), Advances in
+consumer research, 36. (pp. 494–501). Duluth, MN: Association for Consumer
+Research.
+Sabini, J., Seipmann, M., & Stein, J. (2001). The really fundamental attribution error in
+social psychological research. Psychological Inquiry, 12, 1–15.
+1146
+G. Walsh et al. / Journal of Business Research 69 (2016) 1138–1147
+--- Seite 10 ---
+Salzer-Mörling, M., & Strannegård, L. (2004). Silence of the brands. European Journal of
+Marketing, 38(1/2), 224–238.
+Sandıkcı, Ö., Ekici, A. (2009). Politically motivated brand rejection. Journal of Business
+Research, 2(2), 208–217.
+Sharkey, W. F. (1992). Use and responses to intentional embarrassment. Communication
+Studies, 43(4), 257–275.
+Sirgy, M. J. (1982). Self-concept in consumer behavior: A critical review. Journal of
+Consumer Research, 9(3), 287–300.
+Sproles, G. B., & Kendall, E. K. (1986). A methodology for proﬁling consumers' decision-
+making styles. Journal of Consumer Affairs, 20(2), 267–279.
+Sprott, D., Czellar, S., & Spangenberg, E. (2009). The importance of a general measure of
+brand engagement on market behavior: Development and validation of a scale.
+Journal of Marketing Research, 46(1), 92–104.
+Steenkamp, J. -B. E. M., & Baumgartner, H. (1998). Assessing measurement invariance in
+cross-national consumer research. Journal of Consumer Research, 25(1), 78–90.
+Stokburger-Sauer, N., Ratneshwar, S., & Sen, S. (2012). Drivers of consumer-brand identi-
+ﬁcation. International Journal of Research in Marketing, 29(4), 406–418.
+Strizhakova, Y., Coulter, R. A., & Price, L. L. (2008). The meanings of branded products: A
+cross-national scale development and meaning assessment. International Journal of
+Research in Marketing, 25(2), 82–93.
+Tangney, J. P. (1990). Assessing individual differences in proneness to shame and guilt:
+Development of the self-conscious affect and attribution inventory. Journal of
+Personality and Social Psychology, 59, 102–111.
+Tangney, J. P. (1995). Shame and guilt in interpersonal relationships. In J. P. Tangney, & K.
+W. Fisher (Eds.), Self-conscious emotions. New York: Guildford Press.
+Tangney, J. P., & Fischer, K. W. (1995). Self-conscious emotions: The psychology of shame,
+guilt, embarrassment, and pride. New York: Guilford Press.
+Tangney, J. P., Stuewig, J., & Mashek, D. J. (2007). Moral emotions and moral behavior.
+Annual Review of Psychology, 58, 345–372.
+Verbeke, W., & Bagozzi, R. P. (2002). A situational analysis of how salespeople
+experience and cope with shame and embarrassment. Psychology andMarketing,
+19(9), 713–726.
+Zhang, J., Beatty, S. E., & Walsh, G. (2008). Review and future directions of cross-cultural
+consumer services research. Journal of Business Research, 61(3), 211–224.
+1147
+G. Walsh et al. / Journal of Business Research 69 (2016) 1138–1147

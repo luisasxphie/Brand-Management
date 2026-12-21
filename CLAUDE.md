@@ -9,6 +9,10 @@ Gemeinsame PowerPoint-Praesentation zum Thema Brand Management (Ordner Praesenta
 - Praesentation/ - die gemeinsame PowerPoint (Hauptdatei: Brand-Management.pptx) und Folienabschnitte
 - Material/luisa-s/, Material/luisa-g/, Material/marcia/ - eigene Dateien (Recherche, Notizen, Bilder, Quellen). Jede legt nur im eigenen Unterordner ab.
 - Material/gemeinsam/ - Dateien, die alle nutzen (Logos, Vorlagen, Quellenliste)
+- Material/gemeinsam/sharepoint/ - unveränderte Originale aus dem SharePoint-Ordner "Brand Management" (PDF, Word, SPSS). Nie ändern oder umbenennen.
+- Material/gemeinsam/sharepoint-text/ - extrahierter Text zu jedem Original (gleiche Ordnerstruktur, Endung .txt), inkl. Kommentare der Dozentin
+- Material/gemeinsam/vorlesung/ - Volltext der Vorlesungsfolien (437 Seiten) und -notizen (285 Seiten)
+- Material/gemeinsam/README.md - Übersicht aller Dateien
 
 ## Setup (einmalig pro Person)
 1. GitHub-Einladung annehmen (E-Mail oder https://github.com/luisasxphie/Brand-Management/invitations)
@@ -35,7 +39,9 @@ PowerPoint-Dateien sind Binaerdateien. Git kann zwei gleichzeitige Aenderungen n
 Vor jeder inhaltlichen Aufgabe diese Dateien lesen bzw. laden:
 - @Material/gemeinsam/Projekt-Hintergrund.md - Projektstand, Umfrage, offene Phasen und Fragen
 - @Material/gemeinsam/Vorlesung-Zusammenfassung.md - Zusammenfassung der Vorlesung
-- Material/gemeinsam/vorlesung/ - Volltexte der Vorlesungsfolien und -notizen, seitenweise mit `--- Seite N ---` markiert. Bei Detailfragen hier nachschlagen, nicht aus der Zusammenfassung raten.
+- Material/gemeinsam/vorlesung/ - Volltexte der Vorlesungsfolien und -notizen, seitenweise mit `--- Seite N ---` markiert. Bei Detailfragen hier nachschlagen (Grep), nicht aus der Zusammenfassung raten. Die Dateien sind groß: nicht komplett laden, gezielt suchen.
+- Material/gemeinsam/sharepoint-text/ - Text aller übrigen SharePoint-Dokumente: Fragebogen (V1, V2, final), Kommentare der Dozentin (`Studie/Fragebogen Kommentare LZ.pdf.txt`), Auswertungsplan, ToDo, Agenda, Konzept, Quellen-Paper, SPSS-Syntax. Übersicht: Material/gemeinsam/README.md
+- Der SharePoint-Ordner "Controlling" gehört zu einem anderen Fach und wird nicht verwendet.
 
 ## Regeln fuer Claude Code
 - Vor Aenderungen git status und git pull pruefen.
@@ -44,3 +50,7 @@ Vor jeder inhaltlichen Aufgabe diese Dateien lesen bzw. laden:
 - Keine Passwoerter, Tokens oder persoenliche Daten ins Repo schreiben.
 - Grosse Dateien (ueber 50 MB) nicht committen, vorher nachfragen.
 - Antworten und Texte auf Deutsch, sachlich und kurz.
+
+## Stand holen (für alle drei)
+Jede Person führt vor dem Arbeiten in ihrem Repo-Ordner aus: `git pull origin main`. Danach hat die eigene Claude-Instanz alle Unterlagen (CLAUDE.md, Zusammenfassungen, Volltexte, Originale) lokal im Kontext, ohne dass Dateien einzeln geöffnet werden müssen. Gilt, sobald der Pull Request gemergt ist; bis dahin: `git fetch && git checkout claude/brave-faraday-bfo3iz`.
+Jede Person arbeitet mit dem eigenen Claude-Account und gibt Claude eigene Aufträge. Ergebnisse immer über Branch und Pull Request ins Repo.

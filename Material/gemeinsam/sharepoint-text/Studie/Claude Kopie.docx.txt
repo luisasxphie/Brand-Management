@@ -1,0 +1,860 @@
+# Extrahierter Text aus: Studie/Claude Kopie.docx
+(Bilder im Dokument: 2; Original unverändert in sharepoint/)
+
+## Haupttext
+Woher beziehen wir unsere Items?  können wir da mischen?
+Wir müssen jede Frage einer Hypothese zuordnen können?
+Welche Frage zahlt nicht auf die Hypothese ein?
+Woher beziehen wir unsere Items? Zitate aus unseren Primärquellen
+Esch (2024), S.82
+“Deshalb empfiehlt es sich, ähnlich wie bei einer 
+Laddering-Analyse, Ziel-Mittel-Beziehungen
+zwischen Eigenschaften und Nutzen herzustellen. Bei einer Laddering-Analyse nutzt man eine 
+Leitertechnik bei der Befragung von Kunden, 
+um von Eigenschaften über Nutzen zu Werten 
+eines Produktes zu gelangen. Dazu werden den 
+Kunden Warum-Fragen gestellt: »Warum kaufen Sie ein bestimmtes Produkt?« Wird auf diese 
+Frage eine Eigenschaft genannt, wird nachgefasst, warum diese wichtig für den Kunden ist 
+usw.42 Dadurch kann man das Beziehungsnetz 
+zwischen Eigenschaften, Nutzen und Werten 
+ermitteln (Abb. 53). Bei dem besagten Persil-Beispiel könnte eine solche Kette von »guter Qualität«, über »wäscht weißer«, zu »Familie sieht 
+immer adrett aus«, »Ich bin eine gute Hausfrau« 
+bis zu »sozialer Anerkennung« führen. Dafür ist 
+die Preisbereitschaft sicher höher als für »wäscht 
+weißer«
+Ableitungen für uns
+Wir stellen keine offenen Fragen (“Warum?”), daher prüfen wir, inwiefern bestimmten Aussagen zugestimmt wird. 
+Inwiefern stimmst du den folgenden Aussagen zu
+Ein Grund für mich an der TH zu studieren ist  
+Kleine Lerngruppen
+Praxisorientierung
+
+Markenidentifikation Tuskej/Podnar S.5
+Consumer-brand
+identification is either defined as “the extent to which the
+consumer sees his or her own self-image as overlapping with the
+brand’s image” (Bagozzi and Dholakia, 2006, p. 49;
+Algesheimer et al., 2005; Brown et al., 2005; Carlson et al.,
+2009) or as “a customer’s psychological state of perceiving,
+feeling, and valuing his or her belongingness with a brand”
+(Lam et al., 2010, p. 129; Donavan et al., 2006; Lam et al.,
+2012). In line with the conceptualisation of organisational
+identification (Mael and Ashforth, 1992; Dutton et al., 1994;
+Podnar et al., 2011), we define consumers’ identification with a
+corporate brand as the perceived feeling of oneness with a
+corporate brand. However, contrary to many previous
+definitions transferred from the organisational to consumerbrand context, we argue that consumer-brand identification is
+an identity-based tie between the consumer and the brand, as
+reported by authors (Papista and Dimitriadis, 2012;
+Stokburger-Sauer et al., 2012). Consumers link various
+consumption objects and brands to their own identity and
+perceive these objects as a part of their self (Schultz Kleine
+et al., 1995; Escalas and Bettman, 2003).
+Markenprestige
+In line with the aforementioned, we define corporate
+brand prestige as a set of corporate associations established on the
+basis of an individual’s overall evaluation of the competitive
+market and social positions of the corporate brand as superior to
+other brands. More precisely, corporate brand prestige refers to
+individual’s evaluation of corporate brand position reflecting the
+extent to which market and social positions of the corporate
+brand are perceived as esteemed, respected, appreciated and
+superior to others.
+Items S. 10:
+[B] is seen as one of the best brands in the category 1 0.84
+[B] has high status 1.01 0.81
+I think that people generally appreciate [B
+
+CHE Ranking Items die zum Markennutzen passen könnten
+Lehrangebot
+Studienorganisation
+Lehrende (zusammen)
+Unterstützung (sehr ähnlich zu Studienorganisation)
+Digitales Lernen
+Berufs- und Praxisorientierung
+Auslandaufenthalt
+Bist du an deiner Wunschhochschule/War die Hochschule deine erste Wahl
+Wie zufrieden bist du mit deiner Hochschule insgesamt?
+Offene Frage: Was siehst du als größten Vorteil deiner Hochschule und was ist der größte Nachteil deiner Hochschuel?
+
+
+
+
+Pinar/Trapp (2013), S. 622: “Respondents were asked how important/unimportant each statement was for a good
+reputation of a university. All items were measured on a seven-point importance scale
+(1  very unimportant; 2 unimportant; 3 somewhat unimportant; 4 neither
+unimportant nor important; 5 somewhat important; 6  important; 7 very
+important).” -> nutzen wir 
+Pinar/Trapp (2013), S. 623: 
+“Also, as suggested by Gray et al. (2003), when building a university brand, it is
+important that universities need to understand the key educational needs of students
+and the perceived value of core and augmented elements of their offerings. Moreover,
+students are central in defining intended experience because they are a main reason for
+the existence of colleges and universities. Therefore, students are considered as the
+target population for this study; thus, they represent our sampling frame.”
+-> begründet unsere Zielgruppe
+Pinar/Trapp (2013), S. 625:
+Markierte Items nutzen wir 
+1. University reputation 
+2. Student living
+3. Perceived quality
+4. Library services 
+5. Emotional environment
+6. Brand loyalty 
+7. Career development 
+8. Brand awareness
+9. Physical facilities
+
+Pinar/Trapp (2013), S.626: 
+“ For the brand loyalty dimension, being proud to have other people
+know that students (or graduates) will have (or have) a degree from the university
+is the most important item, followed by graduates being proud of the university and
+recommending the university to others.” 
+
+Status Quo, Kontext & Relevanz
+Ziel der Analyse: Verstehen, wo die Hochschulen im umkämpften Markt um Studierende in Köln stehen (TH Köln vs. Uni Köln).
+												Das ist noch eine sehr oberflächliche Frage/ein oberflächliches Ziel. Können Sie das konkretisieren (und damit auch messbar machen)? Warum/Wozu wollen Sie das wissen? Was bringt das der TH Köln? Geht es darum, mehr Studis zu gewinnen? Geht es darum ähnlicher zu Uni Köln zu werden usw.!
+passgenausten Studierenden zu halten
+Stärken/Schwächen TH, wodurch zeichnet sie sich aus? Darauf basierend Markenstrategie anpassen
+Wie gut werden die bewertet  Hypothesen
+Auslöser: Wahl der Universität zu Köln zur Exzellenzuniversität (potenziell steigender Wettbewerb).
+Vermutung durch Exzellenzstatus wird die Hochschulmarke als prestigeträchtiger von Studierenden wahrgenommen, weswegen der Wunsch der Zusammenarbeit steigt, wodurch mehr Personen an der UzK studieren etc. wollen 
+Forschungsfragen zum Status Quo:
+Welchen Einfluss hat die Wahl zur Exzellenzuni?
+Einfluss auf die Wahrnehmung der Hochschulmarke TH Köln/UzK von Studierenden  UzK-Abschluss wird hochwertiger wahrgenommen
+Gibt es dazu schon Vergleiche bzw. Studien?
+Auch hier: Präziser! Wozu gibt es schon Studien? Zum Einfluss des Siegels "Exzellenzuni" auf was? Image vorher/nachher? In anderen Ländern? In Deutschland?
+Bestehen bereits Studien, die darlegen, inwiefern sich die Wahrnehmung der Hochschulmarke durch die Vergabe des Exzellenzstatus verändert hat?
+Bei Studierenden
+Sind die Uni Köln und die TH Köln direkte Konkurrenz oder haben sie unterschiedliche Zielgruppen?
+
+Warum aktuell Studierende? Erfassung der aktuellen Situation (Status Quo), um zu sehen, wie die Markenstrategie der TH Köln wirkt und wie sie verbessert werden kann.
+Warum wollen wir Studierende befragen? Um herauszufinden, wie die Hochschulmarke der TH Köln wahrgenommen wird und inwiefern man die Markenstrategie verbessern/anpassen kann.
+Spezialisierung / Fokus: z. B. WiSo-Fakultät (Uni) vs. Schmalenbach-Institut (TH).
+Kernkonzept: Markensteuerrad & Forschungsfrage
+Quadrant: Markennutzen – Was biete ich an?
+Funktionaler Nutzen: Z. B. „Mit einem Abschluss an der Uni Köln finde ich leichter einen Job“ / „Durch die Praxisbezogenheit der TH Köln habe ich Vorteile im Bewerbungsprozess / finde leichter einen Job“.
+Psychosozialer Nutzen: Z. B. Ansehen, Prestige, Status.
+
+
+
+Forschungsfrage:
+Wie bewerten aktuell Studierende den Markennutzen der TH Köln im Vergleich zur Uni Köln?
+ bezogen auf ihren Wert auf dem Arbeitsmarkt nach Abschluss/perspektivische Jobchancen?
+
+Hypothesen
+Die Hochschulmarke der TH Köln wird attraktiver wahrgenommen als die der Universität zu Köln (Zeit Campus, 2026).
+Studierende bewerten die Chancen auf dem Arbeitsmarkt mit einem Abschluss an der TH Köln besser ein als mit einem Abschluss an der Universität zu Köln (Bittmann 2026; DZHW, 2016).
+Der neugewonnene Exzellenzstatus der Uni zu Köln steigert die Attraktivität der Hochschulmarke Universität zu Köln für Studierende (Universität zu Köln, 2026; Guldner 2019; Bruggmeier/Fischer/Wigger, 2017).
+Studierende schreiben der Universität zu Köln ein höheres Prestige zu als der TH Köln (Hazelkorn, 2014).
+Studierende schreiben der TH Köln ein besseres regionales Unternehmensnetzwerk zu als der Universität zu Köln.
+Studierende sind der Meinung, dass die TH Köln sie besser auf den Berufsalltag vorbereitet.
+
+Literaturverzeichnis
+Bittmann, F. (2026). Fachhochschulen als Alternative zu Universitäten in der deutschen Hochschullandschaft: Eine Betrachtung von Komposition und Erträgen
+Bruggmeier, K., Fischer, G.-B. & Wigger, B. U. (2017). Status effects of the German Excellence Initiative. International Journal of Economics and Finance, 9(3) https://doi.org/10.5539/ijef.v9n3p177
+Deutsches Zentrum für Hochschul- und Wissenschaftsforschung. (2016, 09. Juni). Fachhochschulabsolventen finden schneller unbefristete Jobs. Abgerufen am 20. Oktober 2026 von https://www.dzhw.eu/services/material/pressemitteilungen/2016_06_09_PM_Absolventen_final.pdf
+Guldner, J. (2019, 15. August). Warum der Abschluss einer Exzellenzuni keine Karrieregarantie ist. WirtschaftsWoche. Abgerufen am 20. Oktober 2026 von https://www.wiso-net.de/searchResult/Alle%20Quellen?requestText=Wirtschaftswoche+%282019%29+Warum+der+Abschluss+einer+Exzellenzuni+keine+Karrieregarantie+ist&view=list&order=desc&sort=BY_DATE&size=10&document=WWON__6b41a2ecc078e5e97bbfe768192be5aa46b0c6bc
+Hazelkorn, E. (2014). The effects of rankings on student choices and institutional selection. In B. Jongbloed & H. Vossensteyn (Hrsg.), Access and expansion post-massification: Opportunities and barriers to further growth in higher education participation. Routledge.
+Universität zu Köln. (2026, 02. Oktober). Universität zu Köln ist Exzellenzuniversität. Abgerufen am 20. Oktober 2026 von https://uni-koeln.de/universitaet/aktuell/meldungen/meldungen-detail/universitaet-zu-koeln-ist-exzellenzuniversitaet
+ZEIT Campus. (n. d.). Studienangebote: BWL, Bachelor, Vollzeitstudium, Köln. Abgerufen am 20. Oktober 2026 von https://studiengaenge.zeit.de/studienangebote?abschluss%5B%5D=bachelor&kurstyp%5B%5D=vollzeitstudium&suche%5B%5D=bwl&ort%5B%5D=k%C3%B6ln&filterOrder=ort%5B%5D,abschluss%5B%5D,kurstyp%5B%5D&page=1
+
+
+
+
+Fragebogen A
+Zielgruppe: Studierende, die nicht an der TH Köln studieren · Bewertet wird: TH Köln
+Herzlich willkommen und danke für deine Teilnahme!
+Diese Befragung ist Teil eines Studienprojekts (Master Marktorientierte Unternehmensführung, TH Köln; Betreuung: Prof. Dr. Linn Zaglauer). Es geht darum, wie Studierende Hochschulen in Köln wahrnehmen.
+Dauer: ca. 10–12 Minuten. Es gibt keine richtigen oder falschen Antworten, entscheidend ist dein persönlicher Eindruck. Bitte antworte spontan und ehrlich
+Ggf. niedriger ansetzen, um nicht abzuschrecken  Zeit durch Pretests validieren, und anpassen
+Datenschutz: Die Teilnahme ist freiwillig und anonym. Es werden keine Namen oder Kontaktdaten erhoben. Die Daten werden nur für dieses Studienprojekt und ausschließlich in zusammengefasster Form ausgewertet (Verarbeitung gemäß DSGVO). Du kannst die Befragung jederzeit abbrechen.
+Kontakt bei Fragen: luisa_silvia.geis@th-koeln.de
+Ggf. alle E-Mail-Adressen angeben
+Ich habe die Hinweise gelesen und nehme freiwillig teil.
+Angaben zu dir
+Zu Beginn einige Angaben zu dir.
+1 An welcher Hochschule bist du aktuell eingeschrieben (im Hauptstudiengang)?
+Universität zu Köln
+TH Köln
+Andere Hochschule in NRW
+Ich bin an einer Hochschule außerhalb von NRW eingeschrieben.
+Ich bin derzeit nicht eingeschrieben.
+
+Demografische Fragen ans Ende !!
+2 Wie alt bist du?
+Demographie (außer es dient einer Filterfrage) immer an Ende abfragen, da am unwichtigsten und man sonst schon zu Beginn das Gefühl hat, nicht mehr anonym zu sein!
+________ Jahre
+keine Angabe
+3 Welches Geschlecht hast du?
+weiblich
+männlich
+divers
+keine Angabe
+4 Welchen Abschluss strebst du aktuell an?
+Bachelor
+Master
+Staatsexamen
+Diplom
+Sonstiges, nämlich: ________
+keine Angabe
+5 In welchem Fachsemester befindest du dich (an deiner aktuellen Hochschule)?
+________ Fachsemester
+keine Angabe
+6 Welcher Fächergruppe ist dein Studiengang am ehesten zuzuordnen?
+Ggf. Mehrfachnennung ermöglichen!
+Wirtschaftswissenschaften
+Rechtswissenschaften
+Geistes- und Kulturwissenschaften
+Naturwissenschaften und Mathematik
+Ingenieurwissenschaften, Technik und Informatik
+Medizin und Gesundheit
+Architektur, Design und Medien
+Lehramt und Erziehungswissenschaften
+Sonstiges, nämlich: ________
+keine Angabe
+7 Wo hast du vor Studienbeginn gewohnt?
+Nicht Staatsangehörigkeit, da irrelevant  jmd, der seit Jahrzehnten in DE wohnt mit syrischer Staatsangehörigkeit kennt eher die TH Köln als jmd mit deutscher Staatsangehörigkeit, der in Schweden wohnt
+NRW
+Anderes Bundesland außer NRW
+EU-Land (außer Deutschland)
+Nicht-EU-Land
+keine Angabe
+Bekanntheit
+8 Woher kennst du die TH Köln? (Mehrfachantworten möglich)
+Es fehlt: Ich studiere hier! ;-) Bzw. die Frage anderes stellen im Sinne von "Wo bist du das erste Mal auf die TH Köln gestoßen?" (nicht ideal formuliert von mir).
+ wollen wir das auch von den TH Köln Studis wissen? Oder nur von den anderen?
+Freunde, Familie oder Bekannte
+Social Media
+Werbung, Plakate oder Veranstaltungen
+Medien und Presse (z. B. Fernsehen oder Zeitung)
+Arbeit (Praktikum, Beruf, Kooperationen)
+Recherche zur Studienwahl (z.B. auf Studienportalen)
+Sonstiges, nämlich: ________
+Ich kenne die TH Köln nicht
+9 Wie gut kennst du die TH Köln?
+1 = sehr schlecht 2 = schlecht 3 = eher schlecht 4 = eher gut 5 = gut · 6 = sehr gut
+
+1
+2
+3
+4
+5
+6
+
+
+
+
+
+
+
+Eindruck der Hochschule
+Bitte sieh dir die folgende Abbildung in Ruhe an. Dazu folgen anschließend einige Fragen.
+
+
+(Abb. 1: Logo der Uni Köln. Quelle: https://uni-koeln.de/)  Fußnote
+10 Welche Hochschule wurde in den Abbildungen gezeigt?
+Technische Hochschule Köln
+Universität zu Köln
+Universität Bonn
+Rheinische Hochschule
+CBS – University of Applied Sciences
+Allgemeiner Eindruck
+Woher haben Sie die Items? Ggf. gibt es hierzu Literatur, aus der Sie bestehende Skalen verwenden können, anstatt selber welche zu erfinden! Das erhöht die Qualität der Fragen!
+Bitte gib an, inwieweit du den folgenden Aussagen zur TH Köln zustimmst.
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+Skalenpunkte hier beschriften wie oben!
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+11
+Die TH Köln ist eine attraktive Hochschule.
+
+
+
+
+
+
+12
+Ich habe insgesamt ein positives Bild von der TH Köln.
+
+
+
+
+
+
+13
+Die TH Köln ist als Studienort für mich interessant.
+
+
+
+
+
+
+14
+Die TH Köln hebt sich positiv von anderen Hochschulen ab.
+
+
+
+
+
+
+15
+Die TH Köln spricht mich nicht an.
+
+
+
+
+
+
+Berufsperspektiven
+Bitte gib an, inwieweit du den folgenden Aussagen zur TH Köln zustimmst.
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+16
+Mit einem Abschluss der TH Köln habe ich gute Chancen auf dem Arbeitsmarkt.
+
+
+
+
+
+
+17
+Arbeitgeber schätzen einen Abschluss der TH Köln.
+
+
+
+
+
+
+18
+Ein Abschluss der TH Köln erhöht die Chance auf eine gut bezahlte Stelle.
+
+
+
+
+
+
+19
+Ein Abschluss der TH Köln verschafft Vorteile im Bewerbungsprozess.
+
+
+
+
+
+
+20
+Ein Abschluss der TH Köln verbessert die Jobchancen nicht merklich.
+
+
+
+
+
+
+Ansehen und Image
+Bitte gib an, inwieweit du den folgenden Aussagen zur TH Köln zustimmst.
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+21
+Die TH Köln genießt ein hohes Ansehen in der Gesellschaft.
+
+
+
+
+
+
+22
+Ein Abschluss der TH Köln verleiht sozialen Status.
+
+
+
+
+
+
+23
+Auf einen Abschluss der TH Köln kann man stolz sein.
+
+
+
+
+
+
+
+Regionale Wirtschaft
+Bitte gib an, inwieweit du den folgenden Aussagen zur TH Köln zustimmst.
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+24
+Die TH Köln hat ein starkes Netzwerk zu regionalen Unternehmen.
+
+
+
+
+
+
+25
+Studierende der TH Köln finden leicht Kontakt zu regionalen Arbeitgebern.
+
+
+
+
+
+
+27
+Regionale Unternehmen stellen gezielt Absolventinnen und Absolventen der TH Köln ein.
+
+
+
+
+
+
+28
+Die TH Köln hat nur wenige Verbindungen zur regionalen Wirtschaft.
+
+
+
+
+
+
+
+Studium und Praxis
+Bitte gib an, inwieweit du den folgenden Aussagen zur TH Köln zustimmst.
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+29
+Die Lehre an der TH Köln hat einen starken Praxisbezug.
+
+
+
+
+
+
+30
+An der TH Köln lernt man Fähigkeiten, die im Beruf direkt anwendbar sind.
+
+
+
+
+
+
+31
+Das Studium an der TH Köln erleichtert den Übergang vom Studium in den Beruf.
+
+
+
+
+
+
+
+Abschluss
+43 Welche Hochschule ist für deinen Studiengang deine erste Wahl?
+Technische Hochschule Köln
+Universität zu Köln
+Andere Hochschule in Köln oder der Region
+Andere Hochschule außerhalb der Region
+Vielen Dank für deine Teilnahme! Die Befragung ist damit beendet.
+
+Fragebogen wurde nicht erneut von ihr geprüft  Fragebogen B
+Zielgruppe: Studierende, die nicht an der Universität zu Köln studieren · Bewertet wird: Universität zu Köln
+Herzlich willkommen und danke für deine Teilnahme!
+Diese Befragung ist Teil eines Studienprojekts (Master Marktorientierte Unternehmensführung, TH Köln; Betreuung: Prof. Dr. Linn Zaglauer). Es geht darum, wie Studierende Hochschulen in Köln wahrnehmen.
+Dauer: ca. 10–12 Minuten. Es gibt keine richtigen oder falschen Antworten, entscheidend ist dein persönlicher Eindruck. Bitte antworte spontan und ehrlich.
+Datenschutz: Die Teilnahme ist freiwillig und anonym. Es werden keine Namen oder Kontaktdaten erhoben. Die Daten werden nur für dieses Studienprojekt und ausschließlich in zusammengefasster Form ausgewertet (Verarbeitung gemäß DSGVO). Du kannst die Befragung jederzeit abbrechen.
+Kontakt bei Fragen: luisa_silvia.geis@th-koeln.de
+Ich habe die Hinweise gelesen und nehme freiwillig teil.
+Angaben zu dir
+Zu Beginn einige Angaben zu dir. Sie dienen nur der statistischen Auswertung.
+1 An welcher Hochschule bist du aktuell eingeschrieben (Hauptstudiengang)?
+Universität zu Köln
+TH Köln
+Andere Hochschule in NRW
+Ich bin derzeit nicht eingeschrieben oder an einer Hochschule außerhalb von NRW
+2 Wie alt bist du?
+________ Jahre
+keine Angabe
+3 Welches Geschlecht hast du?
+weiblich
+männlich
+divers
+keine Angabe
+4 Welchen Abschluss strebst du aktuell an?
+Bachelor
+Master
+Staatsexamen
+Diplom
+Sonstiges, nämlich: ________
+keine Angabe
+5 In welchem Fachsemester befindest du dich (an deiner aktuellen Hochschule)?
+________ Fachsemester
+keine Angabe
+6 Welcher Fächergruppe ist dein Studiengang am ehesten zuzuordnen?
+Wirtschaftswissenschaften
+Rechtswissenschaften
+Geistes- und Kulturwissenschaften
+Naturwissenschaften und Mathematik
+Ingenieurwissenschaften, Technik und Informatik
+Medizin und Gesundheit
+Architektur, Design und Medien
+Lehramt und Erziehungswissenschaften
+Sonstiges, nämlich: ________
+keine Angabe
+7 Wo hast du vor Studienbeginn gewohnt?
+NRW
+Anderes Bundesland außer NRW
+EU-Land (außer Deutschland)
+Nicht-EU-Land
+keine Angabe
+Bekanntheit
+8 Woher kennst du die Universität zu Köln? (Mehrfachantworten möglich)
+Freunde, Familie oder Bekannte
+Social Media
+Werbung, Plakate oder Veranstaltungen
+Medien und Presse (z. B. Fernsehen oder Zeitung)
+Praktikum, Beruf oder Kooperationen
+Recherche zur Studienwahl
+Sonstiges, nämlich: ________
+Ich kenne die Universität zu Köln nicht
+9 Wie gut kennst du die Universität zu Köln?
+1 = sehr schlecht · 6 = sehr gut
+1
+2
+3
+4
+5
+6
+
+
+
+
+
+
+
+Eindruck der Hochschule
+Bitte sieh dir die folgenden Abbildungen zur Universität zu Köln in Ruhe an. Dazu folgen anschließend einige Fragen.
+[Abb. 1] Offizielles Logo der TH Köln
+
+
+Abb. 1: Logo der TH Köln. Quelle: https://www.th-koeln.de/
+10 Welche Hochschule wurde in den Abbildungen gezeigt?
+TH Köln
+Universität zu Köln
+Universität Bonn
+RWTH Aachen
+Allgemeiner Eindruck
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+11
+Die Universität zu Köln ist eine attraktive Hochschule.
+
+
+
+
+
+
+12
+Ich habe insgesamt ein positives Bild von der Universität zu Köln.
+
+
+
+
+
+
+13
+Die Universität zu Köln ist als Studienort für mich interessant.
+
+
+
+
+
+
+14
+Die Universität zu Köln hebt sich positiv von anderen Hochschulen ab.
+
+
+
+
+
+
+15
+Die Universität zu Köln spricht mich nicht an.
+
+
+
+
+
+
+
+Berufsperspektiven
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+16
+Mit einem Abschluss der Universität zu Köln habe ich gute Chancen auf dem Arbeitsmarkt.
+
+
+
+
+
+
+17
+Arbeitgeber schätzen einen Abschluss der Universität zu Köln.
+
+
+
+
+
+
+18
+Ein Abschluss der Universität zu Köln erhöht die Chance auf eine gut bezahlte Stelle.
+
+
+
+
+
+
+19
+Ein Abschluss der Universität zu Köln verschafft Vorteile im Bewerbungsprozess.
+
+
+
+
+
+
+20
+Ein Abschluss der Universität zu Köln verbessert die Jobchancen nicht merklich.
+
+
+
+
+
+
+
+Ansehen und Image
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+21
+Die Universität zu Köln genießt ein hohes Ansehen in der Gesellschaft.
+
+
+
+
+
+
+22
+Ein Abschluss der Universität zu Köln verleiht sozialen Status.
+
+
+
+
+
+
+23
+Auf einen Abschluss der Universität zu Köln kann man stolz sein.
+
+
+
+
+
+
+
+Region und Wirtschaft
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+24
+Die Universität zu Köln hat ein starkes Netzwerk zu Unternehmen in der Region Köln.
+
+
+
+
+
+
+25
+Studierende der Universität zu Köln finden leicht Kontakt zu Arbeitgebern in der Region.
+
+
+
+
+
+
+26
+Die Universität zu Köln bietet Studierenden viele Möglichkeiten für Praktika bei regionalen Unternehmen.
+
+
+
+
+
+
+27
+Regionale Unternehmen stellen gezielt Absolventinnen und Absolventen der Universität zu Köln ein.
+
+
+
+
+
+
+28
+Die Universität zu Köln hat nur wenige Verbindungen zur regionalen Wirtschaft.
+
+
+
+
+
+
+
+Studium und Praxis
+Bitte gib an, inwieweit du den folgenden Aussagen zur Universität zu Köln zustimmst.
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+29
+Die Lehre an der Universität zu Köln hat einen starken Praxisbezug.
+
+
+
+
+
+
+30
+An der Universität zu Köln lernt man Fähigkeiten, die im Beruf direkt anwendbar sind.
+
+
+
+
+
+
+31
+Das Studium an der Universität zu Köln erleichtert den Übergang vom Studium in den Beruf.
+
+
+
+
+
+
+
+Information zur Universität zu Köln (bitte aufmerksam lesen)
+Logo Universität zu Köln mit Hinweis „Exzellenzuniversität“
+
+
+Abb. 1: Logo der Uni Köln. Quelle: https://uni-koeln.de/
+Die Universität zu Köln hat 2026 im Rahmen der Exzellenzstrategie von Bund und Ländern den Status einer Exzellenzuniversität erhalten. Der Status wird für sieben Jahre vergeben.
+Quelle: https://uni-koeln.de/universitaet/aktuell/meldungen/meldungen-detail/universitaet-zu-koeln-ist-exzellenzuniversitaet
+Und noch eine Einschätzung zur Information:
+1 = stimme überhaupt nicht zu · 2 = stimme nicht zu · 3 = stimme eher nicht zu · 4 = stimme eher zu · 5 = stimme zu · 6 = stimme vollkommen zu
+Nr.
+Aussage
+1
+2
+3
+4
+5
+6
+39
+Der Exzellenzstatus macht die Universität zu Köln attraktiver.
+
+
+
+
+
+
+40
+Seit dem Exzellenzstatus finde ich die Universität zu Köln attraktiver.
+
+
+
+
+
+
+41
+Der Exzellenzstatus macht die Universität zu Köln für Studieninteressierte interessanter.
+
+
+
+
+
+
+
+42 Hattest du vor dieser Befragung bereits davon gehört, dass die Universität zu Köln den Exzellenzstatus erhalten hat?
+Ja
+Nein
+Abschluss
+43 Welche Hochschule ist für deinen Studiengang deine erste Wahl?
+TH Köln
+Universität zu Köln
+Andere Hochschule in Köln oder der Region
+Andere Hochschule außerhalb der Region
+Vielen Dank für deine Teilnahme! Die Befragung ist damit beendet.
+
+
+## Bilder (visuell geprüft)
+2 Bilder: Logo Universität zu Köln (Siegel), Logo TH Köln ("Technology Arts Sciences TH Köln"). Kein weiterer Text in den Bildern.

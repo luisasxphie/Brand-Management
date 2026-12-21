@@ -1,0 +1,11 @@
+# Originaldateien byte-genau behalten (keine Zeilenenden-Umwandlung)
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.xlsx binary
+*.xlsm binary
+*.sav binary
+*.spv binary
+*.png binary
+*.jpg binary
+*.sps -text

@@ -1,0 +1,106 @@
+# Extrahierter Text aus: Konzept/Brand Management Gruppenarbeit.docx
+(Bilder im Dokument: 0; Original unverändert in sharepoint/)
+
+## Haupttext
+Brand Management Brainstorming
+Rahmenbedingungen & Methodik
+Abgabeumfang: Forschungsfrage, Hypothesen und Fragebogen.
+Mindestanforderungen:
+Mindestens 3 Hypothesen.
+Mindestens 40 Fragen + demografische Fragen (unbedingt auch Bilder einsetzen).
+Jede Frage im Fragebogen muss genau einer Hypothese zuordenbar sein.
+Hypothesen-Herleitung:
+Hypothesen aus wissenschaftlichen Papern ableiten.
+Annahmen/Hypothesen: Wenn es in der Literatur für diese Branche eine bestimmte Annahme gibt, übernehmen wir diese und testen sie für unseren Fall.
+Nullhypothesen sollte es zwar geben, müssen aber nicht mit abgegeben werden.
+Statistik & Auswertung:
+T-Test: Vergleichen zweier Gruppen (oder alternativ Korrelationsanalyse – diese muss dann aber auch gut erklärt werden können).
+Moderatoren beachten: Gibt es Unterschiede? (z. B. Männer vs. Frauen, jüngere vs. ältere Studierende).
+Beziehung/Perspektive: Die Haltung von TH-Studierenden und Uni-Studierenden zu bestimmten Items kann unterschiedlich sein →→ muss berücksichtigt und ggf. in den Fragen angepasst werden.
+Fragebogen-Design:
+Skalen bewusst wählen: Soll eine Mittelposition ermöglicht werden oder nicht? (z. B. 5er- oder 6er-Skala).
+2 Fragebögen (Typ A und Typ B) →→ Überlegen: Nehmen wir A und B getrennt oder verknüpfen wir sie? (Zwei Fragebögen: Erste Frage „Wo studierst du?“, dann bewertet Uni Köln die TH und umgekehrt, ca. 20 Fragen pro Fragebogen).
+Aufmerksamkeitsfragen (Quality Checks): Z. B. „Welche Farbe hatte das Logo?“ – wer unaufmerksam ist, wird aussortiert.
+Demografische & zusätzliche Daten:
+Überlegen, welche Daten über das Offensichtliche hinaus interessant sind:
+Alter, Geschlecht, Bachelor/Master, Studienrichtung/Fakultät.
+Wo studierst du? / Woher kennst du die TH Köln bzw. Uni Köln?
+Wie lange studierst du?
+Herkunft: Staatsangehörigkeit / Wo hast du vor Studienbeginn gewohnt? (Welches Bundesland?).
+Präferenz-Fragen: „War die TH deine erste Wahl? Wenn du frei entscheiden könntest, was würdest du wählen?“
+Status Quo, Kontext & Relevanz
+Ziel der Analyse: Verstehen, wo die Hochschulen stehen im umkämpften Markt um Studierende in Köln (TH Köln vs. Uni Köln).
+Auslöser: Wahl der Universität zu Köln zur Exzellenzuniversität (potenziell steigender Wettbewerb, kann auch direkt im Fragebogen abgefragt werden).
+Forschungsfragen zum Status Quo:
+Welchen Einfluss hat die Wahl zur Exzellenzuni?
+Gibt es dazu schon Vergleiche bzw. Studien?
+Sind die Uni Köln und die TH Köln überhaupt direkte Konkurrenz oder haben sie unterschiedliche Zielgruppen?
+Warum aktuell Studierende? Erfassung der aktuellen Situation (Status Quo), um zu sehen, wie die Markenstrategie der TH Köln wirkt und wie sie verbessert werden kann.
+Spezialisierung / Fokus: Z. B. WiSo-Fakultät (Uni) vs. Schmalenbach-Institut (TH).
+Kernkonzept: Markensteuerrad & Forschungsfrage
+Quadrant: Markennutzen – Was biete ich an?
+Funktionaler Nutzen: Z. B. „Mit einem Abschluss an der Uni Köln finde ich leichter einen Job“ / „Durch die Praxisbezogenheit der TH Köln habe ich Vorteile im Bewerbungsprozess / finde leichter einen Job“.
+Psychosozialer Nutzen: Z. B. Ansehen, Prestige, Status.
+Forschungsfrage:
+Wie bewerten aktuell Studierende den Markennutzen der TH Köln im Vergleich zur Uni Köln?
+(Als Markennutzen wird der funktionale und psychosoziale Nutzen gesehen.)
+Hypothesen
+Die wahrgenommene Attraktivität der Hochschulmarke unterscheidet sich zwischen der TH Köln und der Universität zu Köln.
+Diese Hypothese stützt sich auf das CHE-Ranking, das von der Zeitung Zeit 
+Erhoben wird. Dieses zeigt eine unterschiedliche Bewertung der beiden Hochschulen. So wird die TH Köln mit 4,6 und die Universität zu Köln mit 4,3 bewertet. Bewertet wird auf einer Skala von einem (niedrig) bis fünf (hoch) Sternen (Zeit, 2026).
+Studierende bewerten die Chancen auf dem Arbeitsmarkt mit einem Abschluss an der TH Köln besser ein als mit einem Abschluss an der Uni zu Köln (Bittmann 2026; DZHW, 2016).
+Der neugewonnene Exzellenzstatus der Uni Köln steigert die Attraktivität der Hochschulmarke Uni zu Köln (Universität zu Köln, 2026; Guldner 2019; Bruggmeier/Fischer/Wigger, 2017). 
+Studierende schreiben der Uni Köln ein höheres Prestige zu als der TH Köln (Hazelkorn, 2014).
+Studierende schreiben der TH Köln ein besseres regionales Unternehmensnetzwerk zu als der Uni Köln.
+Studierende denken, dass die TH Köln sie besser auf den Berufsalltag vorbereitet.
+Zielgruppen:
+Studienanfänger
+Studierende
+Lehrende
+Praxispartner
+Arbeitgeber
+
+Kriterien zur Zielgruppenbeschreibung
+Studienanfänger: nochmal unterteilen in Abiturienten, Ausgebildete, Nicht direkt von der Schule (Zweitstudium), Bachelor oder Master -> für Fragebogen Familienstand abfragen
+Demografisch
+17-25 Jahre alt
+Alle Geschlechter
+Weltweit, Fokus eher Deutschland
+Sozioökonomisch
+Einkommen (inkl. Nebenjobs, Bafög, Eltern): 800-2000
+Bildung: allgemeine Hochschulreife, Fachabitur
+Werkstudierende, Minijob 
+Persönlichkeits/psychographisch
+Jung, motiviert, ehrgeizig
+Porters 5 forces
+! Es geht immer um Kernprodukt- Bei uns Lehre
+Lieferanten
+Dozenten (Unterschiede bei Th und Uni Köln: Bei Th Praxiserfahrung vorausgesetzt)
+Staat (Deutschland) mit Fördergeldern
+Beziehungen
+
+Fragen an die Dozentin / den Dozenten
+Skalenniveau & Tests: Ist ein T-Test bei ordinalen Skalen zulässig? (Da eine echte Intervallskala bei unseren Marken-Items methodisch schwer umzusetzen ist).
+Bildrechte: Wie sieht es mit den Nutzungsrechten von Bildern aus (z. B. offizielle Logos der Uni Köln und TH Köln im Fragebogen)? Dürfen wir für Forschungszwecke verwenden
+
+Bittmann, Felix (2026) Fachhochschulen als Alternative zu Universitäten in der deutschen Hochschullandschaft: eine Betrachtung von Komposition und Erträgen, S.11 https://www.researchgate.net/profile/Felix-Bittmann/publication/414360188_Fachhochschulen_als_Alternative_zu_Universitaten_in_der_deutschen_Hochschullandschaft_eine_Betrachtung_von_Komposition_und_Ertragen/links/6aaa4b9b7cb8137a71c4f84f/Fachhochschulen-als-Alternative-zu-Universitaeten-in-der-deutschen-Hochschullandschaft-eine-Betrachtung-von-Komposition-und-Ertraegen.pdf
+
+CHE Ranking von Studenten: BWL Bachelor im Vergleich: TH Köln 4,6; Universität zu Köln 4,3 https://studiengaenge.zeit.de/studienangebote?abschluss%5B%5D=bachelor&kurstyp%5B%5D=vollzeitstudium&suche%5B%5D=bwl&ort%5B%5D=k%C3%B6ln&filterOrder=ort%5B%5D,abschluss%5B%5D,kurstyp%5B%5D&page=1 (20.10.2026)
+Deutsches Zentrum für Hochschul- und Wissenschaftsforschung (2016) https://www.dzhw.eu/services/material/pressemitteilungen/2016_06_09_PM_Absolventen_final.pdf
+Wirtschaftswoche (2019) Warum der Abschluss einer Exzellenzuni keine Karrieregarantie ist: https://www.wiso-net.de/searchResult/Alle%20Quellen/Fachzeitschriften?requestText=exzellenzuni&view=list&order=desc&sort=BY_DATE&size=10&document=WWON__6b41a2ecc078e5e97bbfe768192be5aa46b0c6bc
+Universität zu Köln (2026): Universität zu Köln ist Exzellenzuniversität https://uni-koeln.de/universitaet/aktuell/meldungen/meldungen-detail/universitaet-zu-koeln-ist-exzellenzuniversitaet
+The present article has used the three consecutive rounds of the German Excellence Initiative as a natural
+experiment to study whether the award of a title is less status-enhancing than the withdrawal of the same title is
+status-damaging. To this end we measure the effects of the gain and the loss of the elite university status of the
+Excellence Initiative on a university’s enrolment numbers. We provide evidence that the loss of the status as an
+elite university had a negative effect on the number of first year students. In contrast, we find no evidence for a
+positive effect on the number of first year students when a university is granted the elite status. S. 181 
+Bruggmeier/Fischer/Wigger 2017 „Status effects of the German Excellence Initiative“ International Journal of Economics and Finance; Vol. 9, No. 3; 2017 DOI:10.5539/ijef.v9n3p177
+s. 11f Hazelkorn, Ellen The Effects of Rankings on Student Choices and Institutional
+Selection 
+Hazelkorn, E. (2014). :The Effects of Rankings on Student Choices and Institutional Selection. In B.
+Jongbloed & H. Vossensteyn (eds)
+Access and Expansion Post-Massification: Opportunities and Barriers
+to Further Growth in Higher Education Participation. London, Routledge.
+Hazelkorn, E. (2012). The Effects of Rankings on Student Choices and Institutional Selection. https://arrow.tudublin.ie/cgi/viewcontent.cgi?article=1015&context=cserbk
+

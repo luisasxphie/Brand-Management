@@ -1,0 +1,12 @@
+# Extrahierter Text aus: Studie/Export DatenHochschulen.docx
+(Bilder im Dokument: 0; Original unverändert in sharepoint/)
+
+## Haupttext
+Vorgehen
+Export Daten in SPSS Format 
+Zielgruppe: Studenten an Th Köln und Uni Köln (1 oder 2)
+Alles, was 3,4,5 (nicht Th oder Uni Köln) aussortiert -> konnten nachfolgende Fragen auch nicht beantworten
+Fehler von uns: FG1 und FG2 beides Wirtschaftswissenschaften, eins davon sollte Rechtswissenschaften sein – manuelles Aufbereiten in SPSS, FG2 ist in Auswertung Rechtswissenschaften und FG 1 Wirtschaftswissenschaften
+In SPSS Alter: in “variable view” -99 als missing definiert, sodass diese nicht für Mittelwert einberechnet
+Filterung: Personen, die unter 60 Sekunden gebraucht haben, würden wir ausschließen: bei uns keiner
+Personen, die durchgeklickt haben, also überall das selbe ausgeschlossen, bei uns eine Person
