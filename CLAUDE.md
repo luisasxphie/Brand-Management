@@ -1,0 +1,40 @@
+# Brand Management - Teamprojekt
+
+Gemeinsames Repo von Luisa S., Luisa G. und Marcia. Jede arbeitet mit dem eigenen Claude-Pro-Account und eigenem Claude Code.
+
+## Ziel
+Gemeinsame PowerPoint-Praesentation zum Thema Brand Management (Ordner Praesentation/) plus Recherche- und Arbeitsmaterial (Ordner Material/).
+
+## Ordnerstruktur
+- Praesentation/ - die gemeinsame PowerPoint (Hauptdatei: Brand-Management.pptx) und Folienabschnitte
+- Material/luisa-s/, Material/luisa-g/, Material/marcia/ - eigene Dateien (Recherche, Notizen, Bilder, Quellen). Jede legt nur im eigenen Unterordner ab.
+- Material/gemeinsam/ - Dateien, die alle nutzen (Logos, Vorlagen, Quellenliste)
+
+## Setup (einmalig pro Person)
+1. GitHub-Einladung annehmen (E-Mail oder https://github.com/luisasxphie/Brand-Management/invitations)
+2. Git installieren und anmelden (am einfachsten: GitHub Desktop oder gh auth login)
+3. Repo klonen: git clone https://github.com/luisasxphie/Brand-Management.git
+4. Claude Code im Repo-Ordner starten. Diese CLAUDE.md wird automatisch gelesen.
+5. Einmalig: git config --global user.name "Dein Name" und git config --global user.email "deine@mail.de"
+
+## Arbeitsablauf (Git)
+- Nie direkt auf main arbeiten. Fuer jede Aufgabe einen eigenen Branch: git checkout -b vorname/kurze-beschreibung
+- Vor dem Start immer: git pull origin main
+- Kleine, oft gespeicherte Commits mit klarer Nachricht (z. B. "Recherche Markenpositionierung ergaenzt")
+- Branch pushen und auf GitHub einen Pull Request nach main oeffnen. Mindestens eine andere Person schaut kurz drueber, dann mergen.
+- Eigene Dateien in Material/<eigener-Ordner>/ koennen ohne Review direkt per Pull Request oder, wenn alle einverstanden sind, direkt gepusht werden.
+
+## Gemeinsame PowerPoint (wichtig)
+PowerPoint-Dateien sind Binaerdateien. Git kann zwei gleichzeitige Aenderungen nicht zusammenfuehren, es entsteht ein Konflikt und eine Version geht verloren.
+- Es bearbeitet immer nur EINE Person die Hauptdatei. Vorher kurz in der Gruppe Bescheid sagen ("ich nehme die Folien jetzt").
+- Aktuellen Stand erst holen (git pull), dann bearbeiten, danach sofort committen und pushen, damit die naechste Person die neue Version hat.
+- Alternative bei paralleler Arbeit: pro Person oder Abschnitt eine eigene Datei, z. B. Praesentation/abschnitte/01-einleitung-luisa-s.pptx. Am Ende fuegt eine Person alles in Brand-Management.pptx zusammen (PowerPoint: Folien wiederverwenden).
+- Bei einem Konflikt nie blind eine Seite ueberschreiben, sondern beide Versionen als Dateien sichern und gemeinsam entscheiden.
+
+## Regeln fuer Claude Code
+- Vor Aenderungen git status und git pull pruefen.
+- Nicht auf main committen oder pushen, ausser die Nutzerin sagt es ausdruecklich.
+- Keine Dateien anderer Personen in Material/ ueberschreiben oder loeschen.
+- Keine Passwoerter, Tokens oder persoenliche Daten ins Repo schreiben.
+- Grosse Dateien (ueber 50 MB) nicht committen, vorher nachfragen.
+- Antworten und Texte auf Deutsch, sachlich und kurz.
