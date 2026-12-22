@@ -1,17 +1,19 @@
 /* Gemeinsames Design aller Folien. Änderungen hier wirken auf alle Folien: vorher im Team abstimmen.
    Stil: angelehnt an das Corporate Design der TH Köln (Rot-Violett-Verlauf), Aufbau wie ein Beratungsdeck
    (Aussage-Titel, Kapitel-Tracker, Kernaussage-Box, Quellenzeile).
-   Farbwerte sind angenähert: vor der finalen Fassung mit dem CD-Manual der TH Köln abgleichen. */
+   Farbwerte aus dem Stylesheet von th-koeln.de (Stand 22.12.2026): Rot #c81e0f, Orange #ea5a00, Magenta #b43092.
+   Schrift der Website: Myriad Pro Semi Condensed (Lizenzschrift), Ersatz Arial. */
 :root{
-  --rot:#e2001a;        /* TH-Rot (Akzent, angenähert) */
-  --magenta:#c4007a;    /* Verlauf Mitte (angenähert) */
-  --violett:#6c2a86;    /* Verlauf Ende (angenähert) */
-  --verlauf:linear-gradient(90deg,var(--rot),var(--magenta) 55%,var(--violett));
+  --rot:#c81e0f;        /* TH-Rot (th-koeln.de) */
+  --orange:#ea5a00;     /* TH-Orange (th-koeln.de) */
+  --magenta:#b43092;    /* TH-Magenta (th-koeln.de) */
+  --violett:#b43092;    /* Altname: Hauptakzent für Balken, Karten, Hervorhebungen */
+  --verlauf:linear-gradient(90deg,var(--orange),var(--rot) 45%,var(--magenta));
   --text:#1d1d1b;--grau:#6f6f6e;--linie:#d9d9d9;--hell:#f4f4f4;
   --uzk:#8c96a0;        /* Vergleichsmarke Uni Köln: neutrales Grau */
   --blau:var(--violett) /* Altname, damit ältere Folien weiter funktionieren */
 }
-.slide{width:1280px;height:720px;box-sizing:border-box;padding:64px 64px 64px;background:#fff;color:var(--text);font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.slide{width:1280px;height:720px;box-sizing:border-box;padding:64px 64px 64px;background:#fff;color:var(--text);font-family:"Myriad Pro SemiCondensed","Myriad Pro",Arial,Helvetica,sans-serif;display:flex;flex-direction:column;position:relative;overflow:hidden}
 /* Verlaufsleiste oben */
 .slide::before{content:"";position:absolute;left:0;top:0;right:0;height:8px;background:var(--verlauf)}
 /* Fußzeile */
@@ -55,12 +57,12 @@
 .slide .kernaussage strong{color:#fff}
 
 /* Platzhalter: Inhalt fehlt noch */
-.slide .platzhalter{border:2px dashed var(--magenta);background:#fdf2f8;color:var(--magenta);padding:14px 18px;font-size:17px;line-height:1.35}
+.slide .platzhalter{border:2px dashed var(--magenta);background:#f8eaf4;color:var(--magenta);padding:14px 18px;font-size:17px;line-height:1.35}
 .slide .platzhalter b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
 .slide .tag{display:inline-block;font-size:13px;font-weight:bold;padding:3px 9px;margin-right:6px;background:var(--hell);color:var(--grau);vertical-align:middle}
 .slide .tag.ja{background:var(--violett);color:#fff}
 .slide .tag.nein{background:var(--linie);color:var(--text)}
-.slide .tag.tendenz{background:#fdf2f8;color:var(--magenta);border:1px solid var(--magenta)}
+.slide .tag.tendenz{background:#f8eaf4;color:var(--magenta);border:1px solid var(--magenta)}
 .slide .tag.entwurf{background:#fff;color:var(--magenta);border:1px dashed var(--magenta)}
 
 /* Tabellen */
@@ -68,7 +70,7 @@
 .slide th,.slide td{border-bottom:1px solid var(--linie);padding:8px 10px;text-align:left;vertical-align:top}
 .slide th{border-bottom:2px solid var(--text);font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--grau)}
 .slide td.z,.slide th.z{text-align:right;white-space:nowrap}
-.slide tr.hervor td{background:#fdf2f8}
+.slide tr.hervor td{background:#f8eaf4}
 
 /* Balkendiagramm (reines HTML/CSS, Breite = Mittelwert/5) */
 .slide .balken{display:grid;grid-template-columns:230px 1fr;gap:8px 16px;align-items:center;font-size:16px}
