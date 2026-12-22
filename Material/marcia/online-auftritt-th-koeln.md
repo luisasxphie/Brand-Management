@@ -57,3 +57,9 @@ Die Startseite verlinkt Facebook, Instagram, LinkedIn und YouTube. [geprüft]
 - Der Praxisbezug, den Studierende in unserer Umfrage als größten Vorteil nennen, steht in der Selbstdarstellung nicht im Vordergrund. Er steckt in „Employability“, Transfer und „Relevanz“. Das ist eine mögliche Lücke zwischen Innen- und Außensicht (Folie 20).
 - Die Studierendenzahlen sinken (−12,5 % seit WiSe 22/23), während die Uni Köln Exzellenzuniversität wird. Das unterstreicht, wie dringend der Markenauftrag ist.
 - Social Media: Die Kanäle zielen eher auf Fach- und Wissenschaftsöffentlichkeit (LinkedIn, Facebook). Für die Kernzielgruppe (17–25 Jahre) fehlt ein Kurzvideo-Kanal wie TikTok.
+
+## Lokale Kopien der Quellen (Material/marcia/quellen/)
+Unverändert heruntergeladen von th-koeln.de am 22.12.2026:
+- `TH-Koeln_Hochschulentwicklungsplan-2030.pdf`: https://www.th-koeln.de/mam/downloads/deutsch/hochschule/profil/hochschulentwicklungsplan2030.pdf
+- `TH-Koeln_Jahresbericht-2025.pdf`: https://www.th-koeln.de/mam/bilder/hochschule/aktuelles/nachrichten/2026/jahresbericht2025.pdf
+- `TH-Koeln_Social-Media-Guideline_Amtl-Mitteilung-03-2023.pdf`: https://www.th-koeln.de/mam/downloads/deutsch/hochschule/amtlichemitteilungen/amtliche_mitteilung_03_2023.pdf
