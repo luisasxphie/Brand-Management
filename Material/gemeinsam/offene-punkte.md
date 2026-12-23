@@ -1,6 +1,6 @@
 # Offene Punkte zum Deck (Stand 23.12.2026)
 
-## Notizen vom Team, aus den Folien hierher verschoben
+## Notizen vom Team (die Notizen von LG stehen außerdem wieder auf den Folien)
 Foliennummern und Dateinamen beziehen sich auf den Stand vor der Überarbeitung (Commit bc1a1ad).
 
 - **04-executive-summary.html:** Notiz ans Team LG: Findet ihr, das macht Sinn, hier die Ergebnisse der Hypothesen darzustellen, wenn die quasi noch gar nicht erklärt wurden?
