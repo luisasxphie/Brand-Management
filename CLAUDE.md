@@ -32,7 +32,7 @@ Gemeinsame Praesentation (HTML-Deck, am Ende PowerPoint) zum Thema Brand Managem
 Wir bauen die Präsentation als klickbare HTML-Folien. Erst ganz am Ende wandelt das Team sie selbst in eine PowerPoint um. Bis dahin geht es nur um Inhalt.
 - Eine Folie = eine Datei `Praesentation/folien/NN-name.html` (NN = Reihenfolge, z. B. `03-methodik.html`). Inhalt ist genau ein `<section class="slide" data-titel="...">`. Beispiele: `01-titel.html`, `02-ausgangslage.html`.
 - Gemeinsames Design: `Praesentation/folien/_design.css`. Nur nach Absprache ändern. Keine eigenen Schriften/Farben pro Folie, kein JavaScript, keine Animationen, damit die spätere PowerPoint-Umwandlung sauber klappt.
-- Bilder und Grafiken nach `Praesentation/assets/`, relativ einbinden (`../assets/name.png`). Pro Folie wenig Text (laut Vorlesung: Layout einheitlich, Quellen angeben).
+- Bilder und Grafiken nach `Praesentation/assets/`, einbinden als `assets/name.png` (ohne `../`, weil die Folien in Seiten unter `Praesentation/` geladen werden). Pro Folie wenig Text (laut Vorlesung: Layout einheitlich, Quellen angeben).
 - Ansehen: `python3 Praesentation/bauen.py` baut `Praesentation/deck.html` (nicht im Repo) und öffnet es. Pfeiltasten/Klick = blättern, O = Übersicht, F = Vollbild.
 - Neue Folie dazwischen: Dateinamen so wählen, dass die Reihenfolge stimmt (bei Bedarf umnummerieren, nur nach Absprache).
 - Wer eine Folie bearbeitet, ändert nur die Datei dieser Folie. Keine Folien anderer ohne Absprache umschreiben.
