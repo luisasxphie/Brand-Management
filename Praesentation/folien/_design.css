@@ -258,3 +258,72 @@
 .slide .quelle{bottom:42px}
 .slide ul.quellen li{font-size:15.5px;line-height:1.32;margin-bottom:7px;break-inside:avoid}
 .slide ul.quellen.lit li{font-size:16.5px;margin-bottom:10px}
+
+/* === Ergebnisdarstellung im McKinsey-Stil (30.12.) ===========================
+   Prinzipien: viel Weiß, Aussage-Titel, keine Füllflächen, feine Haarlinien,
+   eine Akzentfarbe (TH-Rot) plus Grau, direkte Datenbeschriftung,
+   „Quelle:“-Zeile unten links. Farben und Schrift bleiben TH-Köln-CD. */
+:root{--tinte:#1d1d1b;--haar:#cfcfcd;--zart:#ececea;--grau2:#767674}
+.slide{padding:52px 72px 90px}
+.slide::before{height:5px}
+/* Tracker oben: klein, grau, Kapitel in Rot */
+.slide .kicker{font-size:12px;letter-spacing:.14em;color:var(--rot);margin-bottom:14px;font-weight:bold}
+.slide .kicker span{color:var(--grau2);font-weight:normal}
+/* Aussage-Titel: groß, schwarz, ohne Zierlinie, Haarlinie darunter */
+.slide h2{font-size:30px;line-height:1.2;letter-spacing:-.01em;font-weight:bold;color:var(--tinte);margin:0 0 26px;padding-bottom:18px;border-bottom:1px solid var(--haar);max-width:none}
+.slide h2::after{display:none}
+.slide.dunkel h2{border-bottom-color:#4a4a48}
+/* Zwischenüberschriften wie Exhibit-Titel: schwarz, fett; Farbe nur als Marke */
+.slide h3{font-size:17px;color:var(--tinte);letter-spacing:.01em;margin-bottom:8px;padding-top:10px;border-top:2px solid var(--tinte)}
+.slide.dunkel h3{border-top:0;padding-top:0}
+.slide strong{color:var(--rot)}
+/* Aufzählungen: kurzer Strich statt Punkt */
+.slide ul li{padding-left:20px}
+.slide ul li::before{width:9px;height:2px;top:.7em;border-radius:0;background:var(--rot)}
+/* Karten: keine grauen Flächen mehr, Spalten durch Linie oben getrennt */
+.slide .karte,.slide .karte.rotrand{background:none;border-top:0;padding:0 4px 0 0}
+.slide .karte h3{color:var(--tinte);border-top:2px solid var(--tinte)}
+.slide .karte.rotrand h3{border-top-color:var(--rot)}
+.slide .karte p,.slide .karte li{font-size:18px}
+/* Kennzahlen: große Zahl in TH-Rot über Haarlinie */
+.slide .kpi{border-left:0;border-top:1px solid var(--haar);padding:12px 0 0}
+.slide .kpi b{font-size:50px;font-weight:bold;color:var(--rot);letter-spacing:-.02em}
+.slide .kpi span{font-size:14px;color:var(--grau2)}
+/* Kernaussage: ruhige Takeaway-Zeile mit roter Kante, keine dunkle Fläche */
+.slide .kernaussage{background:#f4f4f3;color:var(--tinte);border-left:5px solid var(--rot);padding:14px 24px;font-size:19px;font-weight:bold;line-height:1.38}
+.slide .kernaussage strong{color:var(--rot)}
+.slide.dunkel .kernaussage{background:#2c2c2a;color:#fff}
+/* Tabellen: nur Haarlinien, Kopf in Schwarz */
+.slide th{color:var(--tinte);font-weight:bold;font-size:12px;letter-spacing:.06em;border-bottom:1.5px solid var(--tinte)}
+.slide th,.slide td{border-bottom-color:var(--zart)}
+.slide tr:last-child td{border-bottom:1px solid var(--haar)}
+.slide tr.hervor td{background:none;font-weight:bold}
+.slide tr.hervor td:first-child{box-shadow:inset 4px 0 0 var(--rot)}
+/* Tags: dezent, nur „bestätigt“ in Rot gefüllt */
+.slide .tag{border-radius:2px;background:none;border:1px solid var(--haar);color:var(--grau2);font-weight:bold}
+.slide .tag.ja{background:var(--rot);border-color:var(--rot);color:#fff}
+.slide .tag.nein{background:none;color:var(--grau2)}
+.slide .tag.tendenz{background:none;border-color:var(--rot);color:var(--rot)}
+.slide .tag.entwurf{background:none;border:1px dashed var(--grau2);color:var(--grau2)}
+/* Balken: TH in Rot, Uni Köln in Hellgrau, Werte direkt am Balken */
+.slide .balken .b{background:var(--rot);border-radius:0}
+.slide .balken .b.uzk{background:#b9b9b7;color:var(--tinte)}
+.slide .legende i{background:var(--rot)}.slide .legende i.uzk{background:#b9b9b7}
+/* Prozess: aktive Schritte Rot, Rest Hellgrau */
+.slide .prozess div.an,.slide .prozess div.an:first-child{background:var(--rot)}
+.slide .fluss div{background:none;border-bottom:0;border-top:2px solid var(--tinte);padding:12px 4px 0}
+.slide .fluss div b{color:var(--rot)}
+/* Agenda und Persona: weiß mit Linien */
+.slide .station{background:#fff;border-top:2px solid var(--tinte)}
+.slide .station.an{background:var(--rot);border-top-color:var(--rot)}
+.slide .persona{background:#f4f4f3}
+/* Anmerkungen sachlich statt handschriftlich */
+.slide .notiz{font-family:inherit;transform:none;color:var(--tinte);font-size:16px;font-weight:bold;border-left:3px solid var(--rot);padding-left:12px}
+.slide .kringel{transform:none;border:2px solid var(--rot);border-radius:12px;padding:0 7px}
+.slide .kreis{background:var(--rot);border-radius:50%}
+/* Quellenzeile mit „Quelle:“ wie in Exhibits */
+.slide .quelle{font-size:11.5px;color:var(--grau2)}
+.slide:not([data-titel^="Quellen"]) .quelle::before{content:"Quelle: ";font-weight:bold;color:var(--tinte)}
+.slide.dunkel .quelle::before{color:#d0d0ce}
+/* Fußzeile */
+.slide::after{border-top:1px solid var(--haar);color:var(--grau2)}
