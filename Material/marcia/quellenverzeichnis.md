@@ -21,6 +21,8 @@ Hinweis: Im Gruppenkonzept stand „Bruggmeier/Fischer/Wigger“. Laut Paper hei
 - idw – Informationsdienst Wissenschaft. (2026, 2. November). *Meldung der TH Köln zum Forschungs- und Transferzentrum Erftstadt*. https://idw-online.de/de/news880064
 - Land NRW. (2026, 30. April). *Neuer Grundstein für die Zukunft der TH Köln*. https://www.land.nrw/pressemitteilung/neuer-grundstein-fuer-die-zukunft-der-th-koeln
 - Studis Online. (2023). *WiWo-Hochschulranking 2023*. https://www.studis-online.de (genaue URL ergänzen)
+- Studis Online. (2024). *Uni-Ranking 2024 der Wirtschaftswoche*. https://www.studis-online.de/Studieren/art-3010-wiwo-uniranking-2024.php (483 befragte Personaler; Top 3 BWL Uni)
+- WiWi-TReFF. (2024, 13. Juni). *WiWo Hochschulranking 2024* [Forumsbeitrag mit Ergebnislisten]. https://www.wiwi-treff.de/Hochschulranking/WiWo-Hochschulranking-2024/Diskussion-116362 (BWL FH: TH Köln Platz 10, 9,3%; BWL Uni: Uni Köln Platz 7, 17,1%; Abruf 30.12.2026)
 - TH Köln. (2015). *Hochschulranking der WirtschaftsWoche: BWL-Studierende der Fachhochschule Köln besonders begehrt*. https://www.th-koeln.de/hochschule/hochschulranking-der-wirtschaftswoche-bwl-studierende-der-fachhochschule-koeln-besonders-begehrt_24065.php
 - TH Köln. (2018). *Hochschulentwicklungsplan 2030*. https://www.th-koeln.de/mam/downloads/deutsch/hochschule/profil/hochschulentwicklungsplan2030.pdf
 - TH Köln. (2023). *Social-Media-Guideline* (Amtliche Mitteilung 03/2023). https://www.th-koeln.de/mam/downloads/deutsch/hochschule/amtlichemitteilungen/amtliche_mitteilung_03_2023.pdf
