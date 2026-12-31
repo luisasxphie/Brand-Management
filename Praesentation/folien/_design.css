@@ -441,3 +441,97 @@
 .slide .porter .p1{top:86px}.slide .porter .p4{top:236px}.slide .porter .p2,.slide .porter .p3{top:160px}
 .slide.akzent .schritte b{color:#fff}
 .slide .blasen{margin-top:12px;height:458px}
+
+/* === Eigenes Deck-Design (31.12.) ============================================
+   Leitfarbe TH-Magenta, zarte Rosé- und warme Grauflächen, runde Ecken,
+   Kapitel-Band am linken Rand, auslaufende Verläufe auf Trennfolien.
+   Rot steht nur noch für Negatives (Lücke, Schwäche, Nachteil).
+   Nur Darstellung, kein Inhalt. Zum Zurücknehmen diesen Block löschen. */
+:root{
+  --rose:#f8e6f3;--warm:#f5f2f1;--tinte:#332b2e;--text:#332b2e;--grau2:#74696d;--haar:#ddd4d7;--zart:#ece5e7;
+  --nacht:#2e2529;
+  --verlauf:linear-gradient(125deg,#b43092,#c81e0f 65%,#ea5a00);
+  --verlauf-weit:linear-gradient(125deg,#a32a85 0%,#c2284f 42%,#e8663a 74%,#fbd3bb 100%)
+}
+/* Kopf: Kapitel als Band, das vom linken Rand kommt; Titel ohne Linie */
+.slide .kicker{align-self:flex-start;margin:0 0 14px -72px;padding:7px 20px 7px 72px;background:var(--magenta);color:#fff;border-radius:0 6px 6px 0;line-height:1.2}
+.slide .kicker span{color:#fff;opacity:.85}
+.slide h2{border-bottom:0;padding-bottom:0;margin-bottom:22px}
+.slide .reiter span.an{color:var(--magenta);box-shadow:inset 0 -3px 0 var(--magenta)}
+.slide .schritte{top:66px}
+.slide .schritte span{background:var(--rose);border-radius:9px}
+.slide .schritte span.an{background:var(--magenta)}
+/* Zwischenüberschriften als zarte Leiste */
+.slide h3{border-top:0;background:var(--rose);color:var(--magenta);border-radius:5px;padding:6px 12px;margin-bottom:10px}
+.slide.dunkel h3{background:none;padding:0;font-size:19px}
+.slide strong{color:var(--magenta)}
+.slide ul li::before{width:7px;height:7px;top:.55em;border-radius:1px;background:var(--magenta)}
+/* Karten und Kennzahlen: warme, runde Flächen */
+.slide .karte,.slide .karte.rotrand{background:var(--warm);border-radius:10px;padding:16px 20px 12px}
+.slide .karte h3,.slide .karte.rotrand h3{border-top:0;background:none;padding:0;color:var(--magenta);font-size:18px}
+.slide .kpi{border-top:0;background:var(--warm);border-radius:10px;padding:12px 18px 14px}
+.slide .kpi b{color:var(--magenta);font-size:46px}
+.slide .fluss div{border-top:0;background:var(--warm);border-radius:10px;padding:14px 16px}
+.slide .fluss div b{color:var(--magenta)}
+/* Kernaussage: runde Roséfläche mit Ausrufezeichen */
+.slide .kernaussage{position:relative;background:var(--rose);color:#8f2374;border-left:0;border-radius:10px;padding:14px 24px 14px 66px}
+.slide .kernaussage::before{content:"!";position:absolute;left:20px;top:50%;width:30px;height:30px;margin-top:-15px;border-radius:50%;background:var(--magenta);color:#fff;font-size:20px;line-height:30px;text-align:center}
+/* Tabellen: Kopf als Leiste, Hervorhebung als Fläche */
+.slide th{background:var(--rose);border-bottom:0;color:#8f2374;padding-top:8px}
+.slide th:first-child{border-radius:5px 0 0 5px}.slide th:last-child{border-radius:0 5px 5px 0}
+.slide tr.hervor td{background:var(--warm)}
+.slide tr.hervor td:first-child{box-shadow:inset 4px 0 0 var(--magenta)}
+/* Tags: Magenta = positiv, Rot = negativ, Grau = neutral */
+.slide .tag{border-radius:20px}
+.slide .tag.ja{background:var(--magenta);border-color:var(--magenta)}
+.slide .tag.tendenz{border-color:var(--magenta);color:var(--magenta)}
+/* Diagramme und Anmerkungen */
+.slide .balken .b,.slide .legende i{background:var(--magenta)}
+.slide .balken .b{border-radius:0 5px 5px 0}
+.slide .balken .b.uzk,.slide .legende i.uzk{background:#c3babd}
+.slide .kringel{border-color:var(--magenta)}
+.slide .kreis{background:var(--magenta)}
+.slide .notiz{border-left:0;background:var(--warm);border-radius:10px;padding:12px 14px;margin-bottom:12px}
+.slide .kf-zahl b,.slide .kf-ring i,.slide.kern h2{color:var(--magenta)}
+.slide .kf-ring i{background:radial-gradient(#fff 58%,transparent 59%),conic-gradient(var(--magenta) calc(var(--p)*1%),var(--rose) 0)}
+.slide .platzhalter,.slide .bogen{border-radius:8px}
+.slide .rad5 .kern{background:var(--nacht)}
+.slide .rad5 .fokus{box-shadow:0 10px 24px rgba(180,48,146,.25)}
+.slide .rad5 .feld:not(.fokus){background:var(--warm)}
+/* Agenda: Nummer auf runder Fläche */
+.slide .station,.slide .station.an{background:var(--warm);border-radius:10px;padding:16px 16px 16px 92px;min-height:128px}
+.slide .station i,.slide .station.an i{left:14px;top:18px;font-size:54px;color:var(--magenta)}
+.slide .station.an{background:var(--rose)}
+.slide .station b{margin-top:0;font-size:20px}.slide .station.an b{color:var(--magenta)}
+/* Trennfolien: weiter Verlauf, Untertitel auf weißem Streifen */
+.slide.trenner{background:var(--verlauf-weit)}
+.slide.trenner .trenner-unter{align-self:flex-start;background:#fff;color:var(--magenta);opacity:1;font-weight:bold;padding:6px 16px}
+.slide.trenner.mit-schema .trenner-unter{font-size:19px}
+.slide.trenner .trenner-nr{color:rgba(255,255,255,.3)}
+.slide .schema-feld{border-radius:12px}
+.slide .schema-feld p{color:var(--magenta)}
+.slide.trenner::after,.slide.trenner .nr{color:var(--tinte)}
+/* Maßnahmen: weiße Karten auf Verlauf */
+.slide.akzent{background:var(--verlauf-weit)}
+.slide.akzent .kicker{background:#fff;color:var(--magenta)}.slide.akzent .kicker span{color:var(--magenta)}
+.slide.akzent .karte,.slide.akzent .karte.rotrand{background:#fff}
+.slide.akzent .karte h3,.slide.akzent .karte.rotrand h3{color:var(--magenta)}
+.slide.akzent .karte p{color:var(--tinte)}
+.slide.akzent .kernaussage{color:#8f2374}
+.slide.akzent::after,.slide.akzent .nr{color:var(--tinte)}
+/* Dunkle Folien und Titel: warmes Dunkel statt Schwarz */
+.slide.dunkel,.slide.dunkel .reiter,.slide.versus,.slide.versus .band{background:var(--nacht)}
+.slide.dunkel .reiter span.an{color:#fff;box-shadow:inset 0 -3px 0 var(--magenta)}
+.slide .marker{background:linear-gradient(transparent 62%,rgba(180,48,146,.7) 62%)}
+.slide.versus .th{background:var(--verlauf)}
+.slide.versus .uni{background:#5d5458}
+.slide.versus .vs{background:var(--nacht)}
+.slide.versus h1{margin-bottom:16px}
+.slide.versus .band h1+p{display:inline-block;background:#fff;color:var(--magenta);font-weight:bold;padding:7px 18px;margin-bottom:16px}
+/* Feinheiten: Abstand über der Kernaussage, Steuerrad und Zitatquellen in Magenta */
+.slide .fuellen{margin-bottom:18px}
+.slide .vier+.kernaussage{margin-top:auto}
+.slide .karte{padding-bottom:10px}
+.slide .rad5 .fokus{background:linear-gradient(125deg,#a32a85,#b43092 55%,#d0405a)}
+.slide .rot{color:var(--magenta)}
+.slide .kraft.mitte{border-color:var(--magenta)}.slide .kraft:not(.mitte){border-radius:10px}
