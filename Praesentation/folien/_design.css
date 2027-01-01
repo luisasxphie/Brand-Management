@@ -341,7 +341,7 @@
 .slide.dunkel .reiter span{border-left-color:#3a3a38;color:#8a8a88}
 .slide.dunkel .reiter span.an{color:#fff;box-shadow:inset 0 -3px 0 var(--orange)}
 /* Fußzeile: links Hinweis, rechts „Titel | Seite“ */
-.slide::after{content:"TH Köln · Markenanalyse Brand Management 2026  |";text-align:right;padding-right:30px;text-transform:none;letter-spacing:.02em;font-size:12px}
+.slide::after{content:"TH Köln · Markenanalyse Brand Management 2026/27  |";text-align:right;padding-right:30px;text-transform:none;letter-spacing:.02em;font-size:12px}
 .slide .nr{bottom:18px;font-size:12px}
 /* Inhaltsseite wie „Contents“: große Nummern, keine Kästen, keine Icons */
 .slide[data-titel="Agenda"] h2{font-size:56px;border-bottom:0;padding-bottom:0;margin-bottom:34px;background:var(--verlauf);-webkit-background-clip:text;background-clip:text;color:transparent;width:max-content;max-width:100%}
@@ -554,7 +554,7 @@
 .slide .name-platz{position:absolute;right:72px;bottom:42px;margin:0;font-size:12px;line-height:1;padding:6px 12px;border:1.5px dashed var(--magenta);border-radius:20px;color:var(--magenta);background:#fff;font-weight:bold}
 .slide .name-platz span{font-weight:normal;color:var(--grau2)}
 .slide.dunkel .name-platz,.slide.akzent .name-platz{background:#fff}
-.slide::after{content:"TH Köln · Markenanalyse Brand Management 2026  |"}
+.slide::after{content:"TH Köln · Markenanalyse Brand Management 2026/27  |"}
 /* Große Zeichen im Whitepaper-Stil, im TH-Verlauf */
 .slide .zeichen-zitat,.slide .zeichen-frage,.slide .zeichen-ausruf{font-style:normal;font-weight:bold;line-height:.8;background:linear-gradient(160deg,#b43092,#c81e0f 60%,#ea5a00);-webkit-background-clip:text;background-clip:text;color:transparent}
 /* Einstieg (Forschungsfrage) */
