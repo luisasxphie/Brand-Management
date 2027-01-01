@@ -625,3 +625,50 @@
 .slide.schluss-wp .wp-team{position:absolute;left:96px;bottom:56px;text-align:left;color:#fff}
 .slide.schluss-wp .wp-team span{color:#fff}
 .slide .quelle{font-size:11px;right:250px;line-height:1.3}.slide ul.quellen li{font-size:14.5px;margin-bottom:5px}
+
+/* === Typografie-System (01.01.2027) ==========================================
+   Eine Schrift (Arial), feste Stufen je Textart. Gilt für alle Folien.
+   Titelfolie 74 · Trenner 60 · Folientitel 30 · Leitaussage 30 · Kennzahl 44
+   Zwischenüberschrift 18 · Fließtext 18 · kompakter Text 16 · Beschriftung 14
+   Kapitel-Band 13 · Tabellenkopf 12 · Fußnote/Quelle 11 */
+:root{--schrift:Arial,"Helvetica Neue",Helvetica,sans-serif}
+.slide,.slide *{font-family:var(--schrift)!important}
+/* Titel */
+.slide.titel-wp h1,.slide.schluss-wp h1{font-size:74px!important;line-height:1.05;letter-spacing:-.01em}
+.slide.trenner h1,.slide.trenner.mit-schema h1{font-size:60px!important;line-height:1.05;letter-spacing:-.01em}
+.slide h2,.slide.kern h2{font-size:30px!important;line-height:1.2;font-weight:bold;color:var(--tinte)!important;background:none!important;-webkit-text-fill-color:currentColor!important;letter-spacing:0}
+.slide.akzent h2{color:#fff!important}
+/* Kapitel-Band und Untertitel */
+.slide .kicker,.slide .wp-label{font-size:13px!important;letter-spacing:.08em}
+.slide .wp-label{font-size:13px!important;text-transform:uppercase}
+.slide .trenner-unter,.slide .wp-unter span,.slide .wp-band{font-size:20px!important}
+/* Zwischenüberschriften: immer 18, fett, Magenta */
+.slide h3,.slide .karte h3,.slide .karte.rotrand h3,.slide .saeule h3{font-size:18px!important;font-weight:bold;color:var(--magenta)!important;line-height:1.25}
+.slide.akzent .karte h3{color:var(--magenta)!important}
+/* Leitaussagen (Forschungsfrage, Antwort im Fazit) */
+.slide .intro-text,.slide .fazit-antwort,.slide p.gross{font-size:30px!important;line-height:1.25}
+.slide .intro-label,.slide .schema-feld p{font-size:14px!important}
+/* Fließtext 18 */
+.slide p,.slide li,.slide ul li,.slide .unter{font-size:18px!important;line-height:1.4}
+.slide .kernaussage{font-size:18px!important;line-height:1.35}
+/* Kompakter Text 16: Karten, Tabellen, dichte Listen, Kästen */
+.slide .karte p,.slide .karte li,.slide .klein li,.slide ul.klein li,.slide td,.slide .kriterium li,.slide .kriterium .kasten li,.slide .saeule li,.slide .fragen-liste p,.slide .notiz,.slide .platzhalter,.slide .fluss div,.slide .station,.slide .station b,.slide .kraft b,.slide .balken,.slide .balken *,.slide .rad5 .feld,.slide .rad5 .feld *,.slide ul.quellen li,.slide .kf-spalte p,.slide .kf-spalte span{font-size:16px!important;line-height:1.35}
+.slide .station b{font-size:18px!important}
+/* Beschriftung 14: Legenden, Kennzahl-Texte, Tags, kleine Zusätze */
+.slide .kpi span,.slide .setup-punkt span,.slide .kf-zahl span,.slide .legende,.slide .legende *,.slide .tag,.slide .fragen-liste span,.slide .kraft span,.slide .blase,.slide .blase *,.slide .station span,.slide .wp-duell i,.slide .name-platz,.slide .name-platz span,.slide .schritte,.slide .schritte *{font-size:14px!important;line-height:1.3}
+.slide .tag,.slide .schritte,.slide .schritte *{font-size:12px!important}
+.slide .name-platz,.slide .name-platz span{font-size:12px!important}
+/* Kennzahlen */
+.slide .kpi b,.slide .setup-punkt b,.slide .kf-zahl b{font-size:44px!important;line-height:1.05}
+.slide .station i{font-size:44px!important}
+/* Tabellenkopf und Fußnote */
+.slide th{font-size:12px!important}
+.slide .quelle,.slide .quelle *{font-size:11px!important;line-height:1.3;color:var(--grau2)}
+.slide.akzent .quelle,.slide.akzent .quelle *{color:rgba(255,255,255,.9)}
+/* Literaturverzeichnis: eigene Textart, 14 auf beiden Quellenfolien */
+.slide ul.quellen li{font-size:14px!important;line-height:1.35;margin-bottom:5px}
+.slide .quellen~p:not(.quelle):not(.name-platz){font-size:14px!important}
+.slide p.quelle{font-size:11px!important}
+/* Tabellen etwas kompakter, damit 16 pt auch auf dichten Folien passt */
+.slide td{padding-top:6px;padding-bottom:6px}
+.slide .kf-zahl,.slide .kf-ring{grid-template-columns:184px 1fr;gap:10px}
