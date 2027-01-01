@@ -535,3 +535,93 @@
 .slide .rad5 .fokus{background:linear-gradient(125deg,#a32a85,#b43092 55%,#d0405a)}
 .slide .rot{color:var(--magenta)}
 .slide .kraft.mitte{border-color:var(--magenta)}.slide .kraft:not(.mitte){border-radius:10px}
+
+/* === Aufbau nach Whitepaper-Vorbild (01.01.2027), Farben und Verläufe TH-Köln-CI ===
+   Logo oben rechts statt Reiterleiste, Kapitel als Band vom linken Rand mit Punkt,
+   Trennfolien mit Verlauf, der nach unten in Weiß ausläuft, große Zeichen (? ! ”),
+   Studien-Set-up als Kreis mit Kennzahlen, Platzhalter für Name und APA-7-Quelle. */
+.slide{padding-top:50px}
+.slide .reiter{display:none}
+.slide .logo-kopf{position:absolute;right:64px;top:16px;height:40px;width:auto;z-index:4}
+.slide .schritte{top:64px;right:72px}
+.slide .kicker{margin-top:0;font-size:13px;padding:8px 22px 8px 72px;border-radius:0}
+.slide .kicker::after{content:"."}
+.slide h2{font-size:30px;margin-top:4px}
+/* Band-Überschrift wie „Das Studien-Set-up.“ */
+.slide .wp-label{align-self:flex-start;margin:0 0 14px -72px;padding:7px 24px 7px 72px;background:var(--magenta);color:#fff;font-weight:bold;font-size:17px}
+/* Quelle und Name: feste Plätze unten */
+.slide .quelle{left:72px;right:300px;max-width:none;bottom:44px}
+.slide .name-platz{position:absolute;right:72px;bottom:42px;margin:0;font-size:12px;line-height:1;padding:6px 12px;border:1.5px dashed var(--magenta);border-radius:20px;color:var(--magenta);background:#fff;font-weight:bold}
+.slide .name-platz span{font-weight:normal;color:var(--grau2)}
+.slide.dunkel .name-platz,.slide.akzent .name-platz{background:#fff}
+.slide::after{content:"TH Köln · Markenanalyse Brand Management 2026  |"}
+/* Große Zeichen im Whitepaper-Stil, im TH-Verlauf */
+.slide .zeichen-zitat,.slide .zeichen-frage,.slide .zeichen-ausruf{font-style:normal;font-weight:bold;line-height:.8;background:linear-gradient(160deg,#b43092,#c81e0f 60%,#ea5a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* Einstieg (Forschungsfrage) */
+.slide.intro-wp .intro-frage{position:relative;padding:8px 190px 0 0;margin-bottom:22px}
+.slide .intro-label{margin:0 0 6px;font-size:16px;font-weight:bold;color:var(--magenta);text-transform:uppercase;letter-spacing:.1em}
+.slide.intro-wp .intro-text{font-size:40px;line-height:1.2;font-weight:bold;margin:0;color:var(--tinte)}
+.slide.intro-wp .zeichen-zitat{position:absolute;right:10px;top:-10px;font-size:260px}
+.slide.intro-wp .intro-nutzen .karte{background:var(--rose)}
+/* Hypothesen wie „Was wir wissen wollten:“ */
+.slide .fragen{display:grid;grid-template-columns:190px 1fr;gap:10px;align-items:start}
+.slide .fragen-links{text-align:center}
+.slide .fragen-links .zeichen-frage{display:block;font-size:250px;margin-top:6px}
+.slide .fragen-links p{margin:12px 0 0;font-size:18px;font-weight:bold;color:var(--magenta);line-height:1.2}
+.slide .fragen-liste{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.slide .fragen-liste li{display:grid;grid-template-columns:54px 1fr;align-items:center;margin:0;padding:0}
+.slide .fragen-liste li>b{font-size:24px;color:var(--magenta)}
+.slide .fragen-liste li>div{background:#f1efee;border-radius:8px;padding:8px 16px}
+.slide .fragen-liste p{margin:0;font-size:17px;font-weight:bold;line-height:1.3}
+.slide .fragen-liste span{display:block;font-size:13px;color:var(--grau2);margin-top:2px}
+.slide.fragen-wp .platzhalter{margin-top:10px!important;padding:7px 14px!important;font-size:13px!important}
+/* Studien-Set-up */
+.slide .setup{display:grid;grid-template-columns:170px repeat(4,1fr);align-items:center;gap:18px;background:var(--rose);margin:0 -72px 0 -72px;padding:16px 72px 16px 40px}
+.slide .setup-kreis{width:150px;height:150px;border-radius:50%;background:var(--magenta);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:bold;font-size:18px;line-height:1.25;box-shadow:0 8px 22px rgba(180,48,146,.3)}
+.slide .setup-punkt{text-align:center}
+.slide .setup-punkt b{display:block;font-size:46px;line-height:1.05;color:var(--magenta)}
+.slide .setup-punkt span{display:block;font-size:14px;font-style:italic;color:var(--grau2);line-height:1.3;margin-top:6px}
+.slide .setup-karten{margin-top:22px}
+/* Fazit mit Ausrufezeichen */
+.slide.fazit-wp{background:#fff;color:var(--tinte)}
+.slide .fazit{display:grid;grid-template-columns:130px 1fr;gap:16px;align-items:start}
+.slide .fazit .zeichen-ausruf{font-size:330px;text-align:center;margin-top:10px}
+.slide .fazit-antwort{font-size:26px;line-height:1.3;font-weight:bold;margin:0 0 18px}
+.slide .fazit .karte{background:var(--rose)}
+/* Trennfolien: Verlauf oben, läuft nach unten in Weiß aus */
+.slide.trenner{background:linear-gradient(180deg,rgba(255,255,255,0) 46%,#fff 74%),var(--verlauf-weit);padding-top:96px;justify-content:flex-start}
+.slide.trenner h1{font-size:76px;color:#fff;margin:0 0 14px}
+.slide.trenner .trenner-unter{background:#fff;color:var(--magenta)}
+.slide.trenner .trenner-nr{color:rgba(255,255,255,.35);top:60px;bottom:auto;right:64px;font-size:220px}
+.slide.trenner:not(.mit-schema){justify-content:center;padding-top:50px;background:linear-gradient(180deg,rgba(255,255,255,0) 55%,#fff 92%),var(--verlauf-weit)}
+.slide.trenner.mit-schema h1{font-size:60px}
+.slide .schema-feld{box-shadow:0 10px 30px rgba(51,43,46,.12)}
+.slide.trenner::after,.slide.trenner .nr{color:var(--grau2)}
+/* Titelseite */
+.slide.titel-wp{padding:0;background:#fff}
+.slide.titel-wp::before,.slide.titel-wp::after,.slide.schluss-wp::after,.slide.schluss-wp::before{display:none}
+.slide.titel-wp .nr,.slide.schluss-wp .nr{display:none}
+.slide .wp-oben{position:absolute;left:0;right:0;top:0;height:430px;background:linear-gradient(180deg,rgba(255,255,255,0) 70%,rgba(255,255,255,.35) 100%),var(--verlauf-weit);padding:40px 72px 0;box-sizing:border-box}
+.slide .wp-logo{display:inline-block;background:#fff;border-radius:10px;padding:10px 14px}
+.slide .wp-logo img{height:54px;display:block}
+.slide.titel-wp h1{font-size:74px;line-height:1.02;color:#fff;margin:26px 0 18px;letter-spacing:-.02em}
+.slide .wp-unter{margin:0}
+.slide .wp-unter span{background:#fff;color:var(--magenta);font-weight:bold;font-size:24px;padding:4px 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.slide .wp-band{position:absolute;right:0;top:404px;margin:0;background:#fff;color:var(--magenta);font-weight:bold;font-size:22px;padding:10px 72px 10px 28px;box-shadow:0 6px 18px rgba(51,43,46,.12)}
+.slide .wp-unten{position:absolute;left:0;right:0;bottom:0;height:290px;display:flex;align-items:center;justify-content:space-between;padding:20px 72px 0;box-sizing:border-box}
+.slide .wp-duell{display:flex;align-items:center;gap:26px}
+.slide .wp-duell>div{display:flex;flex-direction:column;align-items:center;text-align:center;width:220px}
+.slide .wp-marke{width:118px;height:118px;border-radius:50%;background:#fff;border:2px solid var(--zart);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(51,43,46,.1)}
+.slide .wp-marke img{width:84px;height:84px;object-fit:contain}
+.slide .wp-duell b{font-size:20px;margin-top:10px}
+.slide .wp-duell i{font-size:14px;color:var(--grau2)}
+.slide .wp-duell em{font-style:italic;font-weight:bold;font-size:34px;color:#fff;background:var(--magenta);width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:40px}
+.slide .wp-team{margin:0;text-align:right;font-size:17px;line-height:1.5;color:var(--tinte)}
+.slide .wp-team span{color:var(--magenta);font-weight:bold}
+/* Schlussseite */
+.slide.schluss-wp{background:var(--verlauf-weit);color:#fff;justify-content:center;padding-left:96px}
+.slide.schluss-wp .wp-logo{position:absolute;right:64px;top:40px}
+.slide.schluss-wp h1{font-size:110px;color:#fff;margin:0 0 20px;letter-spacing:-.03em}
+.slide.schluss-wp .wp-team{position:absolute;left:96px;bottom:56px;text-align:left;color:#fff}
+.slide.schluss-wp .wp-team span{color:#fff}
+.slide .quelle{font-size:11px;right:250px;line-height:1.3}.slide ul.quellen li{font-size:14.5px;margin-bottom:5px}
