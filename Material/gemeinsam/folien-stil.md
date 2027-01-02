@@ -6,7 +6,7 @@ Stand: 01.01.2027. Gilt für alle Folien in `Praesentation/folien/`. Umgesetzt i
 - **Titelfolie** `01-titel.html`: TH-Verlauf oben, großer weißer Titel, Untertitel in weißer Box, darunter TH vs. Uni Köln.
 - **Kapiteltrenner** (`class="slide trenner"`): Verlauf, der nach unten in Weiß ausläuft, große Kapitelnummer, optional Prozessschema.
 - **Inhaltsfolie**: Kapitel-Band oben links (`<p class="kicker">06 Ergebnisse <span>· Thema</span></p>`, der Punkt am Ende kommt automatisch), TH-Logo oben rechts (`<img class="logo-kopf" src="assets/logo-th.png" alt="TH Köln">`), dann der Folientitel als `<h2>` in ganzen Sätzen (Kernaussage).
-- **Besondere Seiten**: Forschungsfrage mit großem „”“, Hypothesen als „Was wir wissen wollten:“ mit „?“, Durchführung als „Das Studien-Set-up.“, Executive Summary vor den Ergebnissen, Fazit mit „!“, Schlussfolie „Vielen Dank.“
+- **Besondere Seiten**: Forschungsfrage mit großem „”“, Hypothesen als „Was wir wissen wollten:“ mit „?“, Durchführung als „Das Studien-Set-up.“, „Das Wichtigste vorab“ direkt nach der Ausgangslage (Antwort zuerst), Ergebnisse als Diagramm mit Befundkennzeichnung (belegt, Hinweis, nicht belegt), Maßnahmenplan als Tabelle, Fazit mit „!“, Schlussfolie „Vielen Dank.“
 - Die Reiterleiste `<nav class="reiter">` bleibt im HTML, wird aber ausgeblendet.
 
 ## Pflicht auf jeder inhaltlichen Folie
