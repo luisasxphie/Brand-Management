@@ -1,0 +1,28 @@
+/* Nur für die Anzeige im Browser (Zoom-Flug und Einblendungen). Nicht Teil der Folien:
+   Druck/PDF und eine spätere PowerPoint bleiben statisch. */
+@media screen{
+html,body{margin:0;height:100%;overflow:hidden;background:radial-gradient(1200px 800px at 70% 20%,#3a2433,#140f13 70%)}
+#stage{position:fixed;inset:0;overflow:hidden;cursor:pointer}
+#world{position:absolute;left:0;top:0;transform-origin:0 0}
+.wrap{position:absolute;width:1280px;height:720px;box-shadow:0 30px 90px rgba(0,0,0,.5);transition:opacity .45s;opacity:0;pointer-events:none}
+.wrap.aktiv{opacity:1;pointer-events:auto}
+body.flug .wrap,body.uebersicht .wrap{opacity:1}
+body.flug .wrap:not(.ziel){opacity:.55}
+body.uebersicht .wrap{pointer-events:auto} body.uebersicht .wrap:hover{outline:14px solid #b43092}
+.wrap.aktiv .v2>:not(.logo-kopf):not(.tracker):not(.quelle):not(.name-platz):not(.nr),.wrap.aktiv .cover>*{animation:auf .6s cubic-bezier(.2,.7,.2,1) backwards}
+.wrap.aktiv .v2>:nth-child(4){animation-delay:.08s!important}.wrap.aktiv .v2>:nth-child(5){animation-delay:.16s!important}.wrap.aktiv .v2>:nth-child(6){animation-delay:.24s!important}.wrap.aktiv .v2>:nth-child(7){animation-delay:.32s!important}
+.wrap.aktiv .v2 .massn>div,.wrap.aktiv .v2 .hz,.wrap.aktiv .v2 .hyp li,.wrap.aktiv .v2 .trio>div,.wrap.aktiv .v2 .quad>div,.wrap.aktiv .v2 .lern>div{animation:auf .55s cubic-bezier(.2,.7,.2,1) backwards}
+.wrap.aktiv :is(.massn>div,.hz,.hyp li,.trio>div,.quad>div,.lern>div):nth-child(2){animation-delay:.1s}
+.wrap.aktiv :is(.massn>div,.hz,.hyp li,.trio>div,.quad>div,.lern>div):nth-child(3){animation-delay:.2s}
+.wrap.aktiv :is(.massn>div,.hz,.hyp li,.lern>div):nth-child(4),.wrap.aktiv .quad>div:nth-child(4){animation-delay:.3s}
+.wrap.aktiv :is(.hz,.hyp li,.lern>div):nth-child(5){animation-delay:.4s}
+.wrap.aktiv :is(.hz,.hyp li,.lern>div):nth-child(6){animation-delay:.5s}
+.wrap.aktiv :is(.hz):nth-child(7){animation-delay:.6s}
+.wrap.aktiv .pbox.an,.wrap.aktiv .pzusatz.an{animation:puls .9s .35s cubic-bezier(.2,.8,.2,1) backwards}
+#hilfe{position:fixed;right:10px;bottom:6px;color:#7d6b76;font:12px sans-serif}
+#balken{position:fixed;left:0;bottom:0;height:3px;background:linear-gradient(90deg,#ea5a00,#c81e0f,#b43092);transition:width .6s}
+}
+@keyframes auf{from{opacity:0;transform:translateY(22px)}}
+@keyframes puls{from{transform:scale(.86);box-shadow:none;filter:grayscale(1) brightness(.6)}}
+@media (prefers-reduced-motion:reduce){.wrap *{animation:none!important}}
+@media print{html,body{margin:0;background:#fff} #world{transform:none!important} .wrap{position:relative!important;left:0!important;top:0!important;break-after:page;width:1280px;height:720px} #hilfe,#balken{display:none} @page{size:1280px 720px;margin:0} *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}

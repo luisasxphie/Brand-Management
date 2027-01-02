@@ -700,3 +700,211 @@
 .slide.akzent .plan-karte th{color:#8f2374}
 .slide.kern .kf-zahl,.slide.kern .kf-ring{padding:8px 0}
 .slide table.luftig td:last-child{white-space:nowrap}
+
+/* === Design 2027 (.v2): Hauptvortrag. Ruhig, große Zahlen, dunkle Wegmarken. ===
+   Alle Regeln gelten nur für Folien mit der Klasse v2; der Anhang bleibt unverändert. */
+.slide.v2{--ink:#221a20;--mag:#b43092;--mute:#6d6268;--line:#e4dde1;--soft:#f7f3f5;padding:46px 72px 82px;color:var(--ink);background:#fff}
+.slide.v2::before{height:0}
+.slide.v2::after{border-top:0;content:"TH Köln · Markenanalyse 2026/27  |";color:#9b9197}
+.slide.v2 .logo-kopf{top:28px;height:30px}
+.slide.v2 .kicker{align-self:flex-start;margin:0 0 12px;padding:0;background:none;color:var(--mag);font-size:13px!important;letter-spacing:.14em}
+.slide.v2 .kicker::after{content:""}
+.slide.v2 h2,.slide.v2.nacht h2{font-size:34px!important;line-height:1.18;max-width:1000px;margin:0 0 30px;padding:0;border:0;letter-spacing:-.015em!important;color:var(--ink)!important}
+.slide.v2 h3{background:none;border:0;border-radius:0;padding:0;margin:0 0 12px;font-size:18px!important;color:var(--mag)!important}
+.slide.v2 ul li::before{width:8px;height:2px;top:.68em;background:var(--mag)}
+.slide.v2 strong,.slide.v2 li b{color:var(--ink)}
+.slide.v2 .quelle{bottom:38px;left:72px;right:250px}
+.slide.v2 .quelle,.slide.v2 .quelle::before{color:#8d838a}
+.slide.v2 .name-platz{bottom:36px;border:0;padding:0;background:none;color:#9b9197}
+.slide.v2 .name-platz span{color:#9b9197}
+.slide.v2 .nr{bottom:14px}
+.slide.v2 .klein-grau,.slide.v2 .klein-grau *{font-size:15px!important;color:var(--mute);margin-top:14px}
+.slide.v2 .label{margin:0 0 8px;font-size:13px!important;font-weight:bold;letter-spacing:.14em;text-transform:uppercase;color:var(--mag)}
+/* Wegweiser oben */
+.slide.v2 .tracker{position:absolute;right:190px;top:34px;display:flex;gap:18px}
+.slide.v2 .tracker span{font-size:11px!important;color:#b3a9af;padding-bottom:5px;border-bottom:2px solid var(--line)}
+.slide.v2 .tracker span.an{color:var(--ink);font-weight:bold;border-color:var(--mag)}
+/* Dunkle Wegmarken */
+.slide.v2.nacht{background:radial-gradient(900px 500px at 88% -10%,#5a1f4c 0%,#221a20 70%);color:#fff}
+.slide.v2.nacht h2{color:#fff!important}
+.slide.v2.nacht .logo-kopf{background:#fff;padding:6px 8px;border-radius:6px;height:26px;top:24px}
+.slide.v2.nacht .quelle,.slide.v2.nacht .quelle::before,.slide.v2.nacht::after,.slide.v2.nacht .nr,.slide.v2.nacht .name-platz,.slide.v2.nacht .name-platz span{color:#a8979f}
+.slide.v2.nacht .tracker span{color:#8d7b85;border-color:#4a3a44}.slide.v2.nacht .tracker span.an{color:#fff;border-color:var(--mag)}
+/* Titel und Schluss */
+.slide.v2.cover{padding:56px 88px;background:radial-gradient(1000px 700px at 100% 0%,#e8663a 0%,#c2284f 24%,#8f2374 48%,#221a20 78%);color:#fff}
+.slide.v2.cover::after{display:none}.slide.v2.cover .nr{display:none}
+.slide.v2 .cover-logo{align-self:flex-start;background:#fff;border-radius:8px;padding:10px 14px}
+.slide.v2 .cover-logo img{height:42px;display:block}
+.slide.v2 .cover-art{margin:74px 0 10px;font-size:14px!important;letter-spacing:.18em;text-transform:uppercase;color:#f3cfe6}
+.slide.v2.cover h1{font-size:82px!important;line-height:1.02;letter-spacing:-.03em!important;margin:0 0 26px;color:#fff}
+.slide.v2.cover h1 em{font-style:normal;color:#ff9fd9}
+.slide.v2 .cover-unter{font-size:25px!important;color:#fff;margin:0}
+.slide.v2 .cover-fuss{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end}
+.slide.v2 .cover-fuss p{margin:0;font-size:18px!important;line-height:1.6}
+.slide.v2 .cover-fuss p span{color:#c9b6c1;font-size:15px}
+.slide.v2 .cover-duell{display:flex;align-items:center;gap:16px}
+.slide.v2 .cover-duell span{width:86px;height:86px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.slide.v2 .cover-duell img{width:60px;height:60px;object-fit:contain}
+.slide.v2 .cover-duell b{font-size:18px;font-style:italic}
+.slide.v2.schluss h1{margin-top:140px;font-size:96px!important}
+/* Prozessbild / Agenda */
+.slide.v2 .prozessbild{display:flex;align-items:stretch;gap:12px;margin-top:34px;height:340px}
+.slide.v2 .prozessbild em,.slide.v2 .pist em{align-self:center;font-style:normal;font-size:28px;color:#7d6974}
+.slide.v2 .pgruppe{display:flex;flex-direction:column;gap:10px}
+.slide.v2 .pgruppe>p{margin:0 0 4px;font-size:12px!important;letter-spacing:.14em;text-transform:uppercase;color:#a8979f;border-bottom:1px solid #4a3a44;padding-bottom:8px}
+.slide.v2 .g1{width:205px}.slide.v2 .g2{flex:1}.slide.v2 .g3{width:180px}
+.slide.v2 .g1 .pbox{flex:1}
+.slide.v2 .pist{flex:1;display:flex;gap:8px}
+.slide.v2 .pab{display:flex;flex-direction:column;gap:10px;width:200px}.slide.v2 .pab .pbox{flex:1}
+.slide.v2 .pist>.pbox{flex:1}
+.slide.v2 .g3 .pbox{flex:1}
+.slide.v2 .pbox{border:1.5px solid #55424e;border-radius:14px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:6px;color:#cdbfc7}
+.slide.v2 .pbox i{font-style:normal;font-weight:bold;font-size:30px;color:#8d7b85;line-height:1}
+.slide.v2 .pbox b{font-size:18px;line-height:1.2}
+.slide.v2 .pbox span{font-size:13px;color:#a8979f;line-height:1.3}
+.slide.v2 .pbox.an{background:linear-gradient(135deg,#b43092,#c81e0f 85%);border-color:transparent;color:#fff;box-shadow:0 16px 40px rgba(180,48,146,.45)}
+.slide.v2 .pbox.an i,.slide.v2 .pbox.an span{color:#fff}
+.slide.v2 .pbox.aus{border-style:dashed;opacity:.5}
+.slide.v2 .pzusatz{margin-top:18px;display:flex;align-items:center;gap:18px;border:1.5px solid #55424e;border-radius:14px;padding:14px 22px;color:#cdbfc7}
+.slide.v2 .pzusatz i{font-style:normal;font-size:28px;color:#8d7b85}.slide.v2 .pzusatz b{font-size:18px}.slide.v2 .pzusatz span{font-size:14px;color:#a8979f}
+.slide.v2 .pzusatz.an{background:linear-gradient(135deg,#b43092,#c81e0f 85%);border-color:transparent;color:#fff}.slide.v2 .pzusatz.an i,.slide.v2 .pzusatz.an span{color:#fff}
+.slide.v2.uebersichtsfolie .pbox:not(.aus){border-color:#b43092;color:#fff}.slide.v2.uebersichtsfolie .pbox:not(.aus) i{color:#ff9fd9}
+.slide.v2.uebersichtsfolie .pzusatz{border-color:#b43092;color:#fff}
+/* Ausgangslage */
+.slide.v2 .lage{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:36px;margin-bottom:40px}
+.slide.v2 .lage>div{border-top:3px solid var(--ink);padding-top:16px}
+.slide.v2 .lage b{display:block;font-size:52px;letter-spacing:-.03em;color:var(--mag);line-height:1.1;margin-bottom:10px}
+.slide.v2 .lage span{display:block;font-size:17px;line-height:1.45;color:var(--ink)}
+.slide.v2 .frage{background:var(--ink);color:#fff;border-radius:16px;padding:24px 32px}
+.slide.v2 .frage .label{color:#ff9fd9}
+.slide.v2 .leit{margin:0;font-size:29px!important;line-height:1.28;font-weight:bold}
+/* Dreispalter */
+.slide.v2 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.slide.v2 .trio>div{border-top:3px solid var(--ink);padding-top:16px}
+.slide.v2 .trio p{font-size:16px!important;margin:0 0 14px;color:var(--mute)}
+.slide.v2 .zahl{font-size:46px!important;font-weight:bold;letter-spacing:-.03em;color:var(--mag)!important;line-height:1!important;margin:12px 0 4px!important}
+.slide.v2 .zahl small{font-size:24px;color:#a99fa5;letter-spacing:0}
+.slide.v2 .zahl.grau{color:#a99fa5!important}
+.slide.v2 .saeulen img{width:54px;height:54px;display:block;margin-bottom:10px}
+.slide.v2 .saeulen li{font-size:18px!important;margin-bottom:14px}
+/* Halb/halb mit Steuerrad */
+.slide.v2 .halb{display:grid;grid-template-columns:520px 1fr;gap:56px;align-items:start}
+.slide.v2 .halb li{font-size:17px!important;margin-bottom:11px}
+.slide.v2 .halb h3+ul{margin-bottom:22px}
+.slide.v2 .rad5 .feld:not(.fokus){background:var(--soft)}
+.slide.v2 .rad5 .feld b{font-size:18px}
+.slide.v2 .rad5 .no:empty,.slide.v2 .rad5 .no,.slide.v2 .rad5 .sw,.slide.v2 .rad5 .so{color:var(--ink)}
+.slide.v2 .rad5 .kern{background:var(--ink)}
+.slide.v2 .fazit-zeile{margin-top:18px;border-top:3px solid var(--mag);padding-top:14px;font-weight:bold;font-size:18px!important}
+/* Zielgruppe */
+.slide.v2 .quad{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.slide.v2 .quad>div{border-top:3px solid var(--mag);padding-top:14px}
+.slide.v2 .quad h3{color:var(--ink)!important;margin-bottom:2px}
+.slide.v2 .woher{font-size:12px!important;color:#9b9197;text-transform:uppercase;letter-spacing:.08em;margin:0 0 18px}
+.slide.v2 .quad li{font-size:18px!important;margin-bottom:16px;line-height:1.35}
+/* Wettbewerb */
+.slide.v2 .duell>div{display:grid;grid-template-columns:260px 1fr 1fr;gap:10px;align-items:center;min-height:68px;border-bottom:1px solid var(--line)}
+.slide.v2 .duell span{font-size:15px;color:var(--mute)}.slide.v2 .duell small{font-size:12px}
+.slide.v2 .duell b{font-size:18px;font-weight:normal;padding:0 20px;align-self:stretch;display:flex;align-items:center}
+.slide.v2 .duell b.th{background:#fbeef7}
+.slide.v2 .duell b.gross{font-size:34px;font-weight:bold}
+.slide.v2 .duell b.th.gross{color:var(--mag)}
+.slide.v2 .duell .d-kopf{min-height:46px;border-bottom:2px solid var(--ink)}
+.slide.v2 .duell .d-kopf b{font-size:20px;font-weight:bold}
+/* Hypothesen */
+.slide.v2 .rq{font-size:18px!important;font-weight:bold;background:var(--soft);border-radius:10px;padding:12px 18px;margin:-12px 0 16px}
+.slide.v2 .hyp{list-style:none;padding:0;margin:0}
+.slide.v2 .hyp li{display:grid;grid-template-columns:64px 1fr;align-items:center;border-bottom:1px solid var(--line);padding:11px 0;margin:0}
+.slide.v2 .hyp b{font-size:24px;color:var(--mag)}
+.slide.v2 .hyp p{margin:0;font-size:18px!important}
+.slide.v2 .hyp u{text-decoration:none;font-weight:bold}
+/* Ergebnisse: Hanteln */
+.slide.v2 .hantel{margin-top:-10px}
+.slide.v2 .hz{display:grid;grid-template-columns:44px 170px 1fr 150px;align-items:center;height:47px;border-bottom:1px solid var(--line)}
+.slide.v2 .hz>b{color:var(--mag);font-size:17px}.slide.v2 .hz .t{font-size:16px}
+.slide.v2 .hz em{font-style:normal;font-size:14px;text-align:right;color:var(--mute)}
+.slide.v2 .hz.ja{background:#fbeef7}.slide.v2 .hz.ja em{color:var(--mag);font-weight:bold}
+.slide.v2 .hz.tendenz em{color:var(--mag)}
+.slide.v2 .achse{position:relative;height:20px;margin:0 60px}
+.slide.v2 .achse.leer{font-size:14px;color:#9b9197;text-align:center}
+.slide.v2 .achse i{position:absolute}
+.slide.v2 .achse .strich{top:9px;height:3px;background:#d9ced4}
+.slide.v2 .achse .p{top:3px;width:15px;height:15px;margin-left:-7px;border-radius:50%}
+.slide.v2 .p.th,.slide.v2 .legende2 i.th{background:var(--mag)}
+.slide.v2 .p.uni,.slide.v2 .legende2 i.uni{background:#a99fa5}
+.slide.v2 .achse .w{position:absolute;top:2px;font-size:13px;font-weight:bold}
+.slide.v2 .w.th{color:var(--mag)}.slide.v2 .w.uni{color:#8d838a}
+.slide.v2 .w.r{transform:translateX(13px)}.slide.v2 .w.l{transform:translateX(calc(-100% - 13px))}
+.slide.v2 .legende2{font-size:13px!important;color:var(--mute);margin:10px 0 0}
+.slide.v2 .legende2 i{display:inline-block;width:11px;height:11px;border-radius:50%;margin:0 6px 0 2px}
+.slide.v2 .legende2 i.uni{margin-left:16px}
+.slide.v2 .legende2 i.ring{border:1.5px solid var(--mag);margin-left:16px;box-sizing:border-box}
+.slide.v2 .setup2{margin-top:auto;display:grid;grid-template-columns:repeat(5,1fr);background:var(--ink);color:#fff;border-radius:14px;padding:12px 10px}
+.slide.v2 .setup2 div{text-align:center;border-left:1px solid #4a3a44}.slide.v2 .setup2 div:first-child{border-left:0}
+.slide.v2 .setup2 b{display:block;font-size:24px;color:#ff9fd9}.slide.v2 .setup2 span{font-size:12px;color:#cdbfc7}
+/* Statistik */
+.slide.v2 .schritte3{display:flex;align-items:stretch;gap:12px;margin:-8px 0 22px}
+.slide.v2 .schritte3 div{flex:1;background:var(--soft);border-radius:10px;padding:10px 16px}
+.slide.v2 .schritte3 b{display:block;font-size:16px;color:var(--mag)}.slide.v2 .schritte3 span{font-size:14px}
+.slide.v2 .schritte3 em{align-self:center;font-style:normal;font-size:24px;color:#a99fa5}
+.slide.v2 table.stat td,.slide.v2 table.stat th{padding:7px 8px;font-size:14px!important;background:none;color:var(--ink);border-radius:0;white-space:nowrap}
+.slide.v2 table th{background:none;color:var(--mute);border-bottom:2px solid var(--ink);border-radius:0}
+.slide.v2 table.stat tr.ja td{background:#fbeef7}
+/* Exzellenz */
+.slide.v2 .exz{grid-template-columns:300px 320px 1fr;gap:44px}
+.slide.v2 .exz>div{border-top:3px solid var(--ink);padding-top:14px;height:320px}
+.slide.v2 .exz p{font-size:16px!important}
+.slide.v2 .ringe{display:flex;gap:22px;margin-top:40px}.slide.v2 .ringe div{text-align:center}
+.slide.v2 .ringe i{font-style:normal;width:136px;height:136px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:bold;color:var(--mag);background:radial-gradient(#fff 60%,transparent 61%),conic-gradient(var(--mag) calc(var(--p)*1%),#efe6eb 0)}
+.slide.v2 .ringe span{display:block;font-size:15px;margin-top:10px}
+.slide.v2 .ringe .leise i{color:#8d838a;background:radial-gradient(#fff 60%,transparent 61%),conic-gradient(#a99fa5 calc(var(--p)*1%),#efe6eb 0)}
+.slide.v2 .saeulchen{display:flex;gap:30px;align-items:flex-end;height:190px;margin-top:6px}
+.slide.v2 .saeulchen div{text-align:center;width:110px}
+.slide.v2 .saeulchen b{display:flex;justify-content:center;padding-top:10px;height:calc(var(--h)*42px);background:var(--mag);color:#fff;font-size:24px;border-radius:8px 8px 0 0}
+.slide.v2 .saeulchen .leise b{background:#a99fa5}.slide.v2 .saeulchen span{display:block;font-size:14px;margin-top:6px}
+.slide.v2 .urteil{margin-top:auto;display:flex;align-items:center;gap:30px;background:var(--ink);color:#fff;border-radius:14px;padding:18px 28px}
+.slide.v2 .urteil b{font-size:21px;color:#ff9fd9;white-space:nowrap}.slide.v2 .urteil span{font-size:16px;line-height:1.4}
+/* IST und SOLL */
+.slide.v2 .urt{font-style:normal;display:inline-block;font-size:13px;font-weight:bold;border-radius:20px;padding:4px 14px;white-space:nowrap;border:1.5px solid var(--line);color:var(--mute)}
+.slide.v2 .urt.plus{background:var(--mag);border-color:var(--mag);color:#fff}
+.slide.v2 .urt.minus{background:var(--ink);border-color:var(--ink);color:#fff}
+.slide.v2 table.ist td{font-size:16px!important;padding:12px 10px;vertical-align:middle}
+.slide.v2 table.ist td:nth-child(2){width:25%;color:var(--mute)}.slide.v2 table.ist td:first-child{width:18%}
+.slide.v2 table.soll td{font-size:16px!important;padding:14px 10px;vertical-align:middle}
+.slide.v2 table.soll tr.neu td{background:#fbeef7}
+.slide.v2 table.soll .dot{text-align:center;width:104px;padding-left:2px;padding-right:2px}
+.slide.v2 .dot i{display:inline-block;width:18px;height:18px;border-radius:50%;border:2px solid var(--mag);box-sizing:border-box}
+.slide.v2 .dot i.voll{background:var(--mag)}
+/* Maßnahmen */
+.slide.v2 .massn{display:flex;flex-direction:column;gap:12px}
+.slide.v2 .massn>div{display:grid;grid-template-columns:70px 1fr 150px 260px 190px;gap:18px;align-items:center;background:#fff;color:var(--ink);border-radius:16px;padding:16px 24px}
+.slide.v2 .nr-gross{font-style:normal;font-size:46px;font-weight:bold;color:var(--mag);line-height:1}
+.slide.v2 .was b{display:block;font-size:21px}.slide.v2 .was span{font-size:14px;color:var(--mute)}
+.slide.v2 .auf span{display:block;font-size:13px;color:var(--mute);margin-top:5px}
+.slide.v2 .aufw{display:flex;gap:4px}.slide.v2 .aufw i{width:30px;height:8px;border-radius:4px;background:#eadfe5}.slide.v2 .aufw i.voll{background:var(--mag)}
+.slide.v2 .mess,.slide.v2 .wer{font-size:14px;line-height:1.35}
+.slide.v2 .massn small{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9b9197}
+/* Learnings und Fazit */
+.slide.v2 .lern{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px}
+.slide.v2 .lern div{border-top:3px solid var(--ink);padding-top:12px;min-height:138px}
+.slide.v2 .lern i{font-style:normal;font-size:30px;font-weight:bold;color:var(--mag)}
+.slide.v2 .lern b{display:block;font-size:19px;margin:4px 0 6px}.slide.v2 .lern span{display:block;font-size:16px;line-height:1.4;color:var(--mute)}
+.slide.v2.fazit .label{color:#ff9fd9}
+.slide.v2.fazit .rq.gross{background:none;padding:0;margin:0 0 34px;font-size:22px!important;font-weight:normal;color:#cdbfc7}
+.slide.v2 .antwort{font-size:38px!important;line-height:1.28!important;font-weight:bold;margin:0 0 44px;max-width:1080px}
+.slide.v2.fazit .next>div{border-top-color:#b43092}.slide.v2.fazit .next p{color:#e9dfe5}
+.slide.v2 .trio p.zahl,.slide.v2 .exz p.zahl{font-size:46px!important;color:var(--mag);margin:10px 0 2px!important}
+.slide.v2 .exz p.zahl.grau{color:#a99fa5!important}
+.slide.v2 .trio p.zahl+p,.slide.v2 .trio h3+ul{color:var(--ink)}
+.slide.v2 .auf span.aufw{display:flex;margin:0}
+.slide.v2 .saeulen li{font-size:20px!important;margin-bottom:18px}
+.slide.v2 .hyp li{padding:14px 0}
+.slide.v2 table.stat td,.slide.v2 table.stat th{padding:9px 8px;font-size:15px!important}
+.slide.v2 table.stat th{font-size:12px!important}
+/* Anhang und übrige Folien an das neue Design angeglichen */
+.slide:not(.v2):not(.trenner)::before{height:0}
+.slide:not(.v2):not(.trenner) .kicker{margin:0 0 12px;padding:0;background:none;color:#b43092;letter-spacing:.14em}
+.slide:not(.v2):not(.trenner) .kicker span{color:#9b9197}.slide:not(.v2) .kicker::after{content:""}
+.slide:not(.v2) .name-platz{border:0;background:none;padding:0;color:#9b9197}.slide:not(.v2) .name-platz span{color:#9b9197}
+.slide.trenner[data-titel^="Anhang"]{background:radial-gradient(900px 500px at 88% -10%,#5a1f4c 0%,#221a20 70%)}
+.slide.trenner[data-titel^="Anhang"]::after,.slide.trenner[data-titel^="Anhang"] .nr{color:#a8979f}
