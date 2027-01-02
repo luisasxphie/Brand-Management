@@ -908,3 +908,62 @@
 .slide:not(.v2) .name-platz{border:0;background:none;padding:0;color:#9b9197}.slide:not(.v2) .name-platz span{color:#9b9197}
 .slide.trenner[data-titel^="Anhang"]{background:radial-gradient(900px 500px at 88% -10%,#5a1f4c 0%,#221a20 70%)}
 .slide.trenner[data-titel^="Anhang"]::after,.slide.trenner[data-titel^="Anhang"] .nr{color:#a8979f}
+
+/* === Überarbeitung nach Kommentaren in der PowerPoint (02.01.2027) === */
+/* Kleines TH-Logo auf allen Folien entfernt (auch im HTML gelöscht) */
+.slide .logo-kopf,.slide .cover-logo{display:none!important}
+/* Aufzählungen: Punkte statt Spiegelstriche */
+.slide.v2 ul li::before{width:7px;height:7px;border-radius:50%;top:.55em;background:var(--mag)}
+/* Prozessschema: größere Schrift */
+.slide.v2 .pgruppe>p{font-size:14px!important;color:#c3b3bb}
+.slide.v2 .pbox b{font-size:20px}
+.slide.v2 .pbox span{font-size:16px;color:#cdbfc7}
+.slide.v2 .pbox i{font-size:32px}
+.slide.v2 .pzusatz b{font-size:20px}.slide.v2 .pzusatz span{font-size:16px;color:#cdbfc7}
+/* Markensteuerrad: exakt rund (vier gleich große Viertelkreise) */
+.slide.v2 .rad5{width:460px;height:460px}
+.slide.v2 .rad5 .feld{width:227px;height:227px;padding:0;display:flex;flex-direction:column;justify-content:center;line-height:1.3}
+.slide.v2 .rad5 .nw{border-radius:227px 0 0 0;padding:40px 70px 0 36px;text-align:right;align-items:flex-end}
+.slide.v2 .rad5 .no{border-radius:0 227px 0 0;padding:40px 36px 0 70px;text-align:left;align-items:flex-start}
+.slide.v2 .rad5 .sw{border-radius:0 0 0 227px;padding:0 70px 40px 36px;text-align:right;align-items:flex-end}
+.slide.v2 .rad5 .so{border-radius:0 0 227px 0;padding:0 36px 40px 70px;text-align:left;align-items:flex-start}
+.slide.v2 .rad5 .fokus,.slide.v2 .rad5 .nw.fokus{transform:none;text-align:right;padding:40px 70px 0 36px}
+.slide.v2 .rad5 .kern{left:150px;top:150px;width:160px;height:160px}
+.slide.v2 .halb:has(.rad5){align-items:center}
+/* Folie Markensteuerrad: Zwischenüberschrift größer, sauberer Umbruch */
+.slide.v2 h3.gross{font-size:22px!important;line-height:1.25;margin-bottom:18px}
+/* Wettbewerbstabelle: eine Schriftgröße, TH-Spalte durchgehend hinterlegt */
+.slide.v2 .duell>div{gap:0 10px}
+.slide.v2 .duell span,.slide.v2 .duell small,.slide.v2 .duell b,.slide.v2 .duell b.gross,.slide.v2 .duell .d-kopf b{font-size:18px!important}
+.slide.v2 .duell span{color:var(--mute)}
+.slide.v2 .duell b.gross{font-weight:bold}
+.slide.v2 .duell b.th{position:relative;margin-bottom:-1px}
+.slide.v2 .duell .d-kopf b.th{margin-bottom:-2px}
+/* Kennzahlenleiste: Untertitel lesbar */
+.slide.v2 .setup2{padding:14px 10px}
+.slide.v2 .setup2 span{font-size:15px;color:#e6dbe1;line-height:1.3;display:block;margin-top:2px}
+/* Exzellenzfolie: Beschriftungen unter den Werten */
+.slide.v2 .ringe span,.slide.v2 .saeulchen span{font-size:15px;line-height:1.3}
+.slide.v2 .saeulchen div{width:130px}
+.slide.v2 .exz .klein-grau,.slide.v2 .exz .klein-grau *{font-size:15px!important;color:#4a4046;line-height:1.4}
+/* IST-Tabelle: Kopfzeile einzeilig */
+.slide.v2 table.ist th{white-space:nowrap}
+/* Limitationen: größere, dunklere Schrift */
+.slide.v2 .lern span{font-size:18px;line-height:1.4;color:#4a4046}
+.slide.v2 .lern b{font-size:20px}
+.slide.v2 .lern+.klein-grau,.slide.v2 .lern+.klein-grau *{font-size:17px!important;color:#4a4046;line-height:1.4}
+/* Anhang im Design des Hauptvortrags */
+.slide.v2.anhang .kicker span{display:inline!important;color:#8d838a!important;font-weight:bold;letter-spacing:.14em}
+.slide.v2.anhang .schritte{top:34px;right:72px;gap:14px;font-size:12px}
+.slide.v2.anhang .schritte b{color:#9b9197;font-weight:normal;margin-right:0}
+.slide.v2.anhang .schritte span{background:none;color:#9b9197;min-width:0;padding:0 0 3px;border-radius:0}
+.slide.v2.anhang .schritte span.an{background:none;color:var(--ink);font-weight:bold;border-bottom:2px solid var(--mag)}
+.slide.v2.anhang .wp-label{margin:0 0 14px;padding:6px 14px;border-radius:6px;background:var(--mag)}
+.slide.v2.anhang .setup{margin:0;padding:16px 28px;border-radius:14px;background:#f7f3f5}
+.slide.v2.anhang .rad5 .fokus{padding:30px 60px 0 22px}
+.slide.v2.anhang .rad5 .fokus,.slide.v2.anhang .rad5 .fokus *{font-size:15px!important}
+.slide.v2.anhang .rad5 .fokus b{font-size:17px!important}
+.slide.v2.anhang .rad5 .fokus{padding:30px 48px 0 20px}
+.slide.v2.anhang .rad5 .fokus,.slide.v2.anhang .rad5 .fokus *{font-size:14px!important}
+.slide.v2.anhang .rad5 .fokus b{font-size:16px!important}
+.slide.v2 .exz .saeulchen b{height:calc(var(--h)*36px)}
