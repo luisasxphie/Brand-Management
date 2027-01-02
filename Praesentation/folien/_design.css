@@ -672,3 +672,31 @@
 /* Tabellen etwas kompakter, damit 16 pt auch auf dichten Folien passt */
 .slide td{padding-top:6px;padding-bottom:6px}
 .slide .kf-zahl,.slide .kf-ring{grid-template-columns:184px 1fr;gap:10px}
+
+/* === Überarbeitung nach Gutachten (02.01.2027) ===================================== */
+/* Ausgangslage: Kennzahlen und Auftrag in einer Reihe */
+.slide .auftrag{margin:6px 0 18px;align-items:stretch}
+.slide .auftrag .kpi b{font-size:44px!important}
+.slide.intro-wp .intro-frage{margin-bottom:8px}
+.slide.intro-wp .unter{font-size:16px!important;color:var(--grau2)}
+/* Befundkennzeichnung im Ergebnisdiagramm */
+.slide .befund{font-style:normal;display:inline-block;margin-left:6px;padding:1px 8px;border-radius:20px;border:1px solid #6b6b69;color:#6b6b69;font-size:11px!important;font-weight:bold;vertical-align:2px;white-space:nowrap}
+.slide .befund.ja{background:var(--magenta);border-color:var(--magenta);color:#fff}
+.slide .befund.tendenz{border-color:var(--magenta);color:var(--magenta)}
+.slide .balken .lab{font-size:15px!important}
+/* Evidenzspalte und Tags */
+.slide td.evidenz{font-size:14px!important;color:var(--grau2);font-style:italic;white-space:nowrap}
+.slide .tag.schwach{background:var(--rot);border-color:var(--rot);color:#fff}
+.slide .tag{color:#4f4f4d}.slide .tag.ja,.slide .tag.schwach{color:#fff}.slide .tag.tendenz{color:var(--magenta)}
+/* Literaturkarten 2 x 2 */
+.slide .lit-karten{grid-template-columns:1fr 1fr;gap:14px 22px;margin-bottom:16px}
+/* Maßnahmenplan auf weißer Karte */
+.slide .plan-karte{background:#fff;border-radius:10px;padding:10px 16px 6px;margin-bottom:14px}
+.slide table.plan td,.slide table.plan th{font-size:15px!important;padding:7px 8px;vertical-align:top}
+.slide table.plan th{font-size:12px!important}
+.slide table.plan td:first-child{font-size:20px!important;color:var(--magenta);text-align:center;width:40px}
+.slide.akzent .plan-karte td,.slide.akzent .plan-karte td b{color:var(--tinte)}
+.slide.akzent .plan-karte td:first-child b{color:var(--magenta)}
+.slide.akzent .plan-karte th{color:#8f2374}
+.slide.kern .kf-zahl,.slide.kern .kf-ring{padding:8px 0}
+.slide table.luftig td:last-child{white-space:nowrap}
